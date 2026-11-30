@@ -70830,6 +70830,11 @@
     "address": "No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 "
   },
   {
+    "prefix": "0C45C6",
+    "vendor": "IEEE Registration Authority",
+    "address": "445 Hoes Lane Piscataway NJ US 08554 "
+  },
+  {
     "prefix": "0C469D",
     "vendor": "MS Sedco",
     "address": "8701 Castle Park Drive Indianapolis  US 46256 "
@@ -72533,6 +72538,11 @@
     "prefix": "10061C",
     "vendor": "Espressif Inc.",
     "address": "Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 "
+  },
+  {
+    "prefix": "100628",
+    "vendor": "SPECTRA LOGIC",
+    "address": "6285 Lookout RD  Boulder CO US 80301 "
   },
   {
     "prefix": "100645",
@@ -77888,6 +77898,11 @@
     "prefix": "1878D4",
     "vendor": "Verizon ",
     "address": "One Verizon Way Basking Ridge NJ US 07920 "
+  },
+  {
+    "prefix": "18797C",
+    "vendor": "Fujitsu Limited",
+    "address": "4-1-1 Kamikodanaka, Nakahara-ku Kawasaki-shi Kanagawa JP 211-8588 "
   },
   {
     "prefix": "1879A2",
@@ -92910,6 +92925,11 @@
     "address": "One Dell Way Round Rock  TX US 78682 "
   },
   {
+    "prefix": "347A06",
+    "vendor": "Intelbras",
+    "address": "BR 101, km 210, S/N° São José Santa Catarina BR 88104800 "
+  },
+  {
     "prefix": "347A60",
     "vendor": "Commscope",
     "address": "6450 Sequence Drive San Diego CA US 92121 "
@@ -103820,6 +103840,11 @@
     "address": "Lot 8, Jalan Hi-Tech 2/3   Kulim Kedah MY 09000 "
   },
   {
+    "prefix": "4868C6",
+    "vendor": "NXP Semiconductors Germany GmbH",
+    "address": "Beiersdorfstraße 12 Hamburg Hamburg DE 22529 "
+  },
+  {
     "prefix": "486B2C",
     "vendor": "BBK EDUCATIONAL ELECTRONICS CORP.,LTD.",
     "address": " LiWu INDUSTRIAL PARK,Wusha,Chang'an Dong Guan  Guang Dong CN 523860 "
@@ -112863,6 +112888,11 @@
     "prefix": "58A48E",
     "vendor": "PixArt Imaging Inc.",
     "address": "No.5, Innovation Road 1, HsinChu Science Park, Hsin-Chu  TW 300 "
+  },
+  {
+    "prefix": "58A505",
+    "vendor": "MeLE Technologies(Shenzhen)Co.,Ltd.",
+    "address": "3FW, Mele Building,No.28 Cuijing Road, Pingshan District, Shenzhen Guangdong CN 518118 "
   },
   {
     "prefix": "58A639",
@@ -124950,6 +124980,11 @@
     "address": "102-610, 36, Bucheon-ro 198beon-gil, Wonmi-gu Bucheon-si Gyeonggi-do KR 14557 "
   },
   {
+    "prefix": "703C07",
+    "vendor": "Dongguan Huayin Electronic Technology Co., Ltd.",
+    "address": "Room 101, No.8 Xinglong 3rd Road, Shipai Town Dongguan Guangdong CN 523000 "
+  },
+  {
     "prefix": "703C39",
     "vendor": "SEAWING Kft",
     "address": "Palánkai utca 5. Székesfehérvár Fejér HU 8000 "
@@ -130103,6 +130138,11 @@
     "prefix": "786C1C",
     "vendor": "Apple, Inc.",
     "address": "1 Infinite Loop Cupertino CA US 95014 "
+  },
+  {
+    "prefix": "786C77",
+    "vendor": "Arista Networks",
+    "address": "5453 Great America Parkway Santa Clara CA US 95054 "
   },
   {
     "prefix": "786C84",
@@ -152950,6 +152990,11 @@
     "address": "445 Hoes Lane Piscataway NJ US 08554 "
   },
   {
+    "prefix": "A0C68F",
+    "vendor": "Extreme Networks, Inc.",
+    "address": "2121 RDU Center Drive  Morrisville NC US 27560 "
+  },
+  {
     "prefix": "A0C6A5",
     "vendor": "Lierda Science & Technology Group Co., Ltd",
     "address": "Lierda Science Park，No.1326 WenyiWestRoad Hangzhou ZheJiang CN 311121 "
@@ -159093,6 +159138,11 @@
     "prefix": "AC9B84",
     "vendor": "Smak Tecnologia e Automacao",
     "address": "Av. Sto. Antonio, 201 - Bela Vista Osasco São Paulo BR CEP 06086-075 "
+  },
+  {
+    "prefix": "AC9BBC",
+    "vendor": "Dongguan Edifier Esports Technology Co.,Ltd.",
+    "address": "Room 2001, D1 Building, Everbright We Valley, No.15 Science and Technology 4th Road, Songshan Lake, Dongguan, Guangdong, China Dongguan Guangdong CN 523808 "
   },
   {
     "prefix": "AC9CE4",
@@ -172765,6 +172815,11 @@
     "address": "350 West Java Drive Sunnyvale CA US 94089 "
   },
   {
+    "prefix": "C8040C",
+    "vendor": "Extreme Networks, Inc.",
+    "address": "2121 RDU Center Drive  Morrisville NC US 27560 "
+  },
+  {
     "prefix": "C8059E",
     "vendor": "Hefei Symboltek Co.,Ltd",
     "address": "Standard factory building 2 layer,Tianmen Lake 1#,No.36 Fairview Avenue District Econmic Development Zone Hefei, Anhui  Hefei Anhui CN 230601 "
@@ -178425,6 +178480,11 @@
     "address": "Lot 8, Jalan Hi-Tech 2/3  Kulim Kedah MY 09000 "
   },
   {
+    "prefix": "D0ABDD",
+    "vendor": "ProMik GmbH",
+    "address": "Suedwestpark 100 Nuernberg Bayern DE 90449 "
+  },
+  {
     "prefix": "D0AD08",
     "vendor": "HP Inc.",
     "address": "10300 Energy Dr Spring TX US 77389 "
@@ -181115,6 +181175,11 @@
     "address": "3333 Scott Blvd Santa Clara CA US 95054 "
   },
   {
+    "prefix": "D4E071",
+    "vendor": "Hewlett Packard Enterprise",
+    "address": "6280 America Center Dr San Jose CA US 95002 "
+  },
+  {
     "prefix": "D4E08E",
     "vendor": "ValueHD Corporation",
     "address": "Xinwei Xili, Nanshan District, Shenzhen City Industrial Zone, Shiling 8, 3rd Floor, North Shenzhen Guangdong CN 518055 "
@@ -182218,6 +182283,11 @@
     "prefix": "D85C11",
     "vendor": "Optiview USA",
     "address": "5211 Fairmont Street Jacksonville FL US 32207 "
+  },
+  {
+    "prefix": "D85CFE",
+    "vendor": "Hewlett Packard Enterprise",
+    "address": "6280 America Center Dr San Jose CA US 95002 "
   },
   {
     "prefix": "D85D4C",
@@ -186883,6 +186953,11 @@
     "prefix": "E09B27",
     "vendor": "Ciena Corporation",
     "address": "7035 Ridge Road Hanover MD US 21076 "
+  },
+  {
+    "prefix": "E09C05",
+    "vendor": "Arista Networks",
+    "address": "5453 Great America Parkway Santa Clara CA US 95054 "
   },
   {
     "prefix": "E09C8D",
@@ -191858,6 +191933,11 @@
     "prefix": "E8EF89",
     "vendor": "OPMEX Tech.",
     "address": "18F GDC Building, 9 Gaoxin Central Avenue 3rd, Nanshan District Shenzhen Guangdong CN 518000 "
+  },
+  {
+    "prefix": "E8F043",
+    "vendor": "COOSEA GROUP (HK) COMPANY LIMITED",
+    "address": "Unit 56 16F Multifield Plaza,37A Part Avenue.Tsim Sha Tsui,KL,Hong Kong,SAR CHINA Hong Kong  CN 999077 "
   },
   {
     "prefix": "E8F085",
