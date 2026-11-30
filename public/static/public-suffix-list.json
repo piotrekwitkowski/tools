@@ -3486,6 +3486,12 @@
     "exception": false
   },
   {
+    "suffix": "agric.bw",
+    "type": "ICANN",
+    "wildcard": false,
+    "exception": false
+  },
+  {
     "suffix": "co.bw",
     "type": "ICANN",
     "wildcard": false,
@@ -3498,6 +3504,12 @@
     "exception": false
   },
   {
+    "suffix": "me.bw",
+    "type": "ICANN",
+    "wildcard": false,
+    "exception": false
+  },
+  {
     "suffix": "net.bw",
     "type": "ICANN",
     "wildcard": false,
@@ -3505,6 +3517,12 @@
   },
   {
     "suffix": "org.bw",
+    "type": "ICANN",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "shop.bw",
     "type": "ICANN",
     "wildcard": false,
     "exception": false
@@ -41892,6 +41910,12 @@
     "exception": false
   },
   {
+    "suffix": "agental.site",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
     "suffix": "*.auiusercontent.com",
     "type": "private",
     "wildcard": true,
@@ -41919,6 +41943,12 @@
     "suffix": "*.aivencloud.com",
     "type": "private",
     "wildcard": true,
+    "exception": false
+  },
+  {
+    "suffix": "aiwebinfra.app",
+    "type": "private",
+    "wildcard": false,
     "exception": false
   },
   {
@@ -47718,6 +47748,12 @@
     "exception": false
   },
   {
+    "suffix": "sites.aspirethemes.com",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
     "suffix": "pimienta.org",
     "type": "private",
     "wildcard": false,
@@ -47754,13 +47790,31 @@
     "exception": false
   },
   {
+    "suffix": "*.shared.atlassian-3p.com",
+    "type": "private",
+    "wildcard": true,
+    "exception": false
+  },
+  {
     "suffix": "*.atlassian-3p-us-gov-mod.com",
     "type": "private",
     "wildcard": true,
     "exception": false
   },
   {
+    "suffix": "*.shared.atlassian-3p-us-gov-mod.com",
+    "type": "private",
+    "wildcard": true,
+    "exception": false
+  },
+  {
     "suffix": "*.atlassian-isolated-3p.com",
+    "type": "private",
+    "wildcard": true,
+    "exception": false
+  },
+  {
+    "suffix": "*.shared.atlassian-isolated-3p.com",
     "type": "private",
     "wildcard": true,
     "exception": false
@@ -47779,6 +47833,12 @@
   },
   {
     "suffix": "view.fast",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "deed.page",
     "type": "private",
     "wildcard": false,
     "exception": false
@@ -47946,6 +48006,18 @@
     "exception": false
   },
   {
+    "suffix": "blacktops.app",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "blacktops.page",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
     "suffix": "of.je",
     "type": "private",
     "wildcard": false,
@@ -47965,6 +48037,12 @@
   },
   {
     "suffix": "bluebite.io",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "bonto.page",
     "type": "private",
     "wildcard": false,
     "exception": false
@@ -49297,6 +49375,12 @@
   },
   {
     "suffix": "debian.net",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "deepdynamic.space",
     "type": "private",
     "wildcard": false,
     "exception": false
@@ -51672,6 +51756,18 @@
     "exception": false
   },
   {
+    "suffix": "ipdisk.co.kr",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "iptime.org",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
     "suffix": "at.emf.camp",
     "type": "private",
     "wildcard": false,
@@ -51763,6 +51859,12 @@
   },
   {
     "suffix": "eu.encoway.cloud",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "entrypages.net",
     "type": "private",
     "wildcard": false,
     "exception": false
@@ -52177,6 +52279,12 @@
   },
   {
     "suffix": "on.staging.expo.app",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "faable.link",
     "type": "private",
     "wildcard": false,
     "exception": false
@@ -52992,6 +53100,12 @@
     "exception": false
   },
   {
+    "suffix": "freshasite.com",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
     "suffix": "*.frusky.de",
     "type": "private",
     "wildcard": true,
@@ -53005,6 +53119,12 @@
   },
   {
     "suffix": "xwx.me",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "fusebase.site",
     "type": "private",
     "wildcard": false,
     "exception": false
@@ -53982,6 +54102,18 @@
     "exception": false
   },
   {
+    "suffix": "*.airoapp.ai",
+    "type": "private",
+    "wildcard": true,
+    "exception": false
+  },
+  {
+    "suffix": "*.host.cloud",
+    "type": "private",
+    "wildcard": true,
+    "exception": false
+  },
+  {
     "suffix": "graphic.design",
     "type": "private",
     "wildcard": false,
@@ -54157,6 +54289,12 @@
   },
   {
     "suffix": "grebedoc.dev",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "greybull.site",
     "type": "private",
     "wildcard": false,
     "exception": false
@@ -54390,6 +54528,12 @@
     "exception": false
   },
   {
+    "suffix": "onhomemade.com",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
     "suffix": "seprox.hooc.me",
     "type": "private",
     "wildcard": false,
@@ -54481,6 +54625,18 @@
   },
   {
     "suffix": "hstgr.cloud",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "hostney.app",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "hostney.cloud",
     "type": "private",
     "wildcard": false,
     "exception": false
@@ -54655,6 +54811,12 @@
   },
   {
     "suffix": "info.cx",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "infusion-ai.cloud",
     "type": "private",
     "wildcard": false,
     "exception": false
@@ -55062,12 +55224,6 @@
     "exception": false
   },
   {
-    "suffix": "diadem.cloud",
-    "type": "private",
-    "wildcard": false,
-    "exception": false
-  },
-  {
     "suffix": "vip.jelastic.cloud",
     "type": "private",
     "wildcard": false,
@@ -55254,12 +55410,6 @@
     "exception": false
   },
   {
-    "suffix": "mircloud.host",
-    "type": "private",
-    "wildcard": false,
-    "exception": false
-  },
-  {
     "suffix": "paas.beebyte.io",
     "type": "private",
     "wildcard": false,
@@ -55429,12 +55579,6 @@
   },
   {
     "suffix": "phx.enscaled.us",
-    "type": "private",
-    "wildcard": false,
-    "exception": false
-  },
-  {
-    "suffix": "mircloud.us",
     "type": "private",
     "wildcard": false,
     "exception": false
@@ -55698,6 +55842,12 @@
     "exception": false
   },
   {
+    "suffix": "lambforge.app",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
     "suffix": "shiptoday.app",
     "type": "private",
     "wildcard": false,
@@ -55771,24 +55921,6 @@
   },
   {
     "suffix": "lpusercontent.com",
-    "type": "private",
-    "wildcard": false,
-    "exception": false
-  },
-  {
-    "suffix": "leapcell.app",
-    "type": "private",
-    "wildcard": false,
-    "exception": false
-  },
-  {
-    "suffix": "leapcell.dev",
-    "type": "private",
-    "wildcard": false,
-    "exception": false
-  },
-  {
-    "suffix": "leapcell.online",
     "type": "private",
     "wildcard": false,
     "exception": false
@@ -56473,6 +56605,18 @@
   },
   {
     "suffix": "usr.cloud.muni.cz",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "atoms.world",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "pub.atoms.world",
     "type": "private",
     "wildcard": false,
     "exception": false
@@ -57289,6 +57433,12 @@
   },
   {
     "suffix": "my.be",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "mythex.app",
     "type": "private",
     "wildcard": false,
     "exception": false
@@ -58650,6 +58800,12 @@
     "exception": false
   },
   {
+    "suffix": "eureka.zone",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
     "suffix": "omniwe.site",
     "type": "private",
     "wildcard": false,
@@ -59064,6 +59220,12 @@
     "exception": false
   },
   {
+    "suffix": "phronusercontent.com",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
     "suffix": "forgeblocks.com",
     "type": "private",
     "wildcard": false,
@@ -59298,6 +59460,24 @@
     "exception": false
   },
   {
+    "suffix": "fs.kg",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "bg5.net",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "is-a.si",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
     "suffix": "nyc.mn",
     "type": "private",
     "wildcard": false,
@@ -59329,6 +59509,12 @@
   },
   {
     "suffix": "puter.work",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "pymaia.app",
     "type": "private",
     "wildcard": false,
     "exception": false
@@ -59586,6 +59772,12 @@
     "exception": false
   },
   {
+    "suffix": "relumesite.ai",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
     "suffix": "onrender.com",
     "type": "private",
     "wildcard": false,
@@ -59670,12 +59862,6 @@
     "exception": false
   },
   {
-    "suffix": "adimo.co.uk",
-    "type": "private",
-    "wildcard": false,
-    "exception": false
-  },
-  {
     "suffix": "itcouldbewor.se",
     "type": "private",
     "wildcard": false,
@@ -59743,6 +59929,18 @@
   },
   {
     "suffix": "io.noc.ruhr-uni-bochum.de",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "runable.site",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "runable.tech",
     "type": "private",
     "wildcard": false,
     "exception": false
@@ -60780,6 +60978,12 @@
     "exception": false
   },
   {
+    "suffix": "shipstatic.com",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
     "suffix": "myshopblocks.com",
     "type": "private",
     "wildcard": false,
@@ -60984,6 +61188,12 @@
     "exception": false
   },
   {
+    "suffix": "softr.app",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
     "suffix": "mafelo.net",
     "type": "private",
     "wildcard": false,
@@ -61087,6 +61297,12 @@
   },
   {
     "suffix": "customer.speedpartner.de",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "spheron.live",
     "type": "private",
     "wildcard": false,
     "exception": false
@@ -61290,6 +61506,12 @@
     "exception": false
   },
   {
+    "suffix": "staticrun.app",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
     "suffix": "statichost.page",
     "type": "private",
     "wildcard": false,
@@ -61405,6 +61627,12 @@
   },
   {
     "suffix": "ric.jelastic.vps-host.net",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "strw.app",
     "type": "private",
     "wildcard": false,
     "exception": false
@@ -61735,6 +61963,12 @@
   },
   {
     "suffix": "teleport.sh",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "tnas.online",
     "type": "private",
     "wildcard": false,
     "exception": false
@@ -62478,6 +62712,12 @@
     "exception": false
   },
   {
+    "suffix": "wirechunk.site",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
     "suffix": "drive-platform.com",
     "type": "private",
     "wildcard": false,
@@ -62635,6 +62875,24 @@
   },
   {
     "suffix": "half.host",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "xport.free",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "xport.host",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "xport.sh",
     "type": "private",
     "wildcard": false,
     "exception": false
