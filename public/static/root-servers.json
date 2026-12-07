@@ -1106,6 +1106,18 @@
   {
     "root": "D-root",
     "operator": "University of Maryland",
+    "country": "BE",
+    "town": "Brussels",
+    "type": "Local",
+    "instances": 1,
+    "ipv4": true,
+    "ipv6": true,
+    "latitude": 50.9014028,
+    "longitude": 4.4844389
+  },
+  {
+    "root": "D-root",
+    "operator": "University of Maryland",
     "country": "BF",
     "town": "Bobo-Dioulasso",
     "type": "Local",
@@ -1214,6 +1226,18 @@
   {
     "root": "D-root",
     "operator": "University of Maryland",
+    "country": "BQ",
+    "town": "Oranjestad",
+    "type": "Local",
+    "instances": 1,
+    "ipv4": true,
+    "ipv6": true,
+    "latitude": 17.4965,
+    "longitude": -62.9794
+  },
+  {
+    "root": "D-root",
+    "operator": "University of Maryland",
     "country": "BR",
     "town": "Ponta Grossa",
     "type": "Local",
@@ -1222,6 +1246,18 @@
     "ipv6": true,
     "latitude": -25.0891685,
     "longitude": -50.1601812
+  },
+  {
+    "root": "D-root",
+    "operator": "University of Maryland",
+    "country": "BR",
+    "town": "Sao Paulo",
+    "type": "Local",
+    "instances": 1,
+    "ipv4": true,
+    "ipv6": true,
+    "latitude": -23.4355556,
+    "longitude": -46.4730556
   },
   {
     "root": "D-root",
@@ -1443,6 +1479,18 @@
     "root": "D-root",
     "operator": "University of Maryland",
     "country": "CL",
+    "town": "Punta Arenas",
+    "type": "Local",
+    "instances": 1,
+    "ipv4": true,
+    "ipv6": true,
+    "latitude": -53.0026016,
+    "longitude": -70.854599
+  },
+  {
+    "root": "D-root",
+    "operator": "University of Maryland",
+    "country": "CL",
     "town": "Santiago",
     "type": "Local",
     "instances": 1,
@@ -1552,7 +1600,7 @@
     "operator": "University of Maryland",
     "country": "DE",
     "town": "Frankfurt",
-    "type": "Local",
+    "type": "Global",
     "instances": 1,
     "ipv4": true,
     "ipv6": true,
@@ -1564,7 +1612,7 @@
     "operator": "University of Maryland",
     "country": "DE",
     "town": "Frankfurt",
-    "type": "Global",
+    "type": "Local",
     "instances": 1,
     "ipv4": true,
     "ipv6": true,
@@ -1654,6 +1702,30 @@
     "ipv6": true,
     "latitude": -2.1709979,
     "longitude": -79.9223592
+  },
+  {
+    "root": "D-root",
+    "operator": "University of Maryland",
+    "country": "EC",
+    "town": "Quito",
+    "type": "Local",
+    "instances": 1,
+    "ipv4": true,
+    "ipv6": true,
+    "latitude": -0.1291667,
+    "longitude": -78.3575
+  },
+  {
+    "root": "D-root",
+    "operator": "University of Maryland",
+    "country": "EE",
+    "town": "Tallinn",
+    "type": "Local",
+    "instances": 1,
+    "ipv4": true,
+    "ipv6": true,
+    "latitude": 59.4133,
+    "longitude": 24.8328
   },
   {
     "root": "D-root",
@@ -1947,6 +2019,18 @@
     "root": "D-root",
     "operator": "University of Maryland",
     "country": "ID",
+    "town": "Denpasar",
+    "type": "Local",
+    "instances": 1,
+    "ipv4": true,
+    "ipv6": true,
+    "latitude": -8.7481699,
+    "longitude": 115.1669998
+  },
+  {
+    "root": "D-root",
+    "operator": "University of Maryland",
+    "country": "ID",
     "town": "Jakarta",
     "type": "Local",
     "instances": 3,
@@ -1954,6 +2038,18 @@
     "ipv6": true,
     "latitude": -6.2200143,
     "longitude": 106.7780488
+  },
+  {
+    "root": "D-root",
+    "operator": "University of Maryland",
+    "country": "ID",
+    "town": "Surabaya",
+    "type": "Local",
+    "instances": 1,
+    "ipv4": true,
+    "ipv6": true,
+    "latitude": -7.3798299,
+    "longitude": 112.7870026
   },
   {
     "root": "D-root",
@@ -2630,6 +2726,18 @@
   {
     "root": "D-root",
     "operator": "University of Maryland",
+    "country": "OM",
+    "town": "Muscat",
+    "type": "Local",
+    "instances": 1,
+    "ipv4": true,
+    "ipv6": true,
+    "latitude": 23.5933,
+    "longitude": 58.2844
+  },
+  {
+    "root": "D-root",
+    "operator": "University of Maryland",
     "country": "PA",
     "town": "Panama City",
     "type": "Local",
@@ -2680,24 +2788,24 @@
     "operator": "University of Maryland",
     "country": "PL",
     "town": "Warsaw",
-    "type": "Global",
-    "instances": 1,
-    "ipv4": true,
-    "ipv6": true,
-    "latitude": 52.2296756,
-    "longitude": 21.0122287
-  },
-  {
-    "root": "D-root",
-    "operator": "University of Maryland",
-    "country": "PL",
-    "town": "Warsaw",
     "type": "Local",
     "instances": 1,
     "ipv4": true,
     "ipv6": true,
     "latitude": 52.1657,
     "longitude": 20.9671
+  },
+  {
+    "root": "D-root",
+    "operator": "University of Maryland",
+    "country": "PL",
+    "town": "Warsaw",
+    "type": "Global",
+    "instances": 1,
+    "ipv4": true,
+    "ipv6": true,
+    "latitude": 52.2296756,
+    "longitude": 21.0122287
   },
   {
     "root": "D-root",
@@ -2840,8 +2948,8 @@
     "instances": 1,
     "ipv4": true,
     "ipv6": true,
-    "latitude": 1.2800945,
-    "longitude": 103.8509491
+    "latitude": 1.3604,
+    "longitude": 103.9095
   },
   {
     "root": "D-root",
@@ -2866,6 +2974,18 @@
     "ipv6": true,
     "latitude": 46.2237028,
     "longitude": 14.4576
+  },
+  {
+    "root": "D-root",
+    "operator": "University of Maryland",
+    "country": "SN",
+    "town": "Dakar",
+    "type": "Local",
+    "instances": 1,
+    "ipv4": true,
+    "ipv6": true,
+    "latitude": 14.7397,
+    "longitude": -17.4902
   },
   {
     "root": "D-root",
@@ -3208,7 +3328,7 @@
     "operator": "University of Maryland",
     "country": "US",
     "town": "Dallas",
-    "type": "Global",
+    "type": "Local",
     "instances": 1,
     "ipv4": true,
     "ipv6": true,
@@ -3220,7 +3340,7 @@
     "operator": "University of Maryland",
     "country": "US",
     "town": "Dallas",
-    "type": "Local",
+    "type": "Global",
     "instances": 1,
     "ipv4": true,
     "ipv6": true,
@@ -3262,6 +3382,18 @@
     "ipv6": true,
     "latitude": 42.3315509,
     "longitude": -83.0466403
+  },
+  {
+    "root": "D-root",
+    "operator": "University of Maryland",
+    "country": "US",
+    "town": "Indianapolis",
+    "type": "Local",
+    "instances": 1,
+    "ipv4": true,
+    "ipv6": true,
+    "latitude": 39.7173306,
+    "longitude": -86.2943833
   },
   {
     "root": "D-root",
@@ -16906,6 +17038,18 @@
     "ipv6": true,
     "latitude": 59.917857350000006,
     "longitude": 30.380619357025516
+  },
+  {
+    "root": "K-root",
+    "operator": "RIPE NCC",
+    "country": "SA",
+    "town": "Dammam",
+    "type": "Global",
+    "instances": 1,
+    "ipv4": true,
+    "ipv6": true,
+    "latitude": 26.4367824,
+    "longitude": 50.1039991
   },
   {
     "root": "K-root",
