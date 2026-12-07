@@ -31,8 +31,8 @@
   },
   {
     "asn": 7,
-    "name": "DSTL - The Defence Science and Technology Laboratory",
-    "country": "EU"
+    "name": "DSTL Defence Science and Technology Laboratory",
+    "country": "GB"
   },
   {
     "asn": 8,
@@ -26391,7 +26391,7 @@
   },
   {
     "asn": 5604,
-    "name": "FREEDOMTOSURF TalkTalk Communications Limited",
+    "name": "FREEDOMTOSURF Telecomms Remainco Limited",
     "country": "GB"
   },
   {
@@ -31766,7 +31766,7 @@
   },
   {
     "asn": 6728,
-    "name": "NILDRAM TalkTalk Communications Limited",
+    "name": "NILDRAM Telecomms Remainco Limited",
     "country": "GB"
   },
   {
@@ -38986,7 +38986,7 @@
   },
   {
     "asn": 8254,
-    "name": "ROUTE95 GREEN FLOID LLC",
+    "name": "ROUTE95 ROUTE 95 LLC",
     "country": "US"
   },
   {
@@ -40141,7 +40141,7 @@
   },
   {
     "asn": 8586,
-    "name": "OBSL-AS TalkTalk Communications Limited",
+    "name": "OBSL-AS Telecomms Remainco Limited",
     "country": "GB"
   },
   {
@@ -41696,7 +41696,7 @@
   },
   {
     "asn": 9030,
-    "name": "DEVCON-AS teuto.net Netzdienste GmbH",
+    "name": "TEUTONET-FFM teuto.net Netzdienste GmbH",
     "country": "DE"
   },
   {
@@ -41986,7 +41986,7 @@
   },
   {
     "asn": 9105,
-    "name": "TISCALI-UK TalkTalk Communications Limited",
+    "name": "TISCALI-UK Telecomms Remainco Limited",
     "country": "GB"
   },
   {
@@ -58155,11 +58155,6 @@
     "country": "IT"
   },
   {
-    "asn": 12561,
-    "name": "IXN-AS IX Networks B.V.",
-    "country": "NL"
-  },
-  {
     "asn": 12564,
     "name": "CMBG-AS Council of Ministers",
     "country": "BG"
@@ -58651,7 +58646,7 @@
   },
   {
     "asn": 12708,
-    "name": "OneTel-AS TalkTalk Communications Limited",
+    "name": "OneTel-AS Telecomms Remainco Limited",
     "country": "GB"
   },
   {
@@ -58857,7 +58852,7 @@
   {
     "asn": 12773,
     "name": "MM-AS Meshnet ltd.",
-    "country": "UA"
+    "country": "RU"
   },
   {
     "asn": 12774,
@@ -60491,7 +60486,7 @@
   },
   {
     "asn": 13285,
-    "name": "OPALTELECOM-AS TalkTalk Communications Limited",
+    "name": "OPALTELECOM-AS Telecomms Remainco Limited",
     "country": "GB"
   },
   {
@@ -69320,6 +69315,11 @@
     "country": "US"
   },
   {
+    "asn": 15143,
+    "name": "TOMORIN - Tomorin Network, LLC",
+    "country": "US"
+  },
+  {
     "asn": 15144,
     "name": "XYMMETRIX-XYMMETRIX-LLC - Xymmetrix, LLC",
     "country": "US"
@@ -72966,7 +72966,7 @@
   },
   {
     "asn": 16185,
-    "name": "RINGNETT-NORWAY MODUM KABEL-TV AS",
+    "name": "RINGNETT-NORWAY MODUM FIBER AS",
     "country": "NO"
   },
   {
@@ -73148,11 +73148,6 @@
     "asn": 16236,
     "name": "PSA Stellantis Auto SAS",
     "country": "FR"
-  },
-  {
-    "asn": 16237,
-    "name": "Nxs KPN B.V.",
-    "country": "NL"
   },
   {
     "asn": 16238,
@@ -93771,7 +93766,7 @@
   },
   {
     "asn": 20647,
-    "name": "IPB IPB Internet Provider in Berlin GmbH",
+    "name": "IPB Connaxion Germany GmbH",
     "country": "DE"
   },
   {
@@ -108295,11 +108290,6 @@
     "country": "PK"
   },
   {
-    "asn": 23967,
-    "name": "PoD - Produce On Demand Inc. Streaming Contents Delivery Service Tokyo",
-    "country": "JP"
-  },
-  {
     "asn": 23968,
     "name": "AMALGAMATED-HOLDINGS-LIMITED-AP - Optus Customer Network",
     "country": "AU"
@@ -113676,7 +113666,7 @@
   },
   {
     "asn": 25346,
-    "name": "Tiscali-AS TalkTalk Communications Limited",
+    "name": "Tiscali-AS Telecomms Remainco Limited",
     "country": "GB"
   },
   {
@@ -127390,11 +127380,6 @@
     "country": "BR"
   },
   {
-    "asn": 28361,
-    "name": "AS28361 - RR conect",
-    "country": "BR"
-  },
-  {
     "asn": 28362,
     "name": "AS28362 - GIGA MAIS FIBRA TELECOMUNICACOES S.A.",
     "country": "BR"
@@ -139541,7 +139526,7 @@
   },
   {
     "asn": 31487,
-    "name": "VartecOnline TalkTalk Communications Limited",
+    "name": "VartecOnline Telecomms Remainco Limited",
     "country": "GB"
   },
   {
@@ -150110,11 +150095,6 @@
     "country": "DK"
   },
   {
-    "asn": 33797,
-    "name": "MEDIA-PLUS-LLC OOO WestCall Ltd.",
-    "country": "RU"
-  },
-  {
     "asn": 33801,
     "name": "UKKO-AS Boldyn Networks Finland Holdings Oy",
     "country": "FI"
@@ -151671,7 +151651,7 @@
   },
   {
     "asn": 34283,
-    "name": "ALTEN-ROMANIA Alten Delivery Center Eastern Europe SRL",
+    "name": "ALTEN-ROMANIA ALTEN ROMANIA S.R.L.",
     "country": "RO"
   },
   {
@@ -152111,7 +152091,7 @@
   },
   {
     "asn": 34411,
-    "name": "e-publish-as JSC \"E-Publish\"",
+    "name": "NETWORK Artem Zinoviev",
     "country": "RU"
   },
   {
@@ -152658,11 +152638,6 @@
     "asn": 34545,
     "name": "MTSLink Webinar Tehnologii OOO",
     "country": "RU"
-  },
-  {
-    "asn": 34546,
-    "name": "DFQS-AS Asist Sp. z o.o.",
-    "country": "PL"
   },
   {
     "asn": 34547,
@@ -165785,11 +165760,6 @@
     "country": "EG"
   },
   {
-    "asn": 37729,
-    "name": "National Communication Authority (NCA) - National Communication Authority (NCA)",
-    "country": "SS"
-  },
-  {
     "asn": 37731,
     "name": "Web Squad Connect (Pty) Ltd - Web Squad Connect (Pty) Ltd",
     "country": "ZA"
@@ -171911,8 +171881,8 @@
   },
   {
     "asn": 39221,
-    "name": "ITOOLABS Cloud PBX Solutions TOO",
-    "country": "KZ"
+    "name": "ITOOLABS Kanal LLC",
+    "country": "RU"
   },
   {
     "asn": 39222,
@@ -172378,11 +172348,6 @@
     "asn": 39329,
     "name": "IPPL-AS TIETO UKRAINE LLC",
     "country": "UA"
-  },
-  {
-    "asn": 39330,
-    "name": "armasan-as Arma-San Grupa SBS Spolka Jawna Bartczuk, Kownacki",
-    "country": "PL"
   },
   {
     "asn": 39334,
@@ -179776,7 +179741,7 @@
   },
   {
     "asn": 40980,
-    "name": "TELEMATICA Anexia Cloud Solutions GmbH",
+    "name": "TELEMATICA Telematica Internet Service Provider GmbH",
     "country": "AT"
   },
   {
@@ -180096,7 +180061,7 @@
   },
   {
     "asn": 41051,
-    "name": "FREETRANSIT Openfactory GmbH",
+    "name": "FREETRANSIT Default Gateway GmbH",
     "country": "CH"
   },
   {
@@ -181593,11 +181558,6 @@
     "asn": 41443,
     "name": "SMART-TELEKOM-AS OOO SMART-TELEKOM",
     "country": "RU"
-  },
-  {
-    "asn": 41445,
-    "name": "NETGROUND KPN B.V.",
-    "country": "NL"
   },
   {
     "asn": 41446,
@@ -187451,7 +187411,7 @@
   },
   {
     "asn": 42882,
-    "name": "SYSUP-AT SysUP IT GmbH & Co KG",
+    "name": "SYSUP-AT SysUP IT GmbH",
     "country": "AT"
   },
   {
@@ -188546,7 +188506,7 @@
   },
   {
     "asn": 43151,
-    "name": "ASCLOUDCS UAB \"STARNITA\"",
+    "name": "UPTIME UAB \"STARNITA\"",
     "country": "LT"
   },
   {
@@ -191811,8 +191771,8 @@
   },
   {
     "asn": 43955,
-    "name": "NRP-NETWORK-LLC Negah Roshan Pars Company (PJS)",
-    "country": "IR"
+    "name": "NRP-TEKNOLOJi-Limited-Sirkati Nrp Teknoloji Limited Sirkati",
+    "country": "TR"
   },
   {
     "asn": 43956,
@@ -192541,7 +192501,7 @@
   },
   {
     "asn": 44136,
-    "name": "ASODERLAND ODERLAND Webbhotell AB",
+    "name": "ASODERLAND Oderland Webbhotell AB",
     "country": "SE"
   },
   {
@@ -193785,11 +193745,6 @@
     "country": "NL"
   },
   {
-    "asn": 44438,
-    "name": "MT-AS Muenchen Ticket GmbH",
-    "country": "DE"
-  },
-  {
     "asn": 44439,
     "name": "Deksel Deksel Enterprises B.V.",
     "country": "NL"
@@ -194416,7 +194371,7 @@
   },
   {
     "asn": 44583,
-    "name": "ANDREXEN-AS CIRPACK Services SAS",
+    "name": "ANDREXEN-AS CIRPACK SAS",
     "country": "FR"
   },
   {
@@ -194591,7 +194546,7 @@
   },
   {
     "asn": 44621,
-    "name": "KOMPLEKSNAYA-BEZOPASNOST-AS PE Maxim Lysenko",
+    "name": "PML19-AS PE Maxim Lysenko",
     "country": "GE"
   },
   {
@@ -195736,7 +195691,7 @@
   },
   {
     "asn": 44877,
-    "name": "RETN-KZ-AS RETN KZ Ltd",
+    "name": "RETN-KZ-AS RETN KZ Limited",
     "country": "KZ"
   },
   {
@@ -196166,7 +196121,7 @@
   },
   {
     "asn": 44971,
-    "name": "GOETEC-AS University of Kent",
+    "name": "GOETEC-AS London and South East University Group",
     "country": "GB"
   },
   {
@@ -207246,7 +207201,7 @@
   },
   {
     "asn": 47446,
-    "name": "BCG-AS Barclays Bank lreland PLC",
+    "name": "BCG-AS Barclays Europe SE",
     "country": "IE"
   },
   {
@@ -207932,7 +207887,7 @@
   {
     "asn": 47604,
     "name": "TEST-AS Meshnet ltd.",
-    "country": "UA"
+    "country": "RU"
   },
   {
     "asn": 47605,
@@ -208033,11 +207988,6 @@
     "asn": 47627,
     "name": "NIXSK-RS NIX.CZ z.s.p.o.",
     "country": "CZ"
-  },
-  {
-    "asn": 47628,
-    "name": "DIVIDER KPN B.V.",
-    "country": "NL"
   },
   {
     "asn": 47629,
@@ -209900,11 +209850,6 @@
     "country": "AT"
   },
   {
-    "asn": 48056,
-    "name": "REDBEE-AS KPN B.V.",
-    "country": "NL"
-  },
-  {
     "asn": 48057,
     "name": "IP-SISTEMS-DOOEL-Kumanovo INTERSPACE DOOEL Skopje",
     "country": "MK"
@@ -210495,11 +210440,6 @@
     "country": "LV"
   },
   {
-    "asn": 48194,
-    "name": "NAVEST Navest GmbH",
-    "country": "CH"
-  },
-  {
     "asn": 48195,
     "name": "BRIZ-AS Blokhin Evgeniy Aleksandrovich",
     "country": "RU"
@@ -210873,11 +210813,6 @@
     "asn": 48279,
     "name": "DELTANETUA-NET-as Delta-Net LLC",
     "country": "UA"
-  },
-  {
-    "asn": 48280,
-    "name": "GLIX-AS Tom Klein",
-    "country": "DE"
   },
   {
     "asn": 48281,
@@ -213691,7 +213626,7 @@
   },
   {
     "asn": 48924,
-    "name": "SOFTERIUM-AS Global Software Investment OU",
+    "name": "PLEXELO-AS Global Software Investment OU",
     "country": "EE"
   },
   {
@@ -214026,7 +213961,7 @@
   },
   {
     "asn": 49006,
-    "name": "Systems SC ITNS.NET SRL",
+    "name": "Fostera-Digital-SRL SC ITNS.NET SRL",
     "country": "MD"
   },
   {
@@ -214826,12 +214761,12 @@
   },
   {
     "asn": 49191,
-    "name": "SOFTERIUM-AS Global Software Investment OU",
+    "name": "PLEXELO-AS Global Software Investment OU",
     "country": "EE"
   },
   {
     "asn": 49192,
-    "name": "OPENFACTORY-SECONDARY Openfactory GmbH",
+    "name": "OPENFACTORY-SECONDARY Default Gateway GmbH",
     "country": "CH"
   },
   {
@@ -215786,7 +215721,7 @@
   },
   {
     "asn": 49404,
-    "name": "RVS Russian Servers Limited",
+    "name": "RVS TEZITON LLC",
     "country": "RU"
   },
   {
@@ -225576,7 +225511,7 @@
   },
   {
     "asn": 51607,
-    "name": "IpMedia-Sochi IpMedia Sochi LTD",
+    "name": "IpMedia-Sochi IP.MEDIA-SOCHI LTD",
     "country": "RU"
   },
   {
@@ -226546,7 +226481,7 @@
   },
   {
     "asn": 51821,
-    "name": "FORTLAX Cloudist AB",
+    "name": "CLOUDIST-ASN Cloudist AB",
     "country": "SE"
   },
   {
@@ -237548,6 +237483,11 @@
     "asn": 54319,
     "name": "ARXSYSTEMS-ASN01 - Arxsystems.Io LLC",
     "country": "US"
+  },
+  {
+    "asn": 54320,
+    "name": "CATHRIX-SERVICES - Cathrix",
+    "country": "CA"
   },
   {
     "asn": 54321,
@@ -249185,11 +249125,6 @@
     "country": "SK"
   },
   {
-    "asn": 56928,
-    "name": "BIZNESFON-AS BIZNESFON LLC",
-    "country": "RU"
-  },
-  {
     "asn": 56929,
     "name": "WBC-NET WANDSWORTH-BOROUGH-COUNCIL",
     "country": "GB"
@@ -249665,11 +249600,6 @@
     "country": "UA"
   },
   {
-    "asn": 57034,
-    "name": "FIBER-SPACE Fiber Space Solutions SRL",
-    "country": "RO"
-  },
-  {
     "asn": 57035,
     "name": "Novalog Novolog (Pharm-Up 1966) Ltd",
     "country": "IL"
@@ -249698,11 +249628,6 @@
     "asn": 57041,
     "name": "KSS-Telecom-AS JSC \"ER-Telecom Holding\"",
     "country": "RU"
-  },
-  {
-    "asn": 57042,
-    "name": "NETCOMPO-AS NETCOM IT Sp. z o.o.",
-    "country": "PL"
   },
   {
     "asn": 57043,
@@ -250965,11 +250890,6 @@
     "country": "ES"
   },
   {
-    "asn": 57338,
-    "name": "FLORIANELKE Florian Elke",
-    "country": "DE"
-  },
-  {
     "asn": 57339,
     "name": "TAN-AS TAN Ltd.",
     "country": "RU"
@@ -251836,7 +251756,7 @@
   },
   {
     "asn": 57536,
-    "name": "MICROLINK MICROLINK Laszczyk Michal",
+    "name": "MICROLINK Michal Laszczyk trading as \"MICROLINK\"",
     "country": "PL"
   },
   {
@@ -252766,7 +252686,7 @@
   },
   {
     "asn": 57738,
-    "name": "HARD-AS Fonira Telekom GmbH",
+    "name": "HARD-AS Marktgemeinde Hard",
     "country": "AT"
   },
   {
@@ -254576,7 +254496,7 @@
   },
   {
     "asn": 58132,
-    "name": "DIGIDEO-AS Marco Hubert Firsching trading as digideo Computerservice",
+    "name": "IO16-AS Marco Hubert Firsching",
     "country": "DE"
   },
   {
@@ -255346,7 +255266,7 @@
   },
   {
     "asn": 58299,
-    "name": "OPENFACTORY-AS Openfactory GmbH",
+    "name": "OPENFACTORY-AS Default Gateway GmbH",
     "country": "CH"
   },
   {
@@ -260986,7 +260906,7 @@
   },
   {
     "asn": 59616,
-    "name": "BAIKAL-TELEPORT-AS Baikal Teleport Ltd",
+    "name": "BAIKAL-TELEPORT-AS Baikal Teleport LLC",
     "country": "RU"
   },
   {
@@ -261981,13 +261901,8 @@
   },
   {
     "asn": 59841,
-    "name": "PUBLIC-DNS-ASN SC ITNS.NET SRL",
+    "name": "Fostera-Digital-SRL SC ITNS.NET SRL",
     "country": "MD"
-  },
-  {
-    "asn": 59842,
-    "name": "AS_BELIEVE_DIGITAL BELIEVE SAS",
-    "country": "FR"
   },
   {
     "asn": 59843,
@@ -262506,7 +262421,7 @@
   },
   {
     "asn": 59965,
-    "name": "LEOGIS Astralus GmbH",
+    "name": "IDENTIQA-EU Astralus GmbH",
     "country": "DE"
   },
   {
@@ -263726,7 +263641,7 @@
   },
   {
     "asn": 60257,
-    "name": "OB-Telecom-Limited TalkTalk Communications Limited",
+    "name": "OB-Telecom-Limited Telecomms Remainco Limited",
     "country": "GB"
   },
   {
@@ -264477,7 +264392,7 @@
   {
     "asn": 60429,
     "name": "DN-IX Meshnet ltd.",
-    "country": "UA"
+    "country": "RU"
   },
   {
     "asn": 60430,
@@ -265136,7 +265051,7 @@
   },
   {
     "asn": 60581,
-    "name": "REBDACONS-AS SC ITNS.NET SRL",
+    "name": "Fostera-Digital-SRL SC ITNS.NET SRL",
     "country": "MD"
   },
   {
@@ -265973,11 +265888,6 @@
     "asn": 60761,
     "name": "DAHAS-AS Daha Software SRL",
     "country": "RO"
-  },
-  {
-    "asn": 60762,
-    "name": "IT1-HR-AS IT Jedan d.o.o.",
-    "country": "HR"
   },
   {
     "asn": 60763,
@@ -269537,11 +269447,6 @@
   {
     "asn": 61601,
     "name": "AS61601 - Friends Provedor de Internet LTDA",
-    "country": "BR"
-  },
-  {
-    "asn": 61602,
-    "name": "AS61602 - HLP Mobile and Worldwide Tracking Ltda",
     "country": "BR"
   },
   {
@@ -282261,7 +282166,7 @@
   },
   {
     "asn": 64457,
-    "name": "PIPEHOST-AS Matteo Fruhwald trading as PipeHost e.U.",
+    "name": "PIPEHOST-AS Matteo Fruhwald",
     "country": "AT"
   },
   {
@@ -287047,11 +286952,6 @@
   {
     "asn": 132004,
     "name": "TOUCHNET-IN - Touch Net India Pvt. Ltd.",
-    "country": "IN"
-  },
-  {
-    "asn": 132005,
-    "name": "XCELLHOST-IN - 209, Laxmi Plaza",
     "country": "IN"
   },
   {
@@ -303767,7 +303667,7 @@
   {
     "asn": 135411,
     "name": "REDGRAPESPTELTD-AS-AP - Red Grapes Pte Ltd",
-    "country": "SG"
+    "country": "BD"
   },
   {
     "asn": 135412,
@@ -318715,6 +318615,11 @@
     "country": "PK"
   },
   {
+    "asn": 138445,
+    "name": "LIGHTSPEEDHOSTING-AS-AP - Lightspeed Hosting",
+    "country": "AU"
+  },
+  {
     "asn": 138446,
     "name": "TERRASERV-TECHNOLOGIES-AS-AP - Terraserv Technologies Inc.",
     "country": "PH"
@@ -323103,6 +323008,11 @@
     "asn": 139342,
     "name": "FREEDOM-AS-AP - Freedom Furniture Australia Pty Limited",
     "country": "AU"
+  },
+  {
+    "asn": 139343,
+    "name": "WENET-AS-AP - WENET",
+    "country": "BD"
   },
   {
     "asn": 139344,
@@ -328615,11 +328525,6 @@
     "country": "ID"
   },
   {
-    "asn": 140468,
-    "name": "IDNIC-ASIATEKRA-AS-ID - PT Asia Teknologi Nusantara",
-    "country": "ID"
-  },
-  {
     "asn": 140469,
     "name": "WANET-AS-ID - PT Wahyu Adidaya Network",
     "country": "ID"
@@ -331278,6 +331183,11 @@
     "asn": 141016,
     "name": "SMIC-AS-AP - SM Investments Corporation",
     "country": "PH"
+  },
+  {
+    "asn": 141017,
+    "name": "IDNIC-NDU-ID - PT Navi Digital Utama",
+    "country": "ID"
   },
   {
     "asn": 141018,
@@ -336257,7 +336167,7 @@
   {
     "asn": 142024,
     "name": "HGCICLE-AS-AP - HGC GLOBAL COMMUNICAT IONS (CAMBODIA) COMPANY LIMIT ED",
-    "country": "KH"
+    "country": "HK"
   },
   {
     "asn": 142025,
@@ -339108,6 +339018,11 @@
     "asn": 142597,
     "name": "DONPABLO-AP-AS - Don Pablo",
     "country": "NL"
+  },
+  {
+    "asn": 142598,
+    "name": "JONESRADIOLOGY-AS-AP - JONES RADIOLOGY",
+    "country": "AU"
   },
   {
     "asn": 142599,
@@ -373240,6 +373155,11 @@
     "country": "BD"
   },
   {
+    "asn": 149434,
+    "name": "FIBNEX-AS-AP - Fibnex Technologies (Pvt) Ltd.",
+    "country": "PK"
+  },
+  {
     "asn": 149436,
     "name": "RANONLINE-AS-AP - RAN Online",
     "country": "BD"
@@ -375268,6 +375188,11 @@
     "asn": 149844,
     "name": "CONNECT-AS-AP - Connect Communication",
     "country": "PK"
+  },
+  {
+    "asn": 149845,
+    "name": "IDNIC-SMNET-ID - PT Swadaya Muda Network",
+    "country": "ID"
   },
   {
     "asn": 149846,
@@ -401465,6 +401390,116 @@
     "country": "PK"
   },
   {
+    "asn": 155146,
+    "name": "RRFONLINE-AS-AP - RRF ONLINE",
+    "country": "BD"
+  },
+  {
+    "asn": 155147,
+    "name": "IDNIC-SDTI-ID - PT Sahabat Digital Telekomunikasi Indonesia",
+    "country": "ID"
+  },
+  {
+    "asn": 155148,
+    "name": "IDNIC-NIAOU-ID - PT Gunung Jimat Group",
+    "country": "ID"
+  },
+  {
+    "asn": 155149,
+    "name": "IDNIC-DACENID-ID - PT DATA CENTER PROVIDER",
+    "country": "ID"
+  },
+  {
+    "asn": 155150,
+    "name": "IDNIC-AXIONET-ID - PT AXIONET TEKNOLOGI INDONESIA",
+    "country": "ID"
+  },
+  {
+    "asn": 155151,
+    "name": "IDNIC-TIERRANET-ID - PT TIERRA MEDIA NETWORK",
+    "country": "ID"
+  },
+  {
+    "asn": 155152,
+    "name": "MASCOM-VN - Mascom Investment and Technology Joint Stock Company",
+    "country": "VN"
+  },
+  {
+    "asn": 155153,
+    "name": "HOLA-VN - Hola Group Co., Ltd.",
+    "country": "VN"
+  },
+  {
+    "asn": 155154,
+    "name": "SNTECHNOLOGIES-AS-AP - S N Technologies",
+    "country": "IN"
+  },
+  {
+    "asn": 155155,
+    "name": "WORKREPOPTYLTD-AS-AP - Workrepo Pty Ltd",
+    "country": "AU"
+  },
+  {
+    "asn": 155156,
+    "name": "DIGITALLINK-AS-AP - Digital Link",
+    "country": "BD"
+  },
+  {
+    "asn": 155157,
+    "name": "APLLOGISTICSLTD-AS-AP - APL Logistics Ltd",
+    "country": "SG"
+  },
+  {
+    "asn": 155158,
+    "name": "IDNIC-BHITARA-ID - PT Bahtera Tirta Raya Media",
+    "country": "ID"
+  },
+  {
+    "asn": 155159,
+    "name": "ETHERDARK-AS-AP - ETHERDARK",
+    "country": "BD"
+  },
+  {
+    "asn": 155160,
+    "name": "AIR1-AS-AP - Air Network Private Limited",
+    "country": "NP"
+  },
+  {
+    "asn": 155161,
+    "name": "IDNIC-AIMNET-ID - PT Asykhi Intergrated Media",
+    "country": "ID"
+  },
+  {
+    "asn": 155162,
+    "name": "NNBPL-IN - N4NET BROADBAND PRIVATE LIMITED",
+    "country": "IN"
+  },
+  {
+    "asn": 155163,
+    "name": "IDNIC-ALGOID-ID - PT Algoritma Inti Digital",
+    "country": "ID"
+  },
+  {
+    "asn": 155164,
+    "name": "IDNIC-FREENET-ID - PT Freenet Master Teknologi",
+    "country": "ID"
+  },
+  {
+    "asn": 155165,
+    "name": "SOFTINSIGHTIT-AS-AP - Soft Insight IT",
+    "country": "BD"
+  },
+  {
+    "asn": 155166,
+    "name": "IDNIC-ALINIA-ID - PT Alina Telekomunikasi Network",
+    "country": "ID"
+  },
+  {
+    "asn": 155167,
+    "name": "OPALTEL1-AS-AP - OPALTEL (PRIVATE) LIMITED",
+    "country": "PK"
+  },
+  {
     "asn": 196608,
     "name": "INTERNIC2 INTERNET AG Global Network",
     "country": "DE"
@@ -403281,7 +403316,7 @@
   },
   {
     "asn": 197169,
-    "name": "TaxNet-AS ZAO TaxNet",
+    "name": "TaxNet-AS SKB Kontur Production JSC",
     "country": "RU"
   },
   {
@@ -403918,11 +403953,6 @@
     "asn": 197299,
     "name": "Novacard-NN-Grebnoy NovaCard JSC",
     "country": "RU"
-  },
-  {
-    "asn": 197300,
-    "name": "Turbo-as JAROSLAW JANCZAK trading as FHUP \"TURBO\"",
-    "country": "PL"
   },
   {
     "asn": 197301,
@@ -407611,8 +407641,8 @@
   },
   {
     "asn": 198065,
-    "name": "CSCOverseas CSCBank SAL",
-    "country": "LB"
+    "name": "CSCOverseas CSC Europe Limited",
+    "country": "CY"
   },
   {
     "asn": 198066,
@@ -409131,7 +409161,7 @@
   },
   {
     "asn": 198392,
-    "name": "PICAS-KW Petrochemical Industries Co. /Shareholding Public",
+    "name": "PICAS-KW Petrochemical Industries Company (PIC)",
     "country": "KW"
   },
   {
@@ -412806,7 +412836,7 @@
   },
   {
     "asn": 199164,
-    "name": "TIPICALL-AS TalkTalk Communications Limited",
+    "name": "TIPICALL-AS Telecomms Remainco Limited",
     "country": "GB"
   },
   {
@@ -413371,7 +413401,7 @@
   },
   {
     "asn": 199283,
-    "name": "UKSCOMMS-AS STRUCTURED COMMUNICATIONS LIMITED",
+    "name": "UKSCOMMS-AS Southern Communications Ltd",
     "country": "GB"
   },
   {
@@ -417286,7 +417316,7 @@
   },
   {
     "asn": 200104,
-    "name": "petaldata PETALDATA LTD",
+    "name": "petal Petaldata, Ltd.",
     "country": "GB"
   },
   {
@@ -417861,7 +417891,7 @@
   },
   {
     "asn": 200223,
-    "name": "ETHERON Lars Jannick Volkers trading as Etheron Hosting",
+    "name": "ETHERON 64IP B.V.",
     "country": "NL"
   },
   {
@@ -419946,7 +419976,7 @@
   },
   {
     "asn": 200665,
-    "name": "hfestenergi Hammerfest Energi Bredbaand AS",
+    "name": "TeneoHammerfest TENEO DIGITAL AS",
     "country": "NO"
   },
   {
@@ -420795,11 +420825,6 @@
     "country": "DE"
   },
   {
-    "asn": 200843,
-    "name": "NSH-MGN-AS New Stefal Holding SAS",
-    "country": "FR"
-  },
-  {
     "asn": 200844,
     "name": "SA-AS STUDENT AGENCY k.s.",
     "country": "CZ"
@@ -421111,7 +421136,7 @@
   },
   {
     "asn": 200909,
-    "name": "WUNDERMAN-THOMPSON-TECHNOLOGY-ASN Wunderman Thompson Technology Sp. z o.o.",
+    "name": "WUNDERMAN-THOMPSON-TECHNOLOGY-ASN WPP Enterprise Solutions Sp. z o.o.",
     "country": "PL"
   },
   {
@@ -423196,7 +423221,7 @@
   },
   {
     "asn": 201346,
-    "name": "todoencloud TODO EN CLOUD SL",
+    "name": "todoencloud Insynergy Consulting Espana SAU",
     "country": "ES"
   },
   {
@@ -424420,11 +424445,6 @@
     "country": "SK"
   },
   {
-    "asn": 201604,
-    "name": "DIGITALRIVER-SE-ASN01 Worldline Sweden AB",
-    "country": "SE"
-  },
-  {
     "asn": 201605,
     "name": "VIAPOSTSERVICES Viapost SAS",
     "country": "FR"
@@ -425156,7 +425176,7 @@
   },
   {
     "asn": 201754,
-    "name": "BLUEKOM BLUEKOM - Tomasz Wasniewski",
+    "name": "BLUEKOM Tomasz Wasniewski trading as BLUEKOM",
     "country": "PL"
   },
   {
@@ -425193,11 +425213,6 @@
     "asn": 201762,
     "name": "RBK-AS Royal Borough of Kingston Council",
     "country": "GB"
-  },
-  {
-    "asn": 201763,
-    "name": "DAYHLTD-AS U FAI CHAN",
-    "country": "MO"
   },
   {
     "asn": 201764,
@@ -427130,11 +427145,6 @@
     "country": "PL"
   },
   {
-    "asn": 202163,
-    "name": "altarek AL TAREK ENERGY SPC",
-    "country": "OM"
-  },
-  {
     "asn": 202164,
     "name": "NETCUBE Netcube LLC",
     "country": "RU"
@@ -428596,7 +428606,7 @@
   },
   {
     "asn": 202469,
-    "name": "CLOUD SC ITNS.NET SRL",
+    "name": "Fostera-Digital-SRL SC ITNS.NET SRL",
     "country": "MD"
   },
   {
@@ -428791,7 +428801,7 @@
   },
   {
     "asn": 202511,
-    "name": "HOSTING SC ITNS.NET SRL",
+    "name": "Fostera-Digital-SRL SC ITNS.NET SRL",
     "country": "MD"
   },
   {
@@ -430160,11 +430170,6 @@
     "country": "NL"
   },
   {
-    "asn": 202795,
-    "name": "Trans-Missia_AS \"Trans-Missia\" LLC",
-    "country": "RU"
-  },
-  {
     "asn": 202796,
     "name": "JSR-IT-BV JSR IT B.V.",
     "country": "NL"
@@ -430786,8 +430791,8 @@
   },
   {
     "asn": 202927,
-    "name": "RZ Cloud PBX Solutions TOO",
-    "country": "KZ"
+    "name": "RZ Kanal LLC",
+    "country": "RU"
   },
   {
     "asn": 202928,
@@ -430821,7 +430826,7 @@
   },
   {
     "asn": 202934,
-    "name": "MUNTEANU-AS SINCITY HOSTING LLC",
+    "name": "SINCITY-AS SINCITY HOSTING LLC",
     "country": "US"
   },
   {
@@ -431266,7 +431271,7 @@
   },
   {
     "asn": 203025,
-    "name": "ASN-COLOCATION SC ITNS.NET SRL",
+    "name": "Fostera-Digital-SRL SC ITNS.NET SRL",
     "country": "MD"
   },
   {
@@ -431401,7 +431406,7 @@
   },
   {
     "asn": 203056,
-    "name": "TTBNGVS TalkTalk Communications Limited",
+    "name": "TTBNGVS Telecomms Remainco Limited",
     "country": "GB"
   },
   {
@@ -432250,11 +432255,6 @@
     "country": "ES"
   },
   {
-    "asn": 203245,
-    "name": "DIGITALRIVER-SE-ASN02 Worldline Sweden AB",
-    "country": "SE"
-  },
-  {
     "asn": 203246,
     "name": "Mobillan-sat MOBILLAN-SAT Informatikai, Kereskedelmi es Szolgaltato Kft",
     "country": "HU"
@@ -432930,11 +432930,6 @@
     "country": "RU"
   },
   {
-    "asn": 203388,
-    "name": "KPN-365 KPN B.V.",
-    "country": "NL"
-  },
-  {
     "asn": 203389,
     "name": "BARTSAT-AS TELEWIZJA KABLOWA \"BART-SAT\"-STOWARZYSZENIE W BARTOSZYCACH",
     "country": "PL"
@@ -433510,11 +433505,6 @@
     "country": "RU"
   },
   {
-    "asn": 203511,
-    "name": "AS-OZBAY OZBAY BILISIM INTERNET HIZMETLERI LIMITED SIRKETI",
-    "country": "TR"
-  },
-  {
     "asn": 203512,
     "name": "ds DEL Systems d.o.o",
     "country": "RS"
@@ -434066,7 +434056,7 @@
   },
   {
     "asn": 203624,
-    "name": "COLOCATION-CORPO SC ITNS.NET SRL",
+    "name": "Fostera-Digital-SRL SC ITNS.NET SRL",
     "country": "MD"
   },
   {
@@ -434391,7 +434381,7 @@
   },
   {
     "asn": 203693,
-    "name": "EBS-INTEGRATOR EBS INTEGRATOR SRL",
+    "name": "SAVASOFT EBS INTEGRATOR SRL",
     "country": "MD"
   },
   {
@@ -435470,11 +435460,6 @@
     "country": "CH"
   },
   {
-    "asn": 203915,
-    "name": "ISHRAK-203915 Ishrak Rahman",
-    "country": "BD"
-  },
-  {
     "asn": 203916,
     "name": "Avina-Group Hamed Manavi Haghighi",
     "country": "IR"
@@ -435511,7 +435496,7 @@
   },
   {
     "asn": 203923,
-    "name": "HOYOVERSE-AS HOYOVERSE NETWORK LTD",
+    "name": "Suzukumo-AS SUZUKUMO NETWORK LTD",
     "country": "GB"
   },
   {
@@ -438381,7 +438366,7 @@
   },
   {
     "asn": 204515,
-    "name": "CRANS Association Crans",
+    "name": "CRANS Association pour l'union des reseaux des residences etudiantes (AURORE)",
     "country": "FR"
   },
   {
@@ -441326,7 +441311,7 @@
   },
   {
     "asn": 205124,
-    "name": "COLOCATION SC ITNS.NET SRL",
+    "name": "Fostera-Digital-SRL SC ITNS.NET SRL",
     "country": "MD"
   },
   {
@@ -444686,7 +444671,7 @@
   },
   {
     "asn": 205835,
-    "name": "COLOCATION SC ITNS.NET SRL",
+    "name": "Fostera-Digital-SRL SC ITNS.NET SRL",
     "country": "MD"
   },
   {
@@ -445026,7 +445011,7 @@
   },
   {
     "asn": 205911,
-    "name": "HOSTING SC ITNS.NET SRL",
+    "name": "Fostera-Digital-SRL SC ITNS.NET SRL",
     "country": "MD"
   },
   {
@@ -445521,7 +445506,7 @@
   },
   {
     "asn": 206017,
-    "name": "HOSTING SC ITNS.NET SRL",
+    "name": "Fostera-Digital-SRL SC ITNS.NET SRL",
     "country": "MD"
   },
   {
@@ -445771,7 +445756,7 @@
   },
   {
     "asn": 206068,
-    "name": "HOSTING SC ITNS.NET SRL",
+    "name": "Fostera-Digital-SRL SC ITNS.NET SRL",
     "country": "MD"
   },
   {
@@ -445793,11 +445778,6 @@
     "asn": 206072,
     "name": "KAJETAN Kajetan Staszkiewicz",
     "country": "PL"
-  },
-  {
-    "asn": 206073,
-    "name": "driemusk-1 3MUSK B.V.",
-    "country": "NL"
   },
   {
     "asn": 206074,
@@ -445856,7 +445836,7 @@
   },
   {
     "asn": 206085,
-    "name": "HOSTING SC ITNS.NET SRL",
+    "name": "Fostera-Digital-SRL SC ITNS.NET SRL",
     "country": "MD"
   },
   {
@@ -448061,12 +448041,12 @@
   },
   {
     "asn": 206551,
-    "name": "BUTTER Thomas Butter",
+    "name": "BUTTER Huangyou Verwaltungs GmbH",
     "country": "DE"
   },
   {
     "asn": 206552,
-    "name": "ITNS-COLOCATION SC ITNS.NET SRL",
+    "name": "Fostera-Digital-SRL SC ITNS.NET SRL",
     "country": "MD"
   },
   {
@@ -448401,7 +448381,7 @@
   },
   {
     "asn": 206622,
-    "name": "ITNS-TECHNOLOGIES SC ITNS.NET SRL",
+    "name": "Fostera-Digital-SRL SC ITNS.NET SRL",
     "country": "MD"
   },
   {
@@ -449436,7 +449416,7 @@
   },
   {
     "asn": 206847,
-    "name": "TRANZIT SC ITNS.NET SRL",
+    "name": "Fostera-Digital-SRL SC ITNS.NET SRL",
     "country": "MD"
   },
   {
@@ -452501,8 +452481,8 @@
   },
   {
     "asn": 207498,
-    "name": "DE-EXPERT Expert Mark GmbH",
-    "country": "DE"
+    "name": "DE-EXPERT EXPERT MARK FZ-LLC",
+    "country": "AE"
   },
   {
     "asn": 207499,
@@ -454501,13 +454481,8 @@
   },
   {
     "asn": 207946,
-    "name": "ASHUECK Hydro Building Systems Ludenscheid GmbH",
+    "name": "ASHUECK Hydro Building Systems Germany GmbH",
     "country": "DE"
-  },
-  {
-    "asn": 207947,
-    "name": "KARLUNLIMITED Karl Unlimited AB",
-    "country": "SE"
   },
   {
     "asn": 207948,
@@ -457341,7 +457316,7 @@
   },
   {
     "asn": 208559,
-    "name": "ipbcdn IPB Internet Provider in Berlin GmbH",
+    "name": "ipbcdn Connaxion Germany GmbH",
     "country": "DE"
   },
   {
@@ -458921,7 +458896,7 @@
   },
   {
     "asn": 208895,
-    "name": "intelligencehs Intelligence Hosting Services Limited",
+    "name": "renewtech Renewtech Limited",
     "country": "GB"
   },
   {
@@ -461646,7 +461621,7 @@
   },
   {
     "asn": 209479,
-    "name": "GTO GROUPE TELECOMS DE L OUEST SAS",
+    "name": "GTO KOESIO Networks SAS",
     "country": "FR"
   },
   {
@@ -462261,7 +462236,7 @@
   },
   {
     "asn": 209604,
-    "name": "ZENIX 2E TELEKOMUNIKASYON LTD STI",
+    "name": "ZENIX ZENIX VERI MERKEZLERI HIZMETLERI VE LIMITED SIRKETI",
     "country": "TR"
   },
   {
@@ -463906,7 +463881,7 @@
   },
   {
     "asn": 209945,
-    "name": "MDIX SC ITNS.NET SRL",
+    "name": "Fostera-Digital-SRL SC ITNS.NET SRL",
     "country": "MD"
   },
   {
@@ -464016,8 +463991,8 @@
   },
   {
     "asn": 209969,
-    "name": "cscgr CSCBank SAL",
-    "country": "LB"
+    "name": "cscgr CSC Europe Limited",
+    "country": "CY"
   },
   {
     "asn": 209970,
@@ -464296,7 +464271,7 @@
   },
   {
     "asn": 210027,
-    "name": "HOSTING SC ITNS.NET SRL",
+    "name": "Fostera-Digital-SRL SC ITNS.NET SRL",
     "country": "MD"
   },
   {
@@ -468080,16 +468055,6 @@
     "country": "TR"
   },
   {
-    "asn": 210836,
-    "name": "ASTROPHAGE Edward Behling",
-    "country": "US"
-  },
-  {
-    "asn": 210837,
-    "name": "ROYA-Communications-and-Internet-Services-Company-Ltd ROYA Communications and Internet Services Company Ltd.",
-    "country": "IQ"
-  },
-  {
     "asn": 210838,
     "name": "Skyline Nama Engineering & Projects (FZC)",
     "country": "AE"
@@ -469216,7 +469181,7 @@
   },
   {
     "asn": 211084,
-    "name": "RFCOM RF COM S.R.L.",
+    "name": "RFCOM RXT Srl",
     "country": "IT"
   },
   {
@@ -471191,7 +471156,7 @@
   },
   {
     "asn": 211510,
-    "name": "RDI-AT Roman Franz Dissauer trading as RDI Solutions e.U.",
+    "name": "RDI-AT RDI Solutions GmbH",
     "country": "AT"
   },
   {
@@ -471943,11 +471908,6 @@
     "asn": 211671,
     "name": "PETER-HURTENBACH Peter Hurtenbach",
     "country": "DE"
-  },
-  {
-    "asn": 211672,
-    "name": "VSSR2-AS VNET Systems s. r. o.",
-    "country": "SK"
   },
   {
     "asn": 211673,
@@ -475300,11 +475260,6 @@
     "country": "KR"
   },
   {
-    "asn": 212389,
-    "name": "MIKENETWORKS-AS2 MikeNetworks S.a r.l.-S.",
-    "country": "LU"
-  },
-  {
     "asn": 212390,
     "name": "CentralNic-Anycast-J CentralNic Ltd",
     "country": "GB"
@@ -475563,11 +475518,6 @@
     "asn": 212447,
     "name": "SENECA Seneca B.V.",
     "country": "NL"
-  },
-  {
-    "asn": 212448,
-    "name": "turkbil Turkbil Teknoloji Ltd. Sti.",
-    "country": "TR"
   },
   {
     "asn": 212449,
@@ -476151,7 +476101,7 @@
   },
   {
     "asn": 212579,
-    "name": "IPEXIA-AS Koesio Aura Telecom SAS",
+    "name": "IPEXIA-AS KOESIO Networks SAS",
     "country": "FR"
   },
   {
@@ -476768,11 +476718,6 @@
     "asn": 212710,
     "name": "TeamViewer-AMEA TeamViewer Germany GmbH",
     "country": "DE"
-  },
-  {
-    "asn": 212711,
-    "name": "NETSPAWN Daniel Terrence Thorpe",
-    "country": "GB"
   },
   {
     "asn": 212712,
@@ -479261,7 +479206,7 @@
   },
   {
     "asn": 213256,
-    "name": "CloudtASN Amal Kabha trading as Computerisation and Bookkeeping Services",
+    "name": "CloudtASN A.M.K Cloud Technologies ltd",
     "country": "IL"
   },
   {
@@ -482441,7 +482386,7 @@
   },
   {
     "asn": 213991,
-    "name": "BCG2-AS Barclays Bank lreland PLC",
+    "name": "BCG2-AS Barclays Europe SE",
     "country": "IE"
   },
   {
@@ -486690,19 +486635,9 @@
     "country": "IL"
   },
   {
-    "asn": 214992,
-    "name": "RDDG-NET-AS Malte Reddig",
-    "country": "DE"
-  },
-  {
     "asn": 214993,
     "name": "DPSH Dade Pardazan Shabake Hamon PJS",
     "country": "IR"
-  },
-  {
-    "asn": 214994,
-    "name": "HectorCuellarVerdet Hector Cuellar Verdet",
-    "country": "ES"
   },
   {
     "asn": 214996,
@@ -489025,11 +488960,6 @@
     "country": "TW"
   },
   {
-    "asn": 215531,
-    "name": "KOMUTA-ASN Komuta Savunma Yuksek Teknoloji Limited Sirketi",
-    "country": "TR"
-  },
-  {
     "asn": 215533,
     "name": "zaitoontech LLC Zaitoon technology",
     "country": "TJ"
@@ -489296,7 +489226,7 @@
   },
   {
     "asn": 215594,
-    "name": "WORLDBUS-NETHERLANDS TradeZone LLC",
+    "name": "WORLDBUS-EU TradeZone LLC",
     "country": "GE"
   },
   {
@@ -490018,11 +489948,6 @@
     "asn": 215750,
     "name": "TENONET DAQIAN HUANG",
     "country": "CN"
-  },
-  {
-    "asn": 215751,
-    "name": "GTS Gorodskie Televizionnye Seti LLC",
-    "country": "RU"
   },
   {
     "asn": 215752,
@@ -491696,8 +491621,8 @@
   },
   {
     "asn": 216127,
-    "name": "NUXT-AS INTERNATIONAL HOSTING COMPANY LIMITED",
-    "country": "GB"
+    "name": "NUXT-AS NEWINFO SYSTEMS GLOBAL LLC",
+    "country": "AM"
   },
   {
     "asn": 216128,
@@ -491878,11 +491803,6 @@
     "asn": 216163,
     "name": "yemekpay-as Yemek Pay Elektronik Para ve Odeme Hizmetleri Anonim Sirketi",
     "country": "TR"
-  },
-  {
-    "asn": 216164,
-    "name": "C1V-ISP Cinzia Tocci trading as Lumanex Srl",
-    "country": "IT"
   },
   {
     "asn": 216165,
@@ -492816,7 +492736,7 @@
   },
   {
     "asn": 216383,
-    "name": "OnlineServer2 ONLINE SERVER TELEKOMUNIKASYON LIMITED SIRKETI",
+    "name": "OnlineServer ONLINE SERVER TELEKOMUNIKASYON LIMITED SIRKETI",
     "country": "TR"
   },
   {
@@ -493075,11 +492995,6 @@
     "country": "TR"
   },
   {
-    "asn": 216437,
-    "name": "BRILLBAND-AS Brillband Limited",
-    "country": "GB"
-  },
-  {
     "asn": 216438,
     "name": "HLNETWORKING-AS Raphael LAURENS",
     "country": "FR"
@@ -493253,6 +493168,341 @@
     "asn": 216475,
     "name": "nktelecom NKtelecom INC",
     "country": "US"
+  },
+  {
+    "asn": 217885,
+    "name": "NAING NAING S.A.S",
+    "country": "CO"
+  },
+  {
+    "asn": 217886,
+    "name": "RETN-Networks-KZ RETN Networks KZ Limited",
+    "country": "KZ"
+  },
+  {
+    "asn": 217887,
+    "name": "Yzsunucum Ufuk Ince trading as YzSunucum",
+    "country": "TR"
+  },
+  {
+    "asn": 217888,
+    "name": "IMP-DIGITAL-GROUP-AS IMP DIGITAL GROUP LIMITED",
+    "country": "GB"
+  },
+  {
+    "asn": 217889,
+    "name": "Minkyu Minkyu Kim",
+    "country": "KR"
+  },
+  {
+    "asn": 217890,
+    "name": "STI-AS Salimov Timur Ilshatovich",
+    "country": "RU"
+  },
+  {
+    "asn": 217891,
+    "name": "COREGRID Coregrid Networks LLC",
+    "country": "US"
+  },
+  {
+    "asn": 217892,
+    "name": "NICHI-AS Juncheng Cao",
+    "country": "US"
+  },
+  {
+    "asn": 217893,
+    "name": "DATA2DATA Rush Connect FZE",
+    "country": "AE"
+  },
+  {
+    "asn": 217894,
+    "name": "HYW-CN Shanghai HYW Communication Technology Co., Ltd.",
+    "country": "CN"
+  },
+  {
+    "asn": 217895,
+    "name": "ILYAM-AS IP Melnikov Ilya Pavlovich",
+    "country": "RU"
+  },
+  {
+    "asn": 217896,
+    "name": "LBL Lignano Banda Larga Srl",
+    "country": "IT"
+  },
+  {
+    "asn": 217897,
+    "name": "ELMES-AS ELMES TEC CONSULTING LTD",
+    "country": "GB"
+  },
+  {
+    "asn": 217898,
+    "name": "EDEN-JP-AS Haoyang Li",
+    "country": "JP"
+  },
+  {
+    "asn": 217899,
+    "name": "COREVIX COREVIX LTD",
+    "country": "GB"
+  },
+  {
+    "asn": 217900,
+    "name": "NBADNJAR-AS Nebojsa Badnjar",
+    "country": "RS"
+  },
+  {
+    "asn": 217901,
+    "name": "BEANFIBRE Scaleblade, Ltd.",
+    "country": "GB"
+  },
+  {
+    "asn": 217902,
+    "name": "SVEE-CONSULTING-AS Nils Andreas Svee trading as Svee Consulting",
+    "country": "NO"
+  },
+  {
+    "asn": 217903,
+    "name": "GLOBALDOTS-AS GlobalDots International Ltd",
+    "country": "CY"
+  },
+  {
+    "asn": 217904,
+    "name": "ARETE-ORTHOPAEDICS-LTD ARETE ORTHOPAEDICS LTD",
+    "country": "GB"
+  },
+  {
+    "asn": 217905,
+    "name": "VeltrionTechnologies-as Veltrion Technologies Ltd",
+    "country": "WS"
+  },
+  {
+    "asn": 217906,
+    "name": "Olilo-Consumer Olilo UK & Ireland Ltd.",
+    "country": "GB"
+  },
+  {
+    "asn": 217907,
+    "name": "HUANGYU-AS Yijia Cheng",
+    "country": "CN"
+  },
+  {
+    "asn": 217908,
+    "name": "NEXTNETWORKS-INC Next Networks Inc.",
+    "country": "US"
+  },
+  {
+    "asn": 217909,
+    "name": "MEDV Marco Hajek trading as Managed EDV Hajek",
+    "country": "CH"
+  },
+  {
+    "asn": 217910,
+    "name": "NEXAMIND Younes Balah trading as NEXAMIND FOR AI STUDIES AND CONSULTANCY",
+    "country": "AE"
+  },
+  {
+    "asn": 217911,
+    "name": "IEDN-AS IEDN Privatinstitut zur Forderung und Entwicklung offentlicher digitaler Netze gGmbH",
+    "country": "DE"
+  },
+  {
+    "asn": 217912,
+    "name": "Mev-ISP MEVSPACE sp. z o.o.",
+    "country": "PL"
+  },
+  {
+    "asn": 217913,
+    "name": "Majkowski Aleksander Majkowski",
+    "country": "PL"
+  },
+  {
+    "asn": 217914,
+    "name": "Richter-AS Richter Gedeon Nyrt.",
+    "country": "HU"
+  },
+  {
+    "asn": 217915,
+    "name": "HOSTFIX-AS Hostfix Bilisim Teknolojileri Limited Sirketi",
+    "country": "TR"
+  },
+  {
+    "asn": 217916,
+    "name": "SUBNETPANEL-EU Hop Bilisim Teknolojileri Anonim Sirketi",
+    "country": "TR"
+  },
+  {
+    "asn": 217917,
+    "name": "RESANCLOUD Mario Fedato",
+    "country": "BR"
+  },
+  {
+    "asn": 217918,
+    "name": "PROXPANEL-NET ProxPanel LLC",
+    "country": "US"
+  },
+  {
+    "asn": 217919,
+    "name": "ALTIVANETWORKSLTD Altiva Networks Ltd",
+    "country": "HK"
+  },
+  {
+    "asn": 217920,
+    "name": "COMMITCONFIRMED-AS Fusix Holding B.V.",
+    "country": "NL"
+  },
+  {
+    "asn": 217921,
+    "name": "ATLANTIX-RS Atlantis Telekomunikasyon Bilisim Hizmetleri San. ve Tic. Ltd. Sti.",
+    "country": "TR"
+  },
+  {
+    "asn": 217922,
+    "name": "N3XTHOP Tim-Niklas Koch",
+    "country": "DE"
+  },
+  {
+    "asn": 217923,
+    "name": "TECHNOBRIDGE-AS-2 SIA 3ENITH",
+    "country": "LV"
+  },
+  {
+    "asn": 217924,
+    "name": "APPATECH-NET APPA TECH LLC",
+    "country": "AM"
+  },
+  {
+    "asn": 217925,
+    "name": "ANKRO-AS ANKRO PRODUCTS LTD",
+    "country": "GB"
+  },
+  {
+    "asn": 217926,
+    "name": "DEWA Dubai Electricity and Water Authority",
+    "country": "AE"
+  },
+  {
+    "asn": 217927,
+    "name": "ORQOO 2Gig Technology Ltd",
+    "country": "GB"
+  },
+  {
+    "asn": 217928,
+    "name": "RO-ONBITMEDIAS-20261126 ONBIT MEDIA S.R.L.",
+    "country": "RO"
+  },
+  {
+    "asn": 217929,
+    "name": "ACPTL-AS JOINT-STOCK COMPANY AROWANA CAPITAL",
+    "country": "RU"
+  },
+  {
+    "asn": 217930,
+    "name": "AS_PRIOLKAR Varun Sinai Priolkar",
+    "country": "CA"
+  },
+  {
+    "asn": 217931,
+    "name": "BREPO Brepo Sp. z o.o.",
+    "country": "PL"
+  },
+  {
+    "asn": 217932,
+    "name": "UP-LED-AS UP LED sp. z o. o.",
+    "country": "PL"
+  },
+  {
+    "asn": 217933,
+    "name": "ANGEL-NET ANGEL MESH LTD",
+    "country": "GB"
+  },
+  {
+    "asn": 217934,
+    "name": "TECHDUCK TechDuck Inc.",
+    "country": "US"
+  },
+  {
+    "asn": 217935,
+    "name": "VENTRIXA-DIGITAL VENTRIXA DIGITAL LTD",
+    "country": "GB"
+  },
+  {
+    "asn": 217936,
+    "name": "AI7KU Panagiotis Michail Plessas",
+    "country": "GR"
+  },
+  {
+    "asn": 217937,
+    "name": "FR-VICTORBOISRA-20261127 Victor Boisrame",
+    "country": "FR"
+  },
+  {
+    "asn": 217938,
+    "name": "KL-KDP Kaspersky Lab Switzerland GmbH",
+    "country": "CH"
+  },
+  {
+    "asn": 217939,
+    "name": "ANYHOP-AS ANYHOP LTD",
+    "country": "GB"
+  },
+  {
+    "asn": 217940,
+    "name": "MY-NETWORK SEUNGHWAN GWON",
+    "country": "KR"
+  },
+  {
+    "asn": 217941,
+    "name": "OVH-TEST OVH SAS",
+    "country": "FR"
+  },
+  {
+    "asn": 217942,
+    "name": "BEA-AS Bayanova Elizaveta Alekseevna",
+    "country": "RU"
+  },
+  {
+    "asn": 217943,
+    "name": "IRAQISYSTEM-LLC Iraqi system company for information technology and modern techniques Ltd",
+    "country": "IQ"
+  },
+  {
+    "asn": 217944,
+    "name": "TJ-PESHARAVIASR-20261114 Pesharavi Asr LLC",
+    "country": "TJ"
+  },
+  {
+    "asn": 217945,
+    "name": "WEXNET ILIA KARAKULOV",
+    "country": "RU"
+  },
+  {
+    "asn": 217946,
+    "name": "BWN-AS JIANG Zhouyuan",
+    "country": "CN"
+  },
+  {
+    "asn": 217947,
+    "name": "Madoka-Network Dmitrii Pavlidi",
+    "country": "RU"
+  },
+  {
+    "asn": 217948,
+    "name": "Velantis Velantis Ltd.",
+    "country": "BZ"
+  },
+  {
+    "asn": 217949,
+    "name": "DEDINETWORKS Dedi Networks LTD",
+    "country": "GB"
+  },
+  {
+    "asn": 217950,
+    "name": "AS3303 HUPAC INTERMODAL SA",
+    "country": "CH"
+  },
+  {
+    "asn": 217951,
+    "name": "CLICKUSTA LLC CLICKUSTA",
+    "country": "AZ"
   },
   {
     "asn": 217952,
@@ -493466,8 +493716,8 @@
   },
   {
     "asn": 217994,
-    "name": "raix-AS Ion Russu",
-    "country": "MD"
+    "name": "raix-AS RaiX Group Limited",
+    "country": "GB"
   },
   {
     "asn": 217995,
@@ -493616,7 +493866,7 @@
   },
   {
     "asn": 218024,
-    "name": "NO-EEAAS-20261118 EEA AS",
+    "name": "SYSTEMCROSSING-COM EEA AS",
     "country": "NO"
   },
   {
@@ -500756,7 +501006,7 @@
   },
   {
     "asn": 219481,
-    "name": "Sinlege Krzysztof Manczak",
+    "name": "Sinlege Sinlege sp. z o.o.",
     "country": "PL"
   },
   {
@@ -504142,11 +504392,6 @@
   {
     "asn": 262955,
     "name": "AS262955 - VERAO COMUNICACOES EIRELI ME",
-    "country": "BR"
-  },
-  {
-    "asn": 262957,
-    "name": "AS262957 - 8-Bit Informatica e Provedor LTDA",
     "country": "BR"
   },
   {
@@ -509380,11 +509625,6 @@
     "country": "BR"
   },
   {
-    "asn": 264230,
-    "name": "AS264230 - INTERSUL TELECOM COMUNICACOES EIRELI ME",
-    "country": "BR"
-  },
-  {
     "asn": 264231,
     "name": "AS264231 - SAGA FIBRA COMUNICACAO LTDA",
     "country": "BR"
@@ -509482,11 +509722,6 @@
   {
     "asn": 264255,
     "name": "AS264255 - INTERFIBRAS TELECOMUNICACOES LTDA",
-    "country": "BR"
-  },
-  {
-    "asn": 264256,
-    "name": "AS264256 - SNOWLAND PARTICIPACOES E CONSULTORIA LTDA",
     "country": "BR"
   },
   {
@@ -516525,11 +516760,6 @@
     "country": "BR"
   },
   {
-    "asn": 265892,
-    "name": "AS265892 - Telbe Telecom Valinhos LTDA",
-    "country": "BR"
-  },
-  {
     "asn": 265894,
     "name": "AS265894 - PORTAL.COM SERVICOS DE TELECOMUNICACOES E INFORMAT",
     "country": "BR"
@@ -522870,11 +523100,6 @@
     "country": "BR"
   },
   {
-    "asn": 267391,
-    "name": "AS267391 - ALL KEYS COMERCIO DE EQUIPAMENTOS DE INFORMATICA L",
-    "country": "BR"
-  },
-  {
     "asn": 267392,
     "name": "AS267392 - RIO GRANDE DO SUL PROCURADORIA GERAL DE JUSTICA",
     "country": "BR"
@@ -526112,11 +526337,6 @@
   {
     "asn": 268114,
     "name": "AS268114 - THM Tecnologia Net Ltda",
-    "country": "BR"
-  },
-  {
-    "asn": 268115,
-    "name": "AS268115 - R. A. NOGUEIRA COMERCIO DE EQUIPAMENTOS DE INFORMA",
     "country": "BR"
   },
   {
@@ -541580,11 +541800,6 @@
     "country": "BR"
   },
   {
-    "asn": 271619,
-    "name": "AS271619 - LORENSAT TELECOM LTDA",
-    "country": "BR"
-  },
-  {
     "asn": 271620,
     "name": "AS271620 - Portonet Servicos de Telecomunicao Ltda",
     "country": "BR"
@@ -546070,11 +546285,6 @@
     "country": "BR"
   },
   {
-    "asn": 272673,
-    "name": "AS272673 - CF TELECOMUNICACOES LTDA",
-    "country": "BR"
-  },
-  {
     "asn": 272674,
     "name": "AS272674 - JvsNet - Volpe & Lima Ltda",
     "country": "BR"
@@ -546222,11 +546432,6 @@
   {
     "asn": 272713,
     "name": "AS272713 - CDN Star Ltda",
-    "country": "BR"
-  },
-  {
-    "asn": 272715,
-    "name": "AS272715 - MGFF SERVICOS DE ACESSO A INTERNET LTDA",
     "country": "BR"
   },
   {
@@ -549900,11 +550105,6 @@
     "country": "BR"
   },
   {
-    "asn": 273498,
-    "name": "AS273498 - CNX TELECOMUNICACOES LTDA",
-    "country": "BR"
-  },
-  {
     "asn": 273499,
     "name": "AS273499 - ORLANDO LEITE ROLIM",
     "country": "BR"
@@ -550885,11 +551085,6 @@
     "country": "BR"
   },
   {
-    "asn": 273734,
-    "name": "AS273734 - F. E. C. DE LIMA",
-    "country": "BR"
-  },
-  {
     "asn": 273735,
     "name": "AS273735 - ITANET TELECOM",
     "country": "BR"
@@ -550897,11 +551092,6 @@
   {
     "asn": 273736,
     "name": "AS273736 - NET FAGA TELECOMUNICACOES LTDA",
-    "country": "BR"
-  },
-  {
-    "asn": 273737,
-    "name": "AS273737 - Ola Telecom Fibra Optica Ltda",
     "country": "BR"
   },
   {
@@ -550957,11 +551147,6 @@
   {
     "asn": 273752,
     "name": "AS273752 - Grey Telecomunicacoes LTDA",
-    "country": "BR"
-  },
-  {
-    "asn": 273753,
-    "name": "AS273753 - NEWFIBRA COM. E SERV. DE COMUNICACAO MULT. LTDA",
     "country": "BR"
   },
   {
@@ -555970,11 +556155,6 @@
     "country": "BR"
   },
   {
-    "asn": 274793,
-    "name": "AS274793 - PLANCK DATA CENTERS LTDA",
-    "country": "BR"
-  },
-  {
     "asn": 274794,
     "name": "AS274794 - Hiper Telecom",
     "country": "BR"
@@ -557635,6 +557815,21 @@
     "country": "DO"
   },
   {
+    "asn": 275128,
+    "name": "AS275128 - RGR13",
+    "country": "CO"
+  },
+  {
+    "asn": 275129,
+    "name": "AS275129 - CAI24",
+    "country": "CO"
+  },
+  {
+    "asn": 275130,
+    "name": "AS275130 - INL38",
+    "country": "CO"
+  },
+  {
     "asn": 275293,
     "name": "AS275293 - FRPSO156",
     "country": "BR"
@@ -557827,6 +558022,81 @@
   {
     "asn": 275331,
     "name": "AS275331 - CROAL28",
+    "country": "BR"
+  },
+  {
+    "asn": 275332,
+    "name": "AS275332 - WAD20",
+    "country": "BR"
+  },
+  {
+    "asn": 275333,
+    "name": "AS275333 - AJSJU39",
+    "country": "BR"
+  },
+  {
+    "asn": 275334,
+    "name": "AS275334 - ATRBE10",
+    "country": "BR"
+  },
+  {
+    "asn": 275335,
+    "name": "AS275335 - MOAND111",
+    "country": "BR"
+  },
+  {
+    "asn": 275336,
+    "name": "AS275336 - KLVDI",
+    "country": "BR"
+  },
+  {
+    "asn": 275337,
+    "name": "AS275337 - CEFBN",
+    "country": "BR"
+  },
+  {
+    "asn": 275338,
+    "name": "AS275338 - CRSGE9",
+    "country": "BR"
+  },
+  {
+    "asn": 275339,
+    "name": "AS275339 - WEDSA325",
+    "country": "BR"
+  },
+  {
+    "asn": 275340,
+    "name": "AS275340 - JAGLI63",
+    "country": "BR"
+  },
+  {
+    "asn": 275341,
+    "name": "AS275341 - LUVAN172",
+    "country": "BR"
+  },
+  {
+    "asn": 275342,
+    "name": "AS275342 - IGREG17",
+    "country": "BR"
+  },
+  {
+    "asn": 275343,
+    "name": "AS275343 - ALAVO7",
+    "country": "BR"
+  },
+  {
+    "asn": 275344,
+    "name": "AS275344 - RMOAL22",
+    "country": "BR"
+  },
+  {
+    "asn": 275345,
+    "name": "AS275345 - IZALI15",
+    "country": "BR"
+  },
+  {
+    "asn": 275346,
+    "name": "AS275346 - AMP167",
     "country": "BR"
   },
   {
@@ -563880,11 +564150,6 @@
     "country": "GH"
   },
   {
-    "asn": 328843,
-    "name": "South Coast Fibre (pty) LTD - National Communication Authority (NCA)",
-    "country": "ZA"
-  },
-  {
     "asn": 328844,
     "name": "Afrimax Limited - Afrimax Limited",
     "country": "MW"
@@ -564180,11 +564445,6 @@
     "country": "AO"
   },
   {
-    "asn": 328908,
-    "name": "Societé FOCON-NET TELECOMS Sarl - Societé FOCON-NET TELECOMS Sarl",
-    "country": "TD"
-  },
-  {
     "asn": 328909,
     "name": "NATIONAL AGENCY FOR INFORMATION AND COMMUNICATION TECHNOLOGIES - NATIONAL AGENCY FOR INFORMATION AND COMMUNICATION TECHNOLOGIES",
     "country": "CM"
@@ -564233,11 +564493,6 @@
     "asn": 328919,
     "name": "Open Connect Limited - Open Connect Limited",
     "country": "MW"
-  },
-  {
-    "asn": 328920,
-    "name": "AFRICA DATA CENTER SA - AFRICA DATA CENTER SA",
-    "country": "CM"
   },
   {
     "asn": 328922,
@@ -565305,11 +565560,6 @@
     "country": "SN"
   },
   {
-    "asn": 329162,
-    "name": "National Communication Authority (NCA) - National Communication Authority (NCA)",
-    "country": "SS"
-  },
-  {
     "asn": 329163,
     "name": "Dalkom Somalia - Dalkom Somalia",
     "country": "SO"
@@ -565963,11 +566213,6 @@
     "asn": 329301,
     "name": "BOTSWANA RESEARCH AND EDUCATION NETWORK SOCIETY - BOTSWANA RESEARCH AND EDUCATION NETWORK SOCIETY",
     "country": "BW"
-  },
-  {
-    "asn": 329302,
-    "name": "Jevi-Tech Communications Ltd - Jevi-Tech Communications Ltd",
-    "country": "KE"
   },
   {
     "asn": 329303,
@@ -568672,6 +568917,26 @@
   {
     "asn": 329854,
     "name": "LINAXNET SOLUTION LIMITED - LINAXNET SOLUTION LIMITED",
+    "country": "KE"
+  },
+  {
+    "asn": 329855,
+    "name": "Central Bank of Eswatini - Central Bank of Eswatini",
+    "country": "SZ"
+  },
+  {
+    "asn": 329856,
+    "name": "Agence Nationale de Digitalisation de l'Etat - Agence Nationale de Digitalisation de l'Etat",
+    "country": "GN"
+  },
+  {
+    "asn": 329857,
+    "name": "Pride Bank Limited - Pride Bank Limited",
+    "country": "UG"
+  },
+  {
+    "asn": 329858,
+    "name": "WEB TRIBE LIMITED - WEB TRIBE LIMITED",
     "country": "KE"
   },
   {
@@ -610755,6 +611020,11 @@
     "country": "US"
   },
   {
+    "asn": 401984,
+    "name": "CUSTOMER-OPTUS1 - Tomorin Network, LLC",
+    "country": "US"
+  },
+  {
     "asn": 401985,
     "name": "AS-FDML-1 - Family Dollar",
     "country": "US"
@@ -617287,6 +617557,106 @@
   {
     "asn": 403293,
     "name": "JSO-ASN - Office",
+    "country": "US"
+  },
+  {
+    "asn": 403294,
+    "name": "LWL-ASN-01 - Leland's",
+    "country": "US"
+  },
+  {
+    "asn": 403296,
+    "name": "TECHNOSCOPE-AS - Technoscope",
+    "country": "US"
+  },
+  {
+    "asn": 403297,
+    "name": "RSX2 - RSx2",
+    "country": "US"
+  },
+  {
+    "asn": 403298,
+    "name": "STARK-I - Stark",
+    "country": "US"
+  },
+  {
+    "asn": 403299,
+    "name": "STE-NETWORKS-LLC - STE",
+    "country": "US"
+  },
+  {
+    "asn": 403300,
+    "name": "WILLIAM-WOODS-UNIVERSITY - William",
+    "country": "US"
+  },
+  {
+    "asn": 403301,
+    "name": "TEAM-INVERSE-LLC - Team",
+    "country": "US"
+  },
+  {
+    "asn": 403302,
+    "name": "LINKTELCO - LINK",
+    "country": "US"
+  },
+  {
+    "asn": 403303,
+    "name": "DCS-NETWORK - DCS",
+    "country": "US"
+  },
+  {
+    "asn": 403304,
+    "name": "BULLWINKLE - 2491577",
+    "country": "CA"
+  },
+  {
+    "asn": 403305,
+    "name": "KALTARO - Kaltaro",
+    "country": "US"
+  },
+  {
+    "asn": 403306,
+    "name": "LJI-DC - La",
+    "country": "US"
+  },
+  {
+    "asn": 403307,
+    "name": "BESSNET - Bessnet",
+    "country": "JM"
+  },
+  {
+    "asn": 403308,
+    "name": "IDEAFARM-IDEANET - Wo",
+    "country": "US"
+  },
+  {
+    "asn": 403309,
+    "name": "ZANHOSTING - ZanHosting",
+    "country": "US"
+  },
+  {
+    "asn": 403310,
+    "name": "1688 - 1688",
+    "country": "US"
+  },
+  {
+    "asn": 403311,
+    "name": "VOYAGER-SYSTEMS - Voyager",
+    "country": "CA"
+  },
+  {
+    "asn": 403312,
+    "name": "II2-SYKN-SEW775 - Two",
+    "country": "US"
+  },
+  {
+    "asn": 403313,
+    "name": "FN2 - FN2",
+    "country": "US"
+  },
+  {
+    "asn": 403314,
+    "name": "EMBERCREST - EMBERCREST",
     "country": "US"
   }
 ]
