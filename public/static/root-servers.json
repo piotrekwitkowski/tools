@@ -12938,6 +12938,18 @@
   {
     "root": "I-root",
     "operator": "Netnod",
+    "country": "ES",
+    "town": "Madrid",
+    "type": "Global",
+    "instances": 1,
+    "ipv4": true,
+    "ipv6": true,
+    "latitude": 40.42014,
+    "longitude": -3.71301
+  },
+  {
+    "root": "I-root",
+    "operator": "Netnod",
     "country": "FI",
     "town": "Helsinki",
     "type": "Global",
