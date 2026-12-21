@@ -1456,7 +1456,7 @@
   },
   {
     "asn": 294,
-    "name": "FRANCE-IP-NET-AS - RENATER",
+    "name": "FRANCE-IP-NET-AS RENATER",
     "country": "FR"
   },
   {
@@ -3316,7 +3316,7 @@
   },
   {
     "asn": 669,
-    "name": "OFRIR-IP-INTERNET-AS - RENATER",
+    "name": "OFRIR-IP-INTERNET-AS RENATER",
     "country": "FR"
   },
   {
@@ -3841,32 +3841,32 @@
   },
   {
     "asn": 774,
-    "name": "FR-INRIA1 - RENATER",
+    "name": "FR-INRIA1 RENATER",
     "country": "FR"
   },
   {
     "asn": 775,
-    "name": "FR-INRIA-ROCQ - RENATER",
+    "name": "FR-INRIA-ROCQ RENATER",
     "country": "FR"
   },
   {
     "asn": 776,
-    "name": "FR-INRIA-SOPHIA - RENATER",
+    "name": "FR-INRIA-SOPHIA RENATER",
     "country": "FR"
   },
   {
     "asn": 777,
-    "name": "UNSPECIFIED - RENATER",
+    "name": "RENATER",
     "country": "FR"
   },
   {
     "asn": 778,
-    "name": "FR-INRIA-MONTBONNOT - RENATER",
+    "name": "FR-INRIA-MONTBONNOT RENATER",
     "country": "FR"
   },
   {
     "asn": 779,
-    "name": "FR-RENATER - RENATER",
+    "name": "FR-RENATER RENATER",
     "country": "FR"
   },
   {
@@ -3876,17 +3876,17 @@
   },
   {
     "asn": 781,
-    "name": "FR-RENATER-LOTHAIRE - RENATER",
+    "name": "FR-RENATER-LOTHAIRE RENATER",
     "country": "FR"
   },
   {
     "asn": 782,
-    "name": "FR-LORIA - RENATER",
+    "name": "FR-LORIA RENATER",
     "country": "FR"
   },
   {
     "asn": 783,
-    "name": "FR-INRIA2 - RENATER",
+    "name": "FR-INRIA2 RENATER",
     "country": "FR"
   },
   {
@@ -6351,7 +6351,7 @@
   },
   {
     "asn": 1300,
-    "name": "FR-RENATER-R3T2-MARSEILLE - RENATER",
+    "name": "FR-RENATER-R3T2-MARSEILLE RENATER",
     "country": "FR"
   },
   {
@@ -6361,42 +6361,42 @@
   },
   {
     "asn": 1302,
-    "name": "FRANCE-ASNBLOCK-AS - RENATER",
+    "name": "FRANCE-ASNBLOCK-AS RENATER",
     "country": "FR"
   },
   {
     "asn": 1303,
-    "name": "FR-IDRIS-ORSAY - RENATER",
+    "name": "FR-IDRIS-ORSAY RENATER",
     "country": "FR"
   },
   {
     "asn": 1304,
-    "name": "FR-SFINX - RENATER",
+    "name": "FR-SFINX RENATER",
     "country": "FR"
   },
   {
     "asn": 1305,
-    "name": "FR-CICT-TOULOUSE - RENATER",
+    "name": "FR-CICT-TOULOUSE RENATER",
     "country": "FR"
   },
   {
     "asn": 1306,
-    "name": "FRANCE-ASNBLOCK-AS - RENATER",
+    "name": "FRANCE-ASNBLOCK-AS RENATER",
     "country": "FR"
   },
   {
     "asn": 1307,
-    "name": "UNSPECIFIED - RENATER",
+    "name": "RENATER",
     "country": "FR"
   },
   {
     "asn": 1308,
-    "name": "FRANCE-ASNBLOCK-AS - RENATER",
-    "country": "EU"
+    "name": "FRANCE-ASNBLOCK-AS RENATER",
+    "country": "FR"
   },
   {
     "asn": 1309,
-    "name": "FR-RENATER - RENATER",
+    "name": "FR-RENATER RENATER",
     "country": "FR"
   },
   {
@@ -8341,102 +8341,102 @@
   },
   {
     "asn": 1707,
-    "name": "FR-RENATER - RENATER",
+    "name": "FR-RENATER RENATER",
     "country": "FR"
   },
   {
     "asn": 1708,
-    "name": "UNSPECIFIED - RENATER",
+    "name": "RENATER",
     "country": "FR"
   },
   {
     "asn": 1709,
-    "name": "UNSPECIFIED - RENATER",
+    "name": "RENATER",
     "country": "FR"
   },
   {
     "asn": 1710,
-    "name": "UNSPECIFIED - RENATER",
+    "name": "RENATER",
     "country": "FR"
   },
   {
     "asn": 1711,
-    "name": "UNSPECIFIED - RENATER",
+    "name": "RENATER",
     "country": "FR"
   },
   {
     "asn": 1712,
-    "name": "FR-RENATER-ENST - RENATER",
+    "name": "FR-RENATER-ENST RENATER",
     "country": "FR"
   },
   {
     "asn": 1713,
-    "name": "UNSPECIFIED - RENATER",
+    "name": "RENATER",
     "country": "FR"
   },
   {
     "asn": 1714,
-    "name": "UNSPECIFIED - RENATER",
+    "name": "RENATER",
     "country": "FR"
   },
   {
     "asn": 1715,
-    "name": "FR-REMIP2000 - RENATER",
+    "name": "FR-REMIP2000 RENATER",
     "country": "FR"
   },
   {
     "asn": 1716,
-    "name": "FR-RENATER - RENATER",
+    "name": "FR-RENATER RENATER",
     "country": "FR"
   },
   {
     "asn": 1717,
-    "name": "FR-RENATER-PROJETS - RENATER",
+    "name": "FR-RENATER-PROJETS RENATER",
     "country": "FR"
   },
   {
     "asn": 1718,
-    "name": "FR-INRIA-RENNES - RENATER",
+    "name": "FR-INRIA-RENNES RENATER",
     "country": "FR"
   },
   {
     "asn": 1719,
-    "name": "FR-RENATER - RENATER",
+    "name": "FR-RENATER RENATER",
     "country": "FR"
   },
   {
     "asn": 1720,
-    "name": "FR-RENATER - RENATER",
+    "name": "FR-RENATER RENATER",
     "country": "FR"
   },
   {
     "asn": 1721,
-    "name": "FR-RENATER - RENATER",
+    "name": "FR-RENATER RENATER",
     "country": "FR"
   },
   {
     "asn": 1722,
-    "name": "FR-RENATER - RENATER",
+    "name": "FR-RENATER RENATER",
     "country": "FR"
   },
   {
     "asn": 1723,
-    "name": "FR-RENATER - RENATER",
+    "name": "FR-RENATER RENATER",
     "country": "FR"
   },
   {
     "asn": 1724,
-    "name": "FR-AMPLIVIA - RENATER",
+    "name": "FR-AMPLIVIA RENATER",
     "country": "FR"
   },
   {
     "asn": 1725,
-    "name": "FR-NOROPALE - RENATER",
+    "name": "FR-NOROPALE RENATER",
     "country": "FR"
   },
   {
     "asn": 1726,
-    "name": "FR-RENATER - RENATER",
+    "name": "FR-RENATER RENATER",
     "country": "FR"
   },
   {
@@ -8502,7 +8502,7 @@
   {
     "asn": 1739,
     "name": "TUTNET Tampere University Foundation",
-    "country": "EU"
+    "country": "FI"
   },
   {
     "asn": 1740,
@@ -9251,8 +9251,8 @@
   },
   {
     "asn": 1902,
-    "name": "PAN-NET Deutsche Telekom Cloud Services s.r.o.",
-    "country": "SK"
+    "name": "PAN-NET Deutsche Telekom AG",
+    "country": "DE"
   },
   {
     "asn": 1903,
@@ -9416,102 +9416,102 @@
   },
   {
     "asn": 1935,
-    "name": "FR-RENATER-LIMOUSIN - RENATER",
+    "name": "FR-RENATER-LIMOUSIN RENATER",
     "country": "FR"
   },
   {
     "asn": 1936,
-    "name": "FR-RENATER-PICARDIE - RENATER",
+    "name": "FR-RENATER-PICARDIE RENATER",
     "country": "FR"
   },
   {
     "asn": 1937,
-    "name": "FR-CRATERE-2008 - RENATER",
+    "name": "FR-CRATERE-2008 RENATER",
     "country": "FR"
   },
   {
     "asn": 1938,
-    "name": "FR-RENATER-IRISA - RENATER",
+    "name": "FR-RENATER-IRISA RENATER",
     "country": "FR"
   },
   {
     "asn": 1939,
-    "name": "FR-RENATER-POLYNESIE - RENATER",
+    "name": "FR-RENATER-POLYNESIE RENATER",
     "country": "FR"
   },
   {
     "asn": 1940,
-    "name": "FR-RENATER-R3LR - RENATER",
+    "name": "FR-RENATER-R3LR RENATER",
     "country": "FR"
   },
   {
     "asn": 1941,
-    "name": "FR-RENATER-CNRS-DSI-TRELAZE - RENATER",
+    "name": "FR-RENATER-CNRS-DSI-TRELAZE RENATER",
     "country": "FR"
   },
   {
     "asn": 1942,
-    "name": "FR-TIGRE - RENATER",
+    "name": "FR-TIGRE RENATER",
     "country": "FR"
   },
   {
     "asn": 1943,
-    "name": "FR-RENATER-RETECOR-1BIS - RENATER",
+    "name": "FR-RENATER-RETECOR-1BIS RENATER",
     "country": "FR"
   },
   {
     "asn": 1944,
-    "name": "FR-RENATER-GREPA4-SFR - RENATER",
+    "name": "FR-RENATER-GREPA4-SFR RENATER",
     "country": "FR"
   },
   {
     "asn": 1945,
-    "name": "FR-LyRES - RENATER",
+    "name": "FR-LyRES RENATER",
     "country": "FR"
   },
   {
     "asn": 1946,
-    "name": "UNSPECIFIED - RENATER",
+    "name": "RENATER",
     "country": "FR"
   },
   {
     "asn": 1947,
-    "name": "UNSPECIFIED - RENATER",
+    "name": "RENATER",
     "country": "FR"
   },
   {
     "asn": 1948,
-    "name": "FR-RENATER-SAPHIR - RENATER",
+    "name": "FR-RENATER-SAPHIR RENATER",
     "country": "FR"
   },
   {
     "asn": 1949,
-    "name": "UNSPECIFIED - RENATER",
+    "name": "RENATER",
     "country": "FR"
   },
   {
     "asn": 1950,
-    "name": "UNSPECIFIED - RENATER",
+    "name": "RENATER",
     "country": "FR"
   },
   {
     "asn": 1951,
-    "name": "UNSPECIFIED - RENATER",
+    "name": "RENATER",
     "country": "FR"
   },
   {
     "asn": 1952,
-    "name": "UNSPECIFIED - RENATER",
+    "name": "RENATER",
     "country": "FR"
   },
   {
     "asn": 1953,
-    "name": "RENATER-ASNBLOCK - RENATER",
+    "name": "RENATER-ASNBLOCK RENATER",
     "country": "FR"
   },
   {
     "asn": 1954,
-    "name": "RENATER-ASNBLOCK - RENATER",
+    "name": "RENATER-ASNBLOCK RENATER",
     "country": "FR"
   },
   {
@@ -10026,253 +10026,253 @@
   },
   {
     "asn": 2057,
-    "name": "RENATER_ASNBLOCK1 - RENATER",
-    "country": "EU"
+    "name": "RENATER_ASNBLOCK1 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2058,
-    "name": "RENATER_ASNBLOCK1 - RENATER",
-    "country": "EU"
+    "name": "RENATER_ASNBLOCK1 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2059,
-    "name": "RENATER_ASNBLOCK1 - RENATER",
-    "country": "EU"
+    "name": "RENATER_ASNBLOCK1 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2060,
-    "name": "FR-RENATER - RENATER",
-    "country": "EU"
+    "name": "FR-RENATER RENATER",
+    "country": "FR"
   },
   {
     "asn": 2061,
-    "name": "FR-RENATER - RENATER",
-    "country": "EU"
+    "name": "FR-RENATER RENATER",
+    "country": "FR"
   },
   {
     "asn": 2062,
-    "name": "FR-CEA-RENATER - RENATER",
-    "country": "EU"
+    "name": "FR-CEA-RENATER RENATER",
+    "country": "FR"
   },
   {
     "asn": 2063,
-    "name": "RENATER_ASNBLOCK1 - RENATER",
-    "country": "EU"
+    "name": "RENATER_ASNBLOCK1 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2064,
-    "name": "RENATER_ASNBLOCK1 - RENATER",
-    "country": "EU"
+    "name": "RENATER_ASNBLOCK1 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2065,
-    "name": "FR-RENATER-HDMON - RENATER",
-    "country": "EU"
+    "name": "FR-RENATER-HDMON RENATER",
+    "country": "FR"
   },
   {
     "asn": 2066,
-    "name": "FR-RENATER - RENATER",
-    "country": "EU"
+    "name": "FR-RENATER RENATER",
+    "country": "FR"
   },
   {
     "asn": 2067,
-    "name": "THDOC - RENATER",
-    "country": "EU"
+    "name": "THDOC RENATER",
+    "country": "FR"
   },
   {
     "asn": 2068,
-    "name": "RENATER_ASNBLOCK1 - RENATER",
-    "country": "EU"
+    "name": "RENATER_ASNBLOCK1 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2069,
-    "name": "RENATER_ASNBLOCK1 - RENATER",
-    "country": "EU"
+    "name": "RENATER_ASNBLOCK1 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2070,
-    "name": "RENATER_ASNBLOCK1 - RENATER",
-    "country": "EU"
+    "name": "RENATER_ASNBLOCK1 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2071,
-    "name": "FR-RENATER - RENATER",
-    "country": "EU"
+    "name": "FR-RENATER RENATER",
+    "country": "FR"
   },
   {
     "asn": 2072,
-    "name": "FR-RENATER-REVE - RENATER",
-    "country": "EU"
+    "name": "FR-RENATER-REVE RENATER",
+    "country": "FR"
   },
   {
     "asn": 2073,
-    "name": "RENATER_ASNBLOCK1 - RENATER",
-    "country": "EU"
+    "name": "RENATER_ASNBLOCK1 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2074,
-    "name": "FR-CRIHAN-ROUEN - RENATER",
-    "country": "EU"
+    "name": "FR-CRIHAN-ROUEN RENATER",
+    "country": "FR"
   },
   {
     "asn": 2075,
-    "name": "RENATER_ASNBLOCK1 - RENATER",
-    "country": "EU"
+    "name": "RENATER_ASNBLOCK1 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2076,
-    "name": "RENATER_ASNBLOCK1 - RENATER",
-    "country": "EU"
+    "name": "RENATER_ASNBLOCK1 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2077,
-    "name": "RENATER_ASNBLOCK1 - RENATER",
-    "country": "EU"
+    "name": "RENATER_ASNBLOCK1 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2078,
-    "name": "FR-RENATER - RENATER",
-    "country": "EU"
+    "name": "FR-RENATER RENATER",
+    "country": "FR"
   },
   {
     "asn": 2079,
-    "name": "RENATER_ASNBLOCK1 - RENATER",
-    "country": "EU"
+    "name": "RENATER_ASNBLOCK1 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2080,
-    "name": "RENATER_ASNBLOCK1 - RENATER",
-    "country": "EU"
+    "name": "RENATER_ASNBLOCK1 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2081,
-    "name": "RENATER_ASNBLOCK1 - RENATER",
-    "country": "EU"
+    "name": "RENATER_ASNBLOCK1 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2082,
-    "name": "RENATER_ASNBLOCK1 - RENATER",
-    "country": "EU"
+    "name": "RENATER_ASNBLOCK1 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2083,
-    "name": "RENATER_ASNBLOCK1 - RENATER",
-    "country": "EU"
+    "name": "RENATER_ASNBLOCK1 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2084,
-    "name": "RENATER_ASNBLOCK1 - RENATER",
-    "country": "EU"
+    "name": "RENATER_ASNBLOCK1 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2085,
-    "name": "FR-RENATER-ASN-BLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-RENATER-ASN-BLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2086,
-    "name": "RENATER_ASNBLOCK1 - RENATER",
-    "country": "EU"
+    "name": "RENATER_ASNBLOCK1 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2087,
-    "name": "RENATER_ASNBLOCK1 - RENATER",
-    "country": "EU"
+    "name": "RENATER_ASNBLOCK1 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2088,
-    "name": "FR-RENATER-MAYOTTE - RENATER",
-    "country": "EU"
+    "name": "FR-RENATER-MAYOTTE RENATER",
+    "country": "FR"
   },
   {
     "asn": 2089,
-    "name": "FR-MAN-CAEN - RENATER",
-    "country": "EU"
+    "name": "FR-MAN-CAEN RENATER",
+    "country": "FR"
   },
   {
     "asn": 2090,
-    "name": "RENATER_ASNBLOCK1 - RENATER",
-    "country": "EU"
+    "name": "RENATER_ASNBLOCK1 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2091,
-    "name": "FR-LHCONE-FRANCE - RENATER",
-    "country": "EU"
+    "name": "FR-LHCONE-FRANCE RENATER",
+    "country": "FR"
   },
   {
     "asn": 2092,
-    "name": "RENATER_ASNBLOCK1 - RENATER",
-    "country": "EU"
+    "name": "RENATER_ASNBLOCK1 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2093,
-    "name": "RENATER_ASNBLOCK1 - RENATER",
-    "country": "EU"
+    "name": "RENATER_ASNBLOCK1 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2094,
-    "name": "FR-TELECOM-MANAGEMENT-SUDPARIS - RENATER",
-    "country": "EU"
+    "name": "FR-TELECOM-MANAGEMENT-SUDPARIS RENATER",
+    "country": "FR"
   },
   {
     "asn": 2095,
-    "name": "RENATER_ASNBLOCK1 - RENATER",
-    "country": "EU"
+    "name": "RENATER_ASNBLOCK1 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2096,
-    "name": "RENATER_ASNBLOCK1 - RENATER",
-    "country": "EU"
+    "name": "RENATER_ASNBLOCK1 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2097,
-    "name": "RENATER_ASNBLOCK1 - RENATER",
-    "country": "EU"
+    "name": "RENATER_ASNBLOCK1 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2098,
-    "name": "RENATER_ASNBLOCK1 - RENATER",
-    "country": "EU"
+    "name": "RENATER_ASNBLOCK1 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2099,
-    "name": "RENATER_ASNBLOCK1 - RENATER",
-    "country": "EU"
+    "name": "RENATER_ASNBLOCK1 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2100,
-    "name": "FR-INRIA5 - RENATER",
-    "country": "EU"
+    "name": "FR-INRIA5 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2101,
-    "name": "RENATER_ASNBLOCK1 - RENATER",
-    "country": "EU"
+    "name": "RENATER_ASNBLOCK1 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2102,
-    "name": "RENATER_ASNBLOCK1 - RENATER",
-    "country": "EU"
+    "name": "RENATER_ASNBLOCK1 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2103,
-    "name": "FR-IFREMER-BREST - RENATER",
-    "country": "EU"
+    "name": "FR-IFREMER-BREST RENATER",
+    "country": "FR"
   },
   {
     "asn": 2104,
-    "name": "RENATER_ASNBLOCK1 - RENATER",
-    "country": "EU"
+    "name": "RENATER_ASNBLOCK1 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2105,
-    "name": "FR-RENATER-PIR2 - RENATER",
-    "country": "EU"
+    "name": "FR-RENATER-PIR2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2106,
-    "name": "RENATER_ASNBLOCK1 - RENATER",
-    "country": "EU"
+    "name": "RENATER_ASNBLOCK1 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2107,
@@ -10541,503 +10541,503 @@
   },
   {
     "asn": 2174,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2175,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2176,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2177,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2178,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2179,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2180,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2181,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2182,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2183,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2184,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2185,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2186,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2187,
-    "name": "FR-SYVIK - RENATER",
-    "country": "EU"
+    "name": "FR-SYVIK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2188,
-    "name": "FR-RENATER - RENATER",
-    "country": "EU"
+    "name": "FR-RENATER RENATER",
+    "country": "FR"
   },
   {
     "asn": 2189,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2190,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2191,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2192,
-    "name": "FR-ANSBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ANSBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2193,
-    "name": "FR-RENATER-SRHD-2 - RENATER",
-    "country": "EU"
+    "name": "FR-RENATER-SRHD-2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2194,
-    "name": "FR-RENATER-SEQUANET - RENATER",
-    "country": "EU"
+    "name": "FR-RENATER-SEQUANET RENATER",
+    "country": "FR"
   },
   {
     "asn": 2195,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2196,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2197,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2198,
-    "name": "FR-TOM-NOUVELLE-CALEDONIE - RENATER",
-    "country": "EU"
+    "name": "FR-TOM-NOUVELLE-CALEDONIE RENATER",
+    "country": "FR"
   },
   {
     "asn": 2199,
-    "name": "FR-DOM-MARTINIQUE - RENATER",
-    "country": "EU"
+    "name": "FR-DOM-MARTINIQUE RENATER",
+    "country": "FR"
   },
   {
     "asn": 2200,
-    "name": "FR-RENATER - RENATER",
+    "name": "FR-RENATER RENATER",
     "country": "FR"
   },
   {
     "asn": 2201,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2202,
-    "name": "FR-RENATER-REAUMUR - RENATER",
-    "country": "EU"
+    "name": "FR-RENATER-REAUMUR RENATER",
+    "country": "FR"
   },
   {
     "asn": 2203,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2204,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2205,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2206,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2207,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2208,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2209,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2210,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2211,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2212,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2213,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2214,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2215,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2216,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2217,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2218,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2219,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2220,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2221,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2222,
-    "name": "FR-RENATER - RENATER",
-    "country": "EU"
+    "name": "FR-RENATER RENATER",
+    "country": "FR"
   },
   {
     "asn": 2223,
-    "name": "FR-INRETS-ARCUEIL - RENATER",
-    "country": "EU"
+    "name": "FR-INRETS-ARCUEIL RENATER",
+    "country": "FR"
   },
   {
     "asn": 2224,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2225,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2226,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2227,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2228,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2229,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2230,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2231,
-    "name": "FR-RENATER-U-PPA-PAU - RENATER",
-    "country": "EU"
+    "name": "FR-RENATER-U-PPA-PAU RENATER",
+    "country": "FR"
   },
   {
     "asn": 2232,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2233,
-    "name": "FR-RENATER-POUTOUCHAR - RENATER",
-    "country": "EU"
+    "name": "FR-RENATER-POUTOUCHAR RENATER",
+    "country": "FR"
   },
   {
     "asn": 2234,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2235,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2236,
-    "name": "FR-U-ORLEANS - RENATER",
-    "country": "EU"
+    "name": "FR-U-ORLEANS RENATER",
+    "country": "FR"
   },
   {
     "asn": 2237,
-    "name": "FR-U-REAUMUR-BORDEAUX - RENATER",
-    "country": "EU"
+    "name": "FR-U-REAUMUR-BORDEAUX RENATER",
+    "country": "FR"
   },
   {
     "asn": 2238,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2239,
-    "name": "FR-U-REIMS - RENATER",
-    "country": "EU"
+    "name": "FR-U-REIMS RENATER",
+    "country": "FR"
   },
   {
     "asn": 2240,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2241,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2242,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2243,
-    "name": "FR-U-SCIENCES-NANTES - RENATER",
-    "country": "EU"
+    "name": "FR-U-SCIENCES-NANTES RENATER",
+    "country": "FR"
   },
   {
     "asn": 2244,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2245,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2246,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2247,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2248,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2249,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2250,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2251,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2252,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2253,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2254,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2255,
-    "name": "FR-ESPCI-PARIS - RENATER",
-    "country": "EU"
+    "name": "FR-ESPCI-PARIS RENATER",
+    "country": "FR"
   },
   {
     "asn": 2256,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2257,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2258,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2259,
-    "name": "FR-RAREST - RENATER",
-    "country": "EU"
+    "name": "FR-RAREST RENATER",
+    "country": "FR"
   },
   {
     "asn": 2260,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2261,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2262,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2263,
-    "name": "FR-RENATER-IMTA-RENNES - RENATER",
-    "country": "EU"
+    "name": "FR-RENATER-IMTA-RENNES RENATER",
+    "country": "FR"
   },
   {
     "asn": 2264,
-    "name": "FR-RESUBIE - RENATER",
-    "country": "EU"
+    "name": "FR-RESUBIE RENATER",
+    "country": "FR"
   },
   {
     "asn": 2265,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2266,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2267,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2268,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2269,
-    "name": "FR-U-PARISSUD-ORSAY - RENATER",
-    "country": "EU"
+    "name": "FR-U-PARISSUD-ORSAY RENATER",
+    "country": "FR"
   },
   {
     "asn": 2270,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2271,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2272,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2273,
-    "name": "FR-ASNBLOCK - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK RENATER",
+    "country": "FR"
   },
   {
     "asn": 2274,
@@ -11351,473 +11351,473 @@
   },
   {
     "asn": 2387,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2388,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2389,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2390,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2391,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2392,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2393,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2394,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2395,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2396,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2397,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2398,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2399,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2400,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2401,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2402,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2403,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2404,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2405,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2406,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2407,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2408,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2409,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2410,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2411,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2412,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2413,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2414,
-    "name": "FR-RENATER-LIMOUSIN - RENATER",
-    "country": "EU"
+    "name": "FR-RENATER-LIMOUSIN RENATER",
+    "country": "FR"
   },
   {
     "asn": 2415,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2416,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2417,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2418,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2419,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2420,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2421,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2422,
-    "name": "FR-RENATER-RAP - RENATER",
-    "country": "EU"
+    "name": "FR-RENATER-RAP RENATER",
+    "country": "FR"
   },
   {
     "asn": 2423,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2424,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2425,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2426,
-    "name": "FR-RENATER-RUBIS - RENATER",
-    "country": "EU"
+    "name": "FR-RENATER-RUBIS RENATER",
+    "country": "FR"
   },
   {
     "asn": 2427,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2428,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2429,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2430,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2431,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2432,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2433,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2434,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2435,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2436,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2437,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2438,
-    "name": "FR-INRIA3 - RENATER",
-    "country": "EU"
+    "name": "FR-INRIA3 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2439,
-    "name": "FR-REMUS - RENATER",
-    "country": "EU"
+    "name": "FR-REMUS RENATER",
+    "country": "FR"
   },
   {
     "asn": 2440,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2441,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2442,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2443,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2444,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2445,
-    "name": "FR-JTM-93 - RENATER",
-    "country": "EU"
+    "name": "FR-JTM-93 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2446,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2447,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2448,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2449,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2450,
-    "name": "UNSPECIFIED - RENATER",
-    "country": "EU"
+    "name": "RENATER",
+    "country": "FR"
   },
   {
     "asn": 2451,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2452,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2453,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2454,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2455,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2456,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2457,
-    "name": "FR-RAIMU-2 - RENATER",
-    "country": "EU"
+    "name": "FR-RAIMU-2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2458,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2459,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2460,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2461,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2462,
-    "name": "FR-U-ANGERS - RENATER",
-    "country": "EU"
+    "name": "FR-U-ANGERS RENATER",
+    "country": "FR"
   },
   {
     "asn": 2463,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2464,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2465,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2466,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2467,
-    "name": "FR-INRIA4 - RENATER",
-    "country": "EU"
+    "name": "FR-INRIA4 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2468,
-    "name": "FR-ASNBLOCK2 - RENATER",
-    "country": "EU"
+    "name": "FR-ASNBLOCK2 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2469,
-    "name": "FR-DEMO-RENATER - RENATER",
-    "country": "EU"
+    "name": "FR-DEMO-RENATER RENATER",
+    "country": "FR"
   },
   {
     "asn": 2470,
-    "name": "FR-LAREUNION - RENATER",
-    "country": "EU"
+    "name": "FR-LAREUNION RENATER",
+    "country": "FR"
   },
   {
     "asn": 2471,
-    "name": "FR-DOM-GUADELOUPE - RENATER",
-    "country": "EU"
+    "name": "FR-DOM-GUADELOUPE RENATER",
+    "country": "FR"
   },
   {
     "asn": 2472,
-    "name": "FR-DOM-GUYANE - RENATER",
-    "country": "EU"
+    "name": "FR-DOM-GUYANE RENATER",
+    "country": "FR"
   },
   {
     "asn": 2473,
-    "name": "FR-CETP - RENATER",
-    "country": "EU"
+    "name": "FR-CETP RENATER",
+    "country": "FR"
   },
   {
     "asn": 2474,
-    "name": "FR-RENATER-LOTHAIRE-METZ - RENATER",
-    "country": "EU"
+    "name": "FR-RENATER-LOTHAIRE-METZ RENATER",
+    "country": "FR"
   },
   {
     "asn": 2475,
-    "name": "FR-RENATER-SRHD3 - RENATER",
-    "country": "EU"
+    "name": "FR-RENATER-SRHD3 RENATER",
+    "country": "FR"
   },
   {
     "asn": 2476,
-    "name": "FR-IAS-MEDOC - RENATER",
-    "country": "EU"
+    "name": "FR-IAS-MEDOC RENATER",
+    "country": "FR"
   },
   {
     "asn": 2477,
-    "name": "FR-RENATER - RENATER",
-    "country": "EU"
+    "name": "FR-RENATER RENATER",
+    "country": "FR"
   },
   {
     "asn": 2478,
-    "name": "FR-RENATER-R3T2-SOPHIA - RENATER",
-    "country": "EU"
+    "name": "FR-RENATER-R3T2-SOPHIA RENATER",
+    "country": "FR"
   },
   {
     "asn": 2479,
-    "name": "FR-UNIVLM - RENATER",
-    "country": "EU"
+    "name": "FR-UNIVLM RENATER",
+    "country": "FR"
   },
   {
     "asn": 2480,
-    "name": "FR-LAS-MARSEILLE - RENATER",
-    "country": "EU"
+    "name": "FR-LAS-MARSEILLE RENATER",
+    "country": "FR"
   },
   {
     "asn": 2481,
@@ -13191,7 +13191,7 @@
   },
   {
     "asn": 2763,
-    "name": "PAN-22-2763 - Palo Alto Networks, Inc",
+    "name": "PAN-22-2763-OCI - Palo Alto Networks, Inc",
     "country": "US"
   },
   {
@@ -16411,7 +16411,7 @@
   },
   {
     "asn": 3507,
-    "name": "IPSWAT TEAM - IPSwat LLC",
+    "name": "IPSWAT - IPSwat LLC",
     "country": "US"
   },
   {
@@ -25610,11 +25610,6 @@
     "country": "MK"
   },
   {
-    "asn": 5380,
-    "name": "Monolit ISP",
-    "country": "UA"
-  },
-  {
     "asn": 5381,
     "name": "POWTECH-AS GLOBALCONNECT AS",
     "country": "NO"
@@ -25731,7 +25726,7 @@
   },
   {
     "asn": 5411,
-    "name": "Tieto Oyj",
+    "name": "VIVICTA-ASN5411 Tieto Oyj",
     "country": "FI"
   },
   {
@@ -25921,7 +25916,7 @@
   },
   {
     "asn": 5482,
-    "name": "AS5482 AllPoints Fibre Limited",
+    "name": "AS5482 AllPoints Fibre Networks Limited",
     "country": "GB"
   },
   {
@@ -31766,7 +31761,7 @@
   },
   {
     "asn": 6732,
-    "name": "CYBERLINK-TRANSIT Cyberlink AG",
+    "name": "CH-PATRICK-20261217 Patrick Velder",
     "country": "CH"
   },
   {
@@ -38231,7 +38226,7 @@
   },
   {
     "asn": 8092,
-    "name": "AMH - Access Media Holdings, LLC",
+    "name": "SINGLE-DIGITS - Single Digits, Inc.",
     "country": "US"
   },
   {
@@ -41956,7 +41951,7 @@
   },
   {
     "asn": 9104,
-    "name": "CLIO-AS Clio S.R.L",
+    "name": "CLIO-AS Clio S.R.L. SB",
     "country": "IT"
   },
   {
@@ -42226,7 +42221,7 @@
   },
   {
     "asn": 9168,
-    "name": "TELINO-AS STUDIA DIGITAL SAS",
+    "name": "TELINO-AS STUDIA SAS",
     "country": "FR"
   },
   {
@@ -42536,7 +42531,7 @@
   },
   {
     "asn": 9248,
-    "name": "NHL-AS2 Netwise Hosting Ltd",
+    "name": "NHL-AS3 Netwise Hosting Ltd",
     "country": "GB"
   },
   {
@@ -51261,7 +51256,7 @@
   },
   {
     "asn": 11034,
-    "name": "INTELEPEER-US - IntelePeer, Inc.",
+    "name": "INTELEPEER-US - IntelePeer Cloud Communications, LLC",
     "country": "US"
   },
   {
@@ -55786,7 +55781,7 @@
   },
   {
     "asn": 11983,
-    "name": "TIKTOK-USDS - Tiktok U.S. Data Security Inc.",
+    "name": "TIKTOK-USDS - TikTok USDS Joint Venture LLC",
     "country": "US"
   },
   {
@@ -55976,7 +55971,7 @@
   },
   {
     "asn": 12023,
-    "name": "INTELEPEER-US - IntelePeer, Inc.",
+    "name": "INTELEPEER-US - IntelePeer Cloud Communications, LLC",
     "country": "US"
   },
   {
@@ -56056,7 +56051,7 @@
   },
   {
     "asn": 12040,
-    "name": "INTELEPEER-US - IntelePeer, Inc.",
+    "name": "INTELEPEER-US - IntelePeer Cloud Communications, LLC",
     "country": "US"
   },
   {
@@ -56081,7 +56076,7 @@
   },
   {
     "asn": 12045,
-    "name": "INTELEPEER-US - IntelePeer, Inc.",
+    "name": "INTELEPEER-US - IntelePeer Cloud Communications, LLC",
     "country": "US"
   },
   {
@@ -57035,6 +57030,11 @@
     "country": "US"
   },
   {
+    "asn": 12246,
+    "name": "HKSOFT - HKSOFT L.L.C.",
+    "country": "US"
+  },
+  {
     "asn": 12247,
     "name": "META-SOLUTIONS - Tri-Rivers Educational Computer Association",
     "country": "US"
@@ -57981,7 +57981,7 @@
   },
   {
     "asn": 12515,
-    "name": "RS Advanced Systems S.R.L.",
+    "name": "MPAE-AS-TOP MPAE Srl",
     "country": "IT"
   },
   {
@@ -78006,7 +78006,7 @@
   },
   {
     "asn": 17314,
-    "name": "REDHAT-HOSTED - Red Hat LLC",
+    "name": "REDHAT-DC-DFW2 - Red Hat LLC",
     "country": "US"
   },
   {
@@ -86006,7 +86006,7 @@
   },
   {
     "asn": 18971,
-    "name": "BCUS - BARCLAYS FINANCIAL CORP.",
+    "name": "BCUS - Barclays Capital Inc.",
     "country": "US"
   },
   {
@@ -88990,11 +88990,6 @@
     "country": "US"
   },
   {
-    "asn": 19593,
-    "name": "SMITHDRUGCOMPANY - Smith Drug Company",
-    "country": "US"
-  },
-  {
     "asn": 19594,
     "name": "SALEMHOSPITALASN - Salem Hospital",
     "country": "US"
@@ -91826,7 +91821,7 @@
   },
   {
     "asn": 20190,
-    "name": "AS20190 - 1-800-Flowers.com, Inc.",
+    "name": "AS20190 - Planetart, llc",
     "country": "US"
   },
   {
@@ -94516,7 +94511,7 @@
   },
   {
     "asn": 20909,
-    "name": "CONTIUM-AS UNIVIO Sp. z o.o.",
+    "name": "Univio UNIVIO Sp. z o.o.",
     "country": "PL"
   },
   {
@@ -97270,6 +97265,11 @@
     "country": "CA"
   },
   {
+    "asn": 21678,
+    "name": "NEW-BREED - XPO Supply Chain, Inc.",
+    "country": "US"
+  },
+  {
     "asn": 21679,
     "name": "SERVERSIDE-01 - Liquid Web, L.L.C",
     "country": "US"
@@ -98826,7 +98826,7 @@
   },
   {
     "asn": 22004,
-    "name": "ABOUT-COM - ABOUT, INC.",
+    "name": "ABOUT-COM - People Inc. Group",
     "country": "US"
   },
   {
@@ -100800,6 +100800,11 @@
     "country": "US"
   },
   {
+    "asn": 22416,
+    "name": "LIBERTYDENTALPLAN - Liberty Dental Plan",
+    "country": "US"
+  },
+  {
     "asn": 22417,
     "name": "NYCM-FIRE-CO - New York Central Mutual Fire Insurance Company",
     "country": "US"
@@ -102551,7 +102556,7 @@
   },
   {
     "asn": 22780,
-    "name": "ABOUT-COM - ABOUT, INC.",
+    "name": "ABOUT-COM - People Inc. Group",
     "country": "US"
   },
   {
@@ -102621,7 +102626,7 @@
   },
   {
     "asn": 22795,
-    "name": "ABOUT-COM - ABOUT, INC.",
+    "name": "ABOUT-COM - People Inc. Group",
     "country": "US"
   },
   {
@@ -104645,6 +104650,11 @@
     "country": "US"
   },
   {
+    "asn": 23220,
+    "name": "PRISM-STRATEGIES-16 - Prism Strategies LLC",
+    "country": "US"
+  },
+  {
     "asn": 23222,
     "name": "CHARTER-23222-RENO-C3 - Charter Communications LLC",
     "country": "US"
@@ -105516,7 +105526,7 @@
   },
   {
     "asn": 23404,
-    "name": "RITTERNET - Rightfiber",
+    "name": "RIGHTFIBER-AS23404 - Rightfiber",
     "country": "US"
   },
   {
@@ -107006,7 +107016,7 @@
   },
   {
     "asn": 23716,
-    "name": "AS23716-16 -",
+    "name": "AS23716-165 -",
     "country": "KR"
   },
   {
@@ -107956,7 +107966,7 @@
   },
   {
     "asn": 23914,
-    "name": "AS23914-61 -",
+    "name": "AS23914-363 -",
     "country": "VN"
   },
   {
@@ -108266,7 +108276,7 @@
   },
   {
     "asn": 23981,
-    "name": "AS23981-27 -",
+    "name": "AS23981-430 -",
     "country": "KR"
   },
   {
@@ -108301,7 +108311,7 @@
   },
   {
     "asn": 23989,
-    "name": "AS23989-35 -",
+    "name": "AS23989-438 -",
     "country": "KR"
   },
   {
@@ -108456,7 +108466,7 @@
   },
   {
     "asn": 24022,
-    "name": "AS24022-68 -",
+    "name": "AS24022-471 -",
     "country": "KR"
   },
   {
@@ -110696,7 +110706,7 @@
   },
   {
     "asn": 24495,
-    "name": "AS24495-65 -",
+    "name": "AS24495-944 -",
     "country": "CN"
   },
   {
@@ -117361,7 +117371,7 @@
   },
   {
     "asn": 26201,
-    "name": "ABOUT-COM - ABOUT, INC.",
+    "name": "ABOUT-COM - People Inc. Group",
     "country": "US"
   },
   {
@@ -134380,6 +134390,11 @@
     "country": "US"
   },
   {
+    "asn": 30190,
+    "name": "CHESAPEAKE-CONNECTS - Chesapeake Connects",
+    "country": "US"
+  },
+  {
     "asn": 30191,
     "name": "ALLUVION-GLEC - Alluvion Communications",
     "country": "US"
@@ -141441,7 +141456,7 @@
   },
   {
     "asn": 31994,
-    "name": "INTELEPEER-US - IntelePeer, Inc.",
+    "name": "INTELEPEER-US - IntelePeer Cloud Communications, LLC",
     "country": "US"
   },
   {
@@ -143296,7 +143311,7 @@
   },
   {
     "asn": 32385,
-    "name": "INTELEPEER-US-BACKBONE - IntelePeer, Inc.",
+    "name": "INTELEPEER-US-BACKBONE - IntelePeer Cloud Communications, LLC",
     "country": "US"
   },
   {
@@ -146906,7 +146921,7 @@
   },
   {
     "asn": 33143,
-    "name": "INTELEPEER-US-DALLAS - IntelePeer, Inc.",
+    "name": "INTELEPEER-US-DALLAS - IntelePeer Cloud Communications, LLC",
     "country": "US"
   },
   {
@@ -151696,7 +151711,7 @@
   },
   {
     "asn": 34327,
-    "name": "E-PUBLISH JSC \"E-Publish\"",
+    "name": "E-PUBLISH Interra, LLC",
     "country": "RU"
   },
   {
@@ -152961,7 +152976,7 @@
   },
   {
     "asn": 34658,
-    "name": "TSI-AS34658 Pasquale Troccoli",
+    "name": "ANDORIA-AS34658 Andoria Engineering Srls",
     "country": "IT"
   },
   {
@@ -154311,7 +154326,7 @@
   },
   {
     "asn": 34990,
-    "name": "SKYINET-AS Ltd. \"Cypher\"",
+    "name": "SKYINET-AS Cypher Ltd",
     "country": "RU"
   },
   {
@@ -156586,7 +156601,7 @@
   },
   {
     "asn": 35586,
-    "name": "VOM VOLYN OPTICAL NETWORKS LLC",
+    "name": "VOM VOM network LLC",
     "country": "UA"
   },
   {
@@ -156831,7 +156846,7 @@
   },
   {
     "asn": 35649,
-    "name": "TELESVIT-AS Telesvit LLC",
+    "name": "TELESVIT-AS National Anti-Corruption Bureau of Ukraine",
     "country": "UA"
   },
   {
@@ -165910,6 +165925,11 @@
     "country": "SS"
   },
   {
+    "asn": 37812,
+    "name": "Guiné-Bissau Internet Exchange Point - Guiné-Bissau Internet Exchange Point",
+    "country": "GW"
+  },
+  {
     "asn": 37887,
     "name": "Madagascar Global Internet eXchange - Madagascar Global Internet eXchange",
     "country": "MG"
@@ -171081,7 +171101,7 @@
   },
   {
     "asn": 39048,
-    "name": "RUNTIME-AS Runtime LLC",
+    "name": "RUNTIME-AS MONETA LABS LLC",
     "country": "RU"
   },
   {
@@ -172178,11 +172198,6 @@
     "asn": 39315,
     "name": "Comcor-Service-AS Comcor Service LLC",
     "country": "UA"
-  },
-  {
-    "asn": 39316,
-    "name": "ZED Newry Global Media SLU",
-    "country": "ES"
   },
   {
     "asn": 39317,
@@ -181661,7 +181676,7 @@
   },
   {
     "asn": 41504,
-    "name": "ARCOS-AS arcos informationssysteme GmbH",
+    "name": "ARCOS-AS TeleData GmbH",
     "country": "DE"
   },
   {
@@ -184726,7 +184741,7 @@
   },
   {
     "asn": 42239,
-    "name": "FARLINE-AS Ltd. \"Cypher\"",
+    "name": "FARLINE-AS Cypher Ltd",
     "country": "RU"
   },
   {
@@ -184736,7 +184751,7 @@
   },
   {
     "asn": 42241,
-    "name": "SODEFESA Mairena del Aljarafe city council",
+    "name": "SODEFESA Safety Capital, S.L",
     "country": "ES"
   },
   {
@@ -188806,7 +188821,7 @@
   },
   {
     "asn": 43253,
-    "name": "CBT-AS Cebit MAriusz Marton sp.J.",
+    "name": "CBT-AS \"CEBIT MARIUSZ MARTON\" SPOLKA JAWNA",
     "country": "PL"
   },
   {
@@ -193641,8 +193656,8 @@
   },
   {
     "asn": 44441,
-    "name": "POSTMT-AS SIA PostMet",
-    "country": "LV"
+    "name": "POSTMT-AS PostMet-Netzwerk GmbH",
+    "country": "DE"
   },
   {
     "asn": 44442,
@@ -194286,7 +194301,7 @@
   },
   {
     "asn": 44589,
-    "name": "NetPulse DIGITAL NETWORK S.R.L.",
+    "name": "DIGITAL DIGITAL NETWORK S.R.L.",
     "country": "MD"
   },
   {
@@ -201566,7 +201581,7 @@
   },
   {
     "asn": 46273,
-    "name": "APOG-ALBANY - Boldyn Networks Higher Ed LLC",
+    "name": "BOLD-OAKWOOD-U - Boldyn Networks Higher Ed LLC",
     "country": "US"
   },
   {
@@ -207751,8 +207766,8 @@
   },
   {
     "asn": 47602,
-    "name": "PROFISOL-AS Profisol Telecom S.R.L.",
-    "country": "RO"
+    "name": "PROFISOL-AS HostRoyale Technologies Pvt Ltd",
+    "country": "IN"
   },
   {
     "asn": 47603,
@@ -212651,7 +212666,7 @@
   },
   {
     "asn": 48727,
-    "name": "adamek Maria Anielska-Adamek trading as PHU ADAMEK",
+    "name": "adamek FIBERLINK Sp. z o.o.",
     "country": "PL"
   },
   {
@@ -214806,7 +214821,7 @@
   },
   {
     "asn": 49234,
-    "name": "BDBOS-AS3 Bundesministerium des Innern und fuer Heimat",
+    "name": "BDBOS-AS3 Bundesrepublik Deutschland vertreten durch das BMDS",
     "country": "DE"
   },
   {
@@ -220301,7 +220316,7 @@
   },
   {
     "asn": 50461,
-    "name": "CITYTELECOM City Telecom LTD",
+    "name": "CITYTELECOM_LTD City Telecom LTD",
     "country": "GB"
   },
   {
@@ -224106,7 +224121,7 @@
   },
   {
     "asn": 51324,
-    "name": "EXARING Exaring AG",
+    "name": "EXARING waipu AG",
     "country": "DE"
   },
   {
@@ -225741,7 +225756,7 @@
   },
   {
     "asn": 51692,
-    "name": "HyberHost Steven Smith trading as HyberHost",
+    "name": "HostMyNet Steven Smith trading as HyberHost",
     "country": "GB"
   },
   {
@@ -231262,11 +231277,6 @@
   {
     "asn": 52977,
     "name": "AS52977 - Sul Online Telecom Ltda - EPP",
-    "country": "BR"
-  },
-  {
-    "asn": 52978,
-    "name": "AS52978 - RG3.Net Comercio e Servicos Ltda.",
     "country": "BR"
   },
   {
@@ -237001,7 +237011,7 @@
   },
   {
     "asn": 54255,
-    "name": "BS - Bitstine LLC",
+    "name": "BITSTINE-COMMUNICATIONS - Bitstine LLC",
     "country": "US"
   },
   {
@@ -246306,7 +246316,7 @@
   },
   {
     "asn": 56335,
-    "name": "NOCSULT Nocsult Ltd",
+    "name": "NOCSULT Rocket Fibre Ltd",
     "country": "GB"
   },
   {
@@ -247496,7 +247506,7 @@
   },
   {
     "asn": 56602,
-    "name": "TSI-AS56602 Pasquale Troccoli",
+    "name": "ANDORIA-AS56602 Andoria Engineering Srls",
     "country": "IT"
   },
   {
@@ -251000,11 +251010,6 @@
     "country": "NL"
   },
   {
-    "asn": 57401,
-    "name": "OFTEIN-AS TSAI, PANG-WEI",
-    "country": "TW"
-  },
-  {
     "asn": 57402,
     "name": "PCCWGlobal Gateway Communications",
     "country": "BE"
@@ -253361,7 +253366,7 @@
   },
   {
     "asn": 57922,
-    "name": "VIRTARA-TEKNOLOJI Netviser Bilisim Teknolojileri San. Ve Tic. Ltd. Sti.",
+    "name": "NETVISER Netviser Bilisim Teknolojileri San. Ve Tic. Ltd. Sti.",
     "country": "TR"
   },
   {
@@ -265896,7 +265901,7 @@
   },
   {
     "asn": 60803,
-    "name": "SKYWEBTV-AS Clio S.R.L",
+    "name": "SKYWEBTV-AS Clio S.R.L. SB",
     "country": "IT"
   },
   {
@@ -276505,11 +276510,6 @@
     "country": "US"
   },
   {
-    "asn": 63207,
-    "name": "LBJI-ASN - Lakeshore Bone & Joint, Institute P.C.",
-    "country": "US"
-  },
-  {
     "asn": 63208,
     "name": "GENVIO-INC-AS - Genvio Inc.",
     "country": "US"
@@ -277336,7 +277336,7 @@
   },
   {
     "asn": 63375,
-    "name": "FULLSPANSOLUTIONS-AS02 - Core Transit LLC",
+    "name": "CORETRANSIT-LAB-TESTING1 - Core Transit LLC",
     "country": "US"
   },
   {
@@ -288575,11 +288575,6 @@
     "country": "MY"
   },
   {
-    "asn": 132373,
-    "name": "ASIAN-WEB-JP - Neomet Aoyama BLDG.3F 2-7-13 Shibuya",
-    "country": "JP"
-  },
-  {
     "asn": 132374,
     "name": "LAYER-AS - Layerstack Limited",
     "country": "HK"
@@ -290093,6 +290088,11 @@
     "asn": 132684,
     "name": "ALO-AS-AP - Alo Communications limited",
     "country": "BD"
+  },
+  {
+    "asn": 132685,
+    "name": "IDNIC-ASSYAFFA-ID - PT Assyaffa Digital Media",
+    "country": "ID"
   },
   {
     "asn": 132686,
@@ -295450,6 +295450,11 @@
     "country": "JP"
   },
   {
+    "asn": 133783,
+    "name": "IDNIC-BIGINOVASI-ID - PT Berjaya Inovasi Generasi",
+    "country": "ID"
+  },
+  {
     "asn": 133784,
     "name": "HPN-AS-AP - Hi-Powered Networking Pty Ltd",
     "country": "AU"
@@ -295813,6 +295818,11 @@
     "asn": 133857,
     "name": "CALLAGHAN-INNOVATION-AS-AP - Callaghan Innovation",
     "country": "NZ"
+  },
+  {
+    "asn": 133858,
+    "name": "OK1-AS-AP - OK COMMUNICATION LIMITED",
+    "country": "HK"
   },
   {
     "asn": 133859,
@@ -301525,11 +301535,6 @@
     "country": "HK"
   },
   {
-    "asn": 135011,
-    "name": "KBNC-AS-AP - Kunming Broadcast&TV Network CO.,LTD",
-    "country": "CN"
-  },
-  {
     "asn": 135012,
     "name": "SDU-AS-AP - Suan Dusit University",
     "country": "TH"
@@ -303895,11 +303900,6 @@
     "country": "AU"
   },
   {
-    "asn": 135494,
-    "name": "KARSANNET-AS-AP - Md. Shuzanur Rahman t/a Karsan Net",
-    "country": "BD"
-  },
-  {
     "asn": 135496,
     "name": "UKM-AS-AP - UNIVERSITI KEBANGSAAN MALAYSIA",
     "country": "MY"
@@ -303968,6 +303968,11 @@
     "asn": 135509,
     "name": "ANHL-AS-AP - AlphaCore Network Hongkong Limited",
     "country": "HK"
+  },
+  {
+    "asn": 135510,
+    "name": "IDNIC-TRIMAFANETWORK-ID - PT Trimafa Network Indonesia",
+    "country": "ID"
   },
   {
     "asn": 135511,
@@ -311508,6 +311513,11 @@
     "asn": 137044,
     "name": "VATCTMR-AS-AP - VICTORIA AMATEUR TURF CLUB (INCORPORATING) THE MELBOURNE RACING",
     "country": "AU"
+  },
+  {
+    "asn": 137045,
+    "name": "AKPL-INDCBVJ - ADANI KATTUPALLI PORT LIMITED",
+    "country": "IN"
   },
   {
     "asn": 137046,
@@ -324390,6 +324400,11 @@
     "country": "HK"
   },
   {
+    "asn": 139660,
+    "name": "IDNIC-SJNET-ID - PT Samudra Jaya Network",
+    "country": "ID"
+  },
+  {
     "asn": 139661,
     "name": "TTPL-AS-AP - Toll Transport Pty Ltd.",
     "country": "AU"
@@ -324623,6 +324638,11 @@
     "asn": 139708,
     "name": "GONI-COMMUNICATION-AS-AP - GONI Communication",
     "country": "BD"
+  },
+  {
+    "asn": 139709,
+    "name": "ART-AS-AP - Ajmal Roshan Technology Services Company",
+    "country": "AF"
   },
   {
     "asn": 139710,
@@ -324998,6 +325018,11 @@
     "asn": 139788,
     "name": "KOCHARINFOTECHLTD-AS-AP - Kochar Infotech Limited",
     "country": "IN"
+  },
+  {
+    "asn": 139789,
+    "name": "JAMUNABANKPLC-AS-AP - Jamuna Bank PLC",
+    "country": "BD"
   },
   {
     "asn": 139791,
@@ -328695,6 +328720,11 @@
     "country": "BD"
   },
   {
+    "asn": 140542,
+    "name": "JHIN - Jh Infotech And Networks Pvt. Ltd.",
+    "country": "IN"
+  },
+  {
     "asn": 140543,
     "name": "READYDEDIS-AS-AP - ReadyDedis, LLC",
     "country": "IN"
@@ -331055,6 +331085,11 @@
     "country": "CN"
   },
   {
+    "asn": 141028,
+    "name": "PILARNETINC-AS-AP - PILAR NET INC.",
+    "country": "PH"
+  },
+  {
     "asn": 141029,
     "name": "UNSL-AS-AP - United Network Solutions Limited",
     "country": "HK"
@@ -333028,6 +333063,11 @@
     "asn": 141429,
     "name": "AGATHA-AS-AP - Agatha Network",
     "country": "CN"
+  },
+  {
+    "asn": 141430,
+    "name": "CHECKMATE-IN - CHECKMATE TELE PRIVATE LIMITED",
+    "country": "IN"
   },
   {
     "asn": 141431,
@@ -397065,11 +397105,6 @@
     "country": "ID"
   },
   {
-    "asn": 154315,
-    "name": "LEIDIANYUN-AS-AP - Guangzhou Leidianyun Technology Co Ltd",
-    "country": "CN"
-  },
-  {
     "asn": 154316,
     "name": "OBCL-AS-AP - Oversea-Chinese Banking Corporation Limited",
     "country": "SG"
@@ -401475,6 +401510,76 @@
     "country": "ID"
   },
   {
+    "asn": 155201,
+    "name": "CYBER24-AS-AP - Cyber24",
+    "country": "AU"
+  },
+  {
+    "asn": 155202,
+    "name": "IDNIC-TMJNET-ID - PT TEGUH MAJU JAYA",
+    "country": "ID"
+  },
+  {
+    "asn": 155203,
+    "name": "IDNIC-EDN-ID - PT ETHER DATA NETWORK",
+    "country": "ID"
+  },
+  {
+    "asn": 155204,
+    "name": "IDNIC-GMDIGITAL-ID - PT GERBANG MADURA DIGITAL",
+    "country": "ID"
+  },
+  {
+    "asn": 155205,
+    "name": "ATOPL - ANYSERVE TECH (OPC) PRIVATE LIMITED",
+    "country": "IN"
+  },
+  {
+    "asn": 155206,
+    "name": "GSFFNPL-AS-AP - GREEN SUPER FAST FIBER NET (SMC PRIVATE) LIMITED",
+    "country": "PK"
+  },
+  {
+    "asn": 155207,
+    "name": "TCC-AS-AP - TEIN* Cooperation Center",
+    "country": "KR"
+  },
+  {
+    "asn": 155208,
+    "name": "TCC-AS-AP - TEIN* Cooperation Center",
+    "country": "KR"
+  },
+  {
+    "asn": 155209,
+    "name": "IDNIC-GASINDO-ID - PT Golden Akses Solusindo",
+    "country": "ID"
+  },
+  {
+    "asn": 155210,
+    "name": "JAYP - UNIQUE INTERNET SERVICE PROVIDER",
+    "country": "IN"
+  },
+  {
+    "asn": 155211,
+    "name": "ENTERPRISE2-AS-AP - Enterprise Secured Wireless",
+    "country": "BD"
+  },
+  {
+    "asn": 155212,
+    "name": "HOSTGRIT-AS-AP - HostGrit",
+    "country": "BD"
+  },
+  {
+    "asn": 155213,
+    "name": "IGNSL-AS-AP - IO Global Net Services Limited",
+    "country": "HK"
+  },
+  {
+    "asn": 155214,
+    "name": "QCC-AS-AP - Quad Core Communication",
+    "country": "BD"
+  },
+  {
     "asn": 196608,
     "name": "INTERNIC2 INTERNET AG Global Network",
     "country": "DE"
@@ -405280,11 +405385,6 @@
     "country": "SE"
   },
   {
-    "asn": 197582,
-    "name": "CHL-NET State Institution National Library of Ukraine for children",
-    "country": "UA"
-  },
-  {
     "asn": 197584,
     "name": "Lithium Khoros International, LLC",
     "country": "US"
@@ -405698,11 +405798,6 @@
     "asn": 197670,
     "name": "LOVABLE-AS Lovable Labs Sweden AB",
     "country": "SE"
-  },
-  {
-    "asn": 197671,
-    "name": "GTECH-PL-AS GTECH POLSKA Sp. z o.o.",
-    "country": "PL"
   },
   {
     "asn": 197672,
@@ -408841,7 +408936,7 @@
   },
   {
     "asn": 198330,
-    "name": "Xefi XEFI LYON SAS",
+    "name": "Xefi XEFI GRAND LYON SAS",
     "country": "FR"
   },
   {
@@ -410283,11 +410378,6 @@
     "asn": 198633,
     "name": "UAPZ-AS JSC UKRAINIAN RAILWAYS",
     "country": "UA"
-  },
-  {
-    "asn": 198634,
-    "name": "mdjgroup MDJ GROUP SRL",
-    "country": "IT"
   },
   {
     "asn": 198635,
@@ -414136,7 +414226,7 @@
   },
   {
     "asn": 199441,
-    "name": "AS1-COSIUM Cosium sarl",
+    "name": "AS1-COSIUM NeoX-IT SAS",
     "country": "FR"
   },
   {
@@ -415806,7 +415896,7 @@
   },
   {
     "asn": 199800,
-    "name": "VORGUVARA OIXIO IT AS",
+    "name": "OIXIO OIXIO IT AS",
     "country": "EE"
   },
   {
@@ -417286,7 +417376,7 @@
   },
   {
     "asn": 200104,
-    "name": "petal Petaldata, Ltd.",
+    "name": "WHISTLE_FEDERATION Petaldata, Ltd.",
     "country": "GB"
   },
   {
@@ -418331,7 +418421,7 @@
   },
   {
     "asn": 200322,
-    "name": "XANKOM XANKOM SARL",
+    "name": "XANKOM XANKOM SAS",
     "country": "FR"
   },
   {
@@ -421990,11 +422080,6 @@
     "country": "IT"
   },
   {
-    "asn": 201103,
-    "name": "gomailify Mercata Sagl",
-    "country": "CH"
-  },
-  {
     "asn": 201104,
     "name": "CQGI CQGI Ukraine LLC",
     "country": "UA"
@@ -422581,7 +422666,7 @@
   },
   {
     "asn": 201225,
-    "name": "MANGA-AS MANGA CORP LTD",
+    "name": "MANGA-AS MV Concept SARL",
     "country": "BG"
   },
   {
@@ -423951,7 +424036,7 @@
   },
   {
     "asn": 201509,
-    "name": "FIBRA-SALENTO FIBRA SALENTO S.R.L. S.B.",
+    "name": "FIBRA-SALENTO Clio S.R.L. SB",
     "country": "IT"
   },
   {
@@ -424356,7 +424441,7 @@
   },
   {
     "asn": 201595,
-    "name": "mono mono solutions ApS",
+    "name": "mono Mono Solutions ApS",
     "country": "DK"
   },
   {
@@ -424796,7 +424881,7 @@
   },
   {
     "asn": 201687,
-    "name": "MAM-JAHN Marco Andreas Martin Jahn",
+    "name": "DARKMATTER-IT Marco Andreas Martin Jahn",
     "country": "DE"
   },
   {
@@ -425406,7 +425491,7 @@
   },
   {
     "asn": 201813,
-    "name": "Contrust-Solutions Contrust Solutions S.R.L.",
+    "name": "Deklonix Contrust Solutions S.R.L.",
     "country": "MD"
   },
   {
@@ -430815,13 +430900,8 @@
     "country": "IL"
   },
   {
-    "asn": 202941,
-    "name": "Astrava Kyle Mueller",
-    "country": "DE"
-  },
-  {
     "asn": 202942,
-    "name": "easycom-as Piotr Pawel Swiatek trading as Easy Com",
+    "name": "easycom-as \"EASY COM SWIATLOWODY\" sp. z o. o.",
     "country": "PL"
   },
   {
@@ -431801,7 +431881,7 @@
   },
   {
     "asn": 203159,
-    "name": "aoc-hq Aramco Overseas Company BV",
+    "name": "aoc-hq Aramco Europe B.V.",
     "country": "NL"
   },
   {
@@ -432881,7 +432961,7 @@
   },
   {
     "asn": 203387,
-    "name": "ASTLX Telix LLC",
+    "name": "ASTLX Smart Telecom Limited",
     "country": "RU"
   },
   {
@@ -433640,11 +433720,6 @@
     "country": "FR"
   },
   {
-    "asn": 203548,
-    "name": "LONGYIN-JIUXIAO LONGYIN JIUXIAO TECHNOLOGY PTE. LTD.",
-    "country": "SG"
-  },
-  {
     "asn": 203549,
     "name": "Individual-Entrepreneur-Adamyan-AS Adamyan Arayik Stepanovich",
     "country": "RU"
@@ -433736,7 +433811,7 @@
   },
   {
     "asn": 203568,
-    "name": "airband Acil Realisations 2 Limited",
+    "name": "airband Voneus Ltd",
     "country": "GB"
   },
   {
@@ -434093,11 +434168,6 @@
     "asn": 203642,
     "name": "VF-GROUP-DC Vodafone Group Services GmbH",
     "country": "DE"
-  },
-  {
-    "asn": 203643,
-    "name": "G0L4NET lai gao",
-    "country": "CN"
   },
   {
     "asn": 203644,
@@ -434531,7 +434601,7 @@
   },
   {
     "asn": 203733,
-    "name": "itpartner-no BINERO TROMSO AS",
+    "name": "itpartner-no BINERO MANAGED SERVICES AS",
     "country": "NO"
   },
   {
@@ -436236,7 +436306,7 @@
   },
   {
     "asn": 204084,
-    "name": "IX-7F5-NET-TRANSPORT IGLG Network CZ s.r.o.",
+    "name": "IX-REMOTE-OPERATORS-OFFICES-EU IGLG Network CZ s.r.o.",
     "country": "CZ"
   },
   {
@@ -436943,11 +437013,6 @@
     "asn": 204229,
     "name": "Global_Router Global Router LLC",
     "country": "US"
-  },
-  {
-    "asn": 204230,
-    "name": "GAZPROM-EP-INT-SERVICES-AS Gazprom EP International Services B.V.",
-    "country": "NL"
   },
   {
     "asn": 204231,
@@ -438026,7 +438091,7 @@
   },
   {
     "asn": 204455,
-    "name": "DC-LINK-AS TOV DC-Link",
+    "name": "DC-LINK-AS \"DC-LINK PLUS\" LLC",
     "country": "UA"
   },
   {
@@ -438671,7 +438736,7 @@
   },
   {
     "asn": 204586,
-    "name": "BakkerSpees Bakker & Spees BV",
+    "name": "BakkerSpees Bakker & Spees Holding B.V.",
     "country": "NL"
   },
   {
@@ -440930,11 +440995,6 @@
     "country": "GR"
   },
   {
-    "asn": 205054,
-    "name": "GURHAN-TEMIZ GURHAN TEMIZ",
-    "country": "TR"
-  },
-  {
     "asn": 205055,
     "name": "geetoo-sk Geetoo Technology SK s. r. o.",
     "country": "SK"
@@ -442061,7 +442121,7 @@
   },
   {
     "asn": 205296,
-    "name": "omeganet-as Rafal Rajba trading as Intertell sp. z o.o.",
+    "name": "omeganet-as Intertell Sp. z o.o.",
     "country": "PL"
   },
   {
@@ -454581,7 +454641,7 @@
   },
   {
     "asn": 207979,
-    "name": "ru_apex Dmitry Zhmurco",
+    "name": "ru_apex Cypher Ltd",
     "country": "RU"
   },
   {
@@ -454871,7 +454931,7 @@
   },
   {
     "asn": 208041,
-    "name": "INTERTELL Rafal Rajba trading as Intertell sp. z o.o.",
+    "name": "INTERTELL Intertell Sp. z o.o.",
     "country": "PL"
   },
   {
@@ -455006,7 +455066,7 @@
   },
   {
     "asn": 208068,
-    "name": "ieleven Ludwig Moritz Hodiamont",
+    "name": "windpott Ludwig Moritz Hodiamont",
     "country": "DE"
   },
   {
@@ -455223,11 +455283,6 @@
     "asn": 208113,
     "name": "puzzle Puzzle Communication (F.Y) Ltd",
     "country": "IL"
-  },
-  {
-    "asn": 208115,
-    "name": "MediaNetISP SmartLink for Internet Services LTD",
-    "country": "IQ"
   },
   {
     "asn": 208116,
@@ -459941,7 +459996,7 @@
   },
   {
     "asn": 209130,
-    "name": "MSAT-Inzenjering MSAT Inzenjering DOO",
+    "name": "MSAT-Inzenjering TELEKOM SRBIJA a.d.",
     "country": "RS"
   },
   {
@@ -460708,11 +460763,6 @@
     "asn": 209296,
     "name": "DIGITAL-CARE-AS Digital Care sp. z o.o.",
     "country": "PL"
-  },
-  {
-    "asn": 209297,
-    "name": "IDDQD-AS - IDDQD-AS",
-    "country": "GB"
   },
   {
     "asn": 209299,
@@ -462061,7 +462111,7 @@
   },
   {
     "asn": 209580,
-    "name": "VOM VOLYN OPTICAL NETWORKS LLC",
+    "name": "VOM VOM network LLC",
     "country": "UA"
   },
   {
@@ -463521,7 +463571,7 @@
   },
   {
     "asn": 209883,
-    "name": "Contrust-Solutions Contrust Solutions S.R.L.",
+    "name": "Deklonix Contrust Solutions S.R.L.",
     "country": "MD"
   },
   {
@@ -464956,7 +465006,7 @@
   },
   {
     "asn": 210187,
-    "name": "KEVINRICHARDSON-AS Kevin Richardson",
+    "name": "DarmanNet Kevin Richardson",
     "country": "GB"
   },
   {
@@ -466420,11 +466470,6 @@
     "country": "TW"
   },
   {
-    "asn": 210508,
-    "name": "Justifi Justifi Network LLP",
-    "country": "US"
-  },
-  {
     "asn": 210509,
     "name": "optline Optimum Line for Internet Services Ltd.",
     "country": "IQ"
@@ -466498,11 +466543,6 @@
     "asn": 210524,
     "name": "AS_TRASMINET Federico De Rossi as trading as TRASMINET SAS.",
     "country": "IT"
-  },
-  {
-    "asn": 210525,
-    "name": "SIRIUS-NET Nikita Sergienko",
-    "country": "RU"
   },
   {
     "asn": 210526,
@@ -467418,11 +467458,6 @@
     "asn": 210716,
     "name": "RRE-NET RUSALKA REAL ESTATE LLC",
     "country": "UA"
-  },
-  {
-    "asn": 210717,
-    "name": "RIVE3-NET Masanori Sunagawa",
-    "country": "JP"
   },
   {
     "asn": 210718,
@@ -468463,11 +468498,6 @@
     "asn": 210942,
     "name": "sa-Sweden_AB SECTOR ALARM TECH AS",
     "country": "NO"
-  },
-  {
-    "asn": 210943,
-    "name": "internetkutusu-tr INTERNET KUTUSU TELEKOMUNIKASYON BILISIM HIZMETLERI SANAYI VE TICARET LIMITED SIRKETI",
-    "country": "TR"
   },
   {
     "asn": 210944,
@@ -471945,11 +471975,6 @@
     "country": "RU"
   },
   {
-    "asn": 211698,
-    "name": "mevc PE Kolomiiets Mykola Volodymyrovych",
-    "country": "UA"
-  },
-  {
     "asn": 211699,
     "name": "wicor WICOR COMUNICACIONS SL.",
     "country": "ES"
@@ -472991,7 +473016,7 @@
   },
   {
     "asn": 211924,
-    "name": "PRINTLAB-AS PrintLab OU",
+    "name": "SIRNEX-AS PrintLab OU",
     "country": "EE"
   },
   {
@@ -473810,11 +473835,6 @@
     "country": "CH"
   },
   {
-    "asn": 212101,
-    "name": "crystal-moon Crystal Moon Co. For Internet Services, LTD.",
-    "country": "IQ"
-  },
-  {
     "asn": 212102,
     "name": "litgrid Litgrid AB",
     "country": "LT"
@@ -474471,7 +474491,7 @@
   },
   {
     "asn": 212239,
-    "name": "BDBOS-AS2 Bundesministerium des Innern und fuer Heimat",
+    "name": "BDBOS-AS2 Bundesrepublik Deutschland vertreten durch das BMDS",
     "country": "DE"
   },
   {
@@ -475708,11 +475728,6 @@
     "asn": 212510,
     "name": "ADMINAFK Ludovic Ortega",
     "country": "FR"
-  },
-  {
-    "asn": 212511,
-    "name": "VMNetworkConsultancy Vincent Martin",
-    "country": "GB"
   },
   {
     "asn": 212512,
@@ -477621,7 +477636,7 @@
   },
   {
     "asn": 212930,
-    "name": "DE-GOV-AA Bundesministerium des Innern und fuer Heimat",
+    "name": "DE-GOV-AA Bundesrepublik Deutschland vertreten durch das BMDS",
     "country": "DE"
   },
   {
@@ -478911,7 +478926,7 @@
   },
   {
     "asn": 213213,
-    "name": "KJ-PROJECTS-AS CloudKleyer Frankfurt GmbH",
+    "name": "CLOUDKLEYER-AS CloudKleyer Frankfurt GmbH",
     "country": "DE"
   },
   {
@@ -479031,7 +479046,7 @@
   },
   {
     "asn": 213238,
-    "name": "BDBOS-AS1 Bundesministerium des Innern und fuer Heimat",
+    "name": "BDBOS-AS1 Bundesrepublik Deutschland vertreten durch das BMDS",
     "country": "DE"
   },
   {
@@ -479231,7 +479246,7 @@
   },
   {
     "asn": 213283,
-    "name": "DE-GOV-ST Bundesministerium des Innern und fuer Heimat",
+    "name": "DE-GOV-ST Bundesrepublik Deutschland vertreten durch das BMDS",
     "country": "DE"
   },
   {
@@ -482915,11 +482930,6 @@
     "country": "TR"
   },
   {
-    "asn": 214136,
-    "name": "nacionsolar NACION SOLAR SL",
-    "country": "ES"
-  },
-  {
     "asn": 214137,
     "name": "investbank Invest Bank LPS",
     "country": "JO"
@@ -483308,11 +483318,6 @@
     "asn": 214222,
     "name": "ISC-PWQ1 Internet Systems Consortium Inc.",
     "country": "US"
-  },
-  {
-    "asn": 214223,
-    "name": "FPNET Luis Jakob Bartel",
-    "country": "DE"
   },
   {
     "asn": 214224,
@@ -485710,11 +485715,6 @@
     "country": "LT"
   },
   {
-    "asn": 214795,
-    "name": "LACHEZARCHOL LACHEZAR CHOLAKOV",
-    "country": "BG"
-  },
-  {
     "asn": 214797,
     "name": "nettirrena Net Tirrena Service Srl",
     "country": "IT"
@@ -485728,11 +485728,6 @@
     "asn": 214800,
     "name": "Yigit-Ulker Yigit Ulker",
     "country": "TR"
-  },
-  {
-    "asn": 214801,
-    "name": "Public-Router Kyle Mueller",
-    "country": "DE"
   },
   {
     "asn": 214802,
@@ -487398,11 +487393,6 @@
     "asn": 215194,
     "name": "AIMETAWEB AI META WEB SERVICES LLC",
     "country": "US"
-  },
-  {
-    "asn": 215195,
-    "name": "EIRESINGA-SHIELD-LIMITED EIRESINGA SHIELD LIMITED",
-    "country": "GB"
   },
   {
     "asn": 215196,
@@ -489621,7 +489611,7 @@
   },
   {
     "asn": 215705,
-    "name": "MRIYA-LCC Maria Sergienko",
+    "name": "MRIYA-LCC Nikita Sergienko",
     "country": "RU"
   },
   {
@@ -490948,11 +490938,6 @@
     "asn": 216003,
     "name": "TVTRUJILLO TELEVISION TRUJILLO S.L.",
     "country": "ES"
-  },
-  {
-    "asn": 216005,
-    "name": "ELIVELD-ICT-AS Wilco Eliveld",
-    "country": "NL"
   },
   {
     "asn": 216006,
@@ -492560,18 +492545,13 @@
     "country": "AT"
   },
   {
-    "asn": 216370,
-    "name": "VLANBG VLAN Network EOOD",
-    "country": "BG"
-  },
-  {
     "asn": 216371,
     "name": "ipglobal IPGLOBAL S.L.",
     "country": "ES"
   },
   {
     "asn": 216372,
-    "name": "RSMIZ-AS Republika Slovenija Ministrstvo za Infrastrukturo",
+    "name": "RSMZ2-AS Republika Slovenija Ministrstvo za Infrastrukturo in energetiko",
     "country": "SI"
   },
   {
@@ -493050,6 +493030,291 @@
     "country": "US"
   },
   {
+    "asn": 217756,
+    "name": "ppflightlmt PPFLIGHT DIGITAL LIMITED",
+    "country": "HK"
+  },
+  {
+    "asn": 217757,
+    "name": "LIZARRAGA-AS Eneko Lizarraga Anso",
+    "country": "ES"
+  },
+  {
+    "asn": 217758,
+    "name": "FR-KEVINPAULHEN-20261216 Kevin Paul Henri Martinez",
+    "country": "FR"
+  },
+  {
+    "asn": 217759,
+    "name": "VELQORA-NETWORK-LTD VELQORA NETWORK LTD",
+    "country": "GB"
+  },
+  {
+    "asn": 217760,
+    "name": "STARRY-OCEAN ESTERN BIRD NETWORK TECHNOLOGY LIMITED",
+    "country": "HK"
+  },
+  {
+    "asn": 217761,
+    "name": "MUKIRU Valerii Myronets",
+    "country": "UA"
+  },
+  {
+    "asn": 217762,
+    "name": "ONEZEROTEL_INFRA Global Voyage AB",
+    "country": "SE"
+  },
+  {
+    "asn": 217763,
+    "name": "BASTIVAN-CONSULTING BASTIVAN CONSULTING",
+    "country": "FR"
+  },
+  {
+    "asn": 217764,
+    "name": "PROTONOV-INFORMATION-TECHNOLOGY-LIMITED PROTONOV INFORMATION TECHNOLOGY LIMITED",
+    "country": "HK"
+  },
+  {
+    "asn": 217765,
+    "name": "SAVEOS-AS SAVEOS PROVIDER LTD",
+    "country": "GB"
+  },
+  {
+    "asn": 217766,
+    "name": "PERAP-AS PERAP LLC",
+    "country": "US"
+  },
+  {
+    "asn": 217767,
+    "name": "RSD-GUNUNGJATI-AS PT Citra Celebas Multimedia",
+    "country": "ID"
+  },
+  {
+    "asn": 217768,
+    "name": "Moriz Roland Moriz",
+    "country": "DE"
+  },
+  {
+    "asn": 217769,
+    "name": "OUTSOURCE-7F5-NET IGLG Network CZ s.r.o.",
+    "country": "CZ"
+  },
+  {
+    "asn": 217770,
+    "name": "NLT-AS Newage Live Technologies LLC",
+    "country": "US"
+  },
+  {
+    "asn": 217771,
+    "name": "PE123-AS Pilloni Elisabetta",
+    "country": "IT"
+  },
+  {
+    "asn": 217772,
+    "name": "TAMHOST-AS Lukas Hobi",
+    "country": "CZ"
+  },
+  {
+    "asn": 217773,
+    "name": "FR-AXELBRUA-20261215 Axel BRUA",
+    "country": "FR"
+  },
+  {
+    "asn": 217774,
+    "name": "Tytec Tytec AB",
+    "country": "SE"
+  },
+  {
+    "asn": 217775,
+    "name": "NTS-AS NORTHERN TRANSIT SYSTEMS LTD",
+    "country": "GB"
+  },
+  {
+    "asn": 217776,
+    "name": "CDH-AS CEDAR LANE HOSTING LTD",
+    "country": "GB"
+  },
+  {
+    "asn": 217777,
+    "name": "Smedia Smedia Pro LTD",
+    "country": "GB"
+  },
+  {
+    "asn": 217778,
+    "name": "UKRLINK-AS Ukrlink LLC",
+    "country": "UA"
+  },
+  {
+    "asn": 217779,
+    "name": "TOHOU-AS Tohou Company LLC",
+    "country": "US"
+  },
+  {
+    "asn": 217780,
+    "name": "STARRY-OCEAN STARRY OCEAN NETWORK TECHNOLOGY CO., LIMITED",
+    "country": "HK"
+  },
+  {
+    "asn": 217781,
+    "name": "dediswitch Dediswitch Datacentre Provider - FZCO",
+    "country": "AE"
+  },
+  {
+    "asn": 217782,
+    "name": "CLOUDBT CloudBT Telekomunikasyon Anonim Sirketi",
+    "country": "TR"
+  },
+  {
+    "asn": 217783,
+    "name": "SPH-NSK SPRINTHOST LLC",
+    "country": "RU"
+  },
+  {
+    "asn": 217784,
+    "name": "AXXEL AXXEL NETWORK LLC",
+    "country": "US"
+  },
+  {
+    "asn": 217785,
+    "name": "HOPSET-AS HOPSET LTD",
+    "country": "GB"
+  },
+  {
+    "asn": 217786,
+    "name": "FLYVPS Kokunov Evgeny Andreevich",
+    "country": "RU"
+  },
+  {
+    "asn": 217787,
+    "name": "REALJOY-MNT HONG KONG REAL JOY TECHNOLOGY LIMITED",
+    "country": "HK"
+  },
+  {
+    "asn": 217788,
+    "name": "inonet Mariusz Mazurkiewicz trading as INONET",
+    "country": "PL"
+  },
+  {
+    "asn": 217789,
+    "name": "ZETA17-AS Timo Schusser",
+    "country": "DE"
+  },
+  {
+    "asn": 217790,
+    "name": "Klos Christian Klos",
+    "country": "DE"
+  },
+  {
+    "asn": 217791,
+    "name": "DE-CCCIX openfactory nordic oy trading as Institute for Pyrotechnical Cleaning",
+    "country": "FI"
+  },
+  {
+    "asn": 217792,
+    "name": "VIANORIS-AS Vianoris B.V.",
+    "country": "NL"
+  },
+  {
+    "asn": 217793,
+    "name": "NVS4-AS Noginsky Vitaly Sergeyevich",
+    "country": "RU"
+  },
+  {
+    "asn": 217794,
+    "name": "neutrality-ae-as Neutrality One Tech FZE",
+    "country": "AE"
+  },
+  {
+    "asn": 217795,
+    "name": "ludeon Matei-Virgil Grigore-Toda",
+    "country": "RO"
+  },
+  {
+    "asn": 217796,
+    "name": "HIGANSAKURA-AS Higan Sakura Technologies Limited",
+    "country": "HK"
+  },
+  {
+    "asn": 217797,
+    "name": "ParsSafe Mehdi Sedighi",
+    "country": "IR"
+  },
+  {
+    "asn": 217798,
+    "name": "STRUCTURES-LAB Carlos Aguado Sanchez",
+    "country": "CH"
+  },
+  {
+    "asn": 217799,
+    "name": "MST Stichting Medisch Spectrum Twente",
+    "country": "NL"
+  },
+  {
+    "asn": 217800,
+    "name": "NATO-Lago-Patria The North Atlantic Treaty Organization",
+    "country": "BE"
+  },
+  {
+    "asn": 217801,
+    "name": "SUPACHOKPHON Supachok Phonchaiyasit",
+    "country": "TH"
+  },
+  {
+    "asn": 217802,
+    "name": "ELETRICHOSTDC ELETRICHOST DATACENTER E TECNOLOGIA LTDA",
+    "country": "BR"
+  },
+  {
+    "asn": 217803,
+    "name": "ZAVRI-AS ZAVRI LTD",
+    "country": "GB"
+  },
+  {
+    "asn": 217804,
+    "name": "UCRESELLER UCRESELLER LIMITED",
+    "country": "GB"
+  },
+  {
+    "asn": 217805,
+    "name": "PROCHAZKA-AS Jakub Prochazka",
+    "country": "CZ"
+  },
+  {
+    "asn": 217806,
+    "name": "INOUT_TRADE INOUT TRADE EOOD",
+    "country": "BG"
+  },
+  {
+    "asn": 217807,
+    "name": "BUSINESSRADAR Business Radar BV",
+    "country": "NL"
+  },
+  {
+    "asn": 217808,
+    "name": "Merk-Lublin Merk Solutions sp. z o.o.",
+    "country": "PL"
+  },
+  {
+    "asn": 217809,
+    "name": "SKYMOBI-LIMITED SKYMOBI LIMITED",
+    "country": "HK"
+  },
+  {
+    "asn": 217810,
+    "name": "INDAMEDIA Indamedia Support Zrt.",
+    "country": "HU"
+  },
+  {
+    "asn": 217811,
+    "name": "TABADUL-AS AL-TABADUL FOR ELECTRONIC PAYMENT AND FINANCIAL TECHNOLOGIES CO., LTD.",
+    "country": "IQ"
+  },
+  {
+    "asn": 217812,
+    "name": "GALAXYNET-AZ GalaxyNet MMC",
+    "country": "AZ"
+  },
+  {
     "asn": 217813,
     "name": "zeroflow-as ZEROFLOW SOLUTIONS LIMITED",
     "country": "GB"
@@ -493101,7 +493366,7 @@
   },
   {
     "asn": 217823,
-    "name": "XENOX-AT Xenox IT & Kommunikations GmbH",
+    "name": "XNETZ-AT Xenox IT & Kommunikations GmbH",
     "country": "AT"
   },
   {
@@ -493321,7 +493586,7 @@
   },
   {
     "asn": 217867,
-    "name": "STRATLINE Gursharanpreet Singh",
+    "name": "STRATLINE-NETWORKS Gursharanpreet Singh",
     "country": "IN"
   },
   {
@@ -493370,8 +493635,23 @@
     "country": "DE"
   },
   {
+    "asn": 217877,
+    "name": "VELTARIS Veltaris Technologies, LLC",
+    "country": "US"
+  },
+  {
+    "asn": 217878,
+    "name": "LUNARFLATE Lunarflate, LLC",
+    "country": "US"
+  },
+  {
+    "asn": 217879,
+    "name": "Anke Anke LLC",
+    "country": "US"
+  },
+  {
     "asn": 217880,
-    "name": "Weiselowski Lucas Weiselowski",
+    "name": "SID6 Lucas Weiselowski",
     "country": "DE"
   },
   {
@@ -493461,8 +493741,8 @@
   },
   {
     "asn": 217898,
-    "name": "EDEN-JP-AS Haoyang Li",
-    "country": "JP"
+    "name": "EDEN-JP-AS EDEN Network, Nonprofit Corporation",
+    "country": "US"
   },
   {
     "asn": 217899,
@@ -493721,7 +494001,7 @@
   },
   {
     "asn": 217950,
-    "name": "AS3303 HUPAC INTERMODAL SA",
+    "name": "HIS HUPAC INTERMODAL SA",
     "country": "CH"
   },
   {
@@ -494061,7 +494341,7 @@
   },
   {
     "asn": 218018,
-    "name": "NARU-AS Jaewook Lee",
+    "name": "NARU-AS Naru Ltd.",
     "country": "KR"
   },
   {
@@ -495011,7 +495291,7 @@
   },
   {
     "asn": 218208,
-    "name": "TDDTECH-Community Tom Jaeger",
+    "name": "VoidNetworks Tom Jaeger",
     "country": "DE"
   },
   {
@@ -497961,7 +498241,7 @@
   },
   {
     "asn": 218805,
-    "name": "STACKLAYER-NET Stacklayer Communications Limited",
+    "name": "VANTAL-NET Stacklayer Communications Limited",
     "country": "GB"
   },
   {
@@ -498426,7 +498706,7 @@
   },
   {
     "asn": 218904,
-    "name": "SHRDSERV NextIX UG",
+    "name": "NEXTIX NextIX UG",
     "country": "DE"
   },
   {
@@ -498795,11 +499075,6 @@
     "country": "TR"
   },
   {
-    "asn": 218979,
-    "name": "TREXVEX TREXVEX DIGRITAL INC",
-    "country": "US"
-  },
-  {
     "asn": 218980,
     "name": "GRUNIX-AS CJ2 Hosting B.V.",
     "country": "NL"
@@ -498866,7 +499141,7 @@
   },
   {
     "asn": 218993,
-    "name": "NETLAB Dongyang Huang",
+    "name": "Netlab-Global Dongyang Huang",
     "country": "US"
   },
   {
@@ -500066,8 +500341,8 @@
   },
   {
     "asn": 219244,
-    "name": "SundySystems Andrii Malynovskyi",
-    "country": "UA"
+    "name": "SundySystems Sundy Systems LLC",
+    "country": "AM"
   },
   {
     "asn": 219245,
@@ -500911,7 +501186,7 @@
   },
   {
     "asn": 219418,
-    "name": "eHILL-MEDIA Jan Hill",
+    "name": "ZeroTunnel-Network-Germany Jan Hill",
     "country": "DE"
   },
   {
@@ -500976,7 +501251,7 @@
   },
   {
     "asn": 219431,
-    "name": "MANEKO-AS Artur Dibrova",
+    "name": "TORII-AS Artur Dibrova",
     "country": "UA"
   },
   {
@@ -503977,11 +504252,6 @@
   {
     "asn": 262777,
     "name": "AS262777 - Neolink Telecomunicacoes LTDA",
-    "country": "BR"
-  },
-  {
-    "asn": 262778,
-    "name": "AS262778 - IDSUL SERVICOS DE INTERNET LTDA",
     "country": "BR"
   },
   {
@@ -512885,11 +513155,6 @@
     "country": "BR"
   },
   {
-    "asn": 264949,
-    "name": "AS264949 - REAL LINK PROVEDOR DE INTERNET EIRELI",
-    "country": "BR"
-  },
-  {
     "asn": 264952,
     "name": "AS264952 - GSG TELECOM SERVICOS LTDA - ME",
     "country": "BR"
@@ -513342,11 +513607,6 @@
   {
     "asn": 265055,
     "name": "AS265055 - BMI TELECOMUNICACOES LTDA",
-    "country": "BR"
-  },
-  {
-    "asn": 265056,
-    "name": "AS265056 - NSLink Provedor de acesso internet LTDA-ME",
     "country": "BR"
   },
   {
@@ -523240,11 +523500,6 @@
     "country": "BR"
   },
   {
-    "asn": 267375,
-    "name": "AS267375 - CAJU TELECOM SOLUCOES LTDA",
-    "country": "BR"
-  },
-  {
     "asn": 267377,
     "name": "AS267377 - acesso net telecomunicacoes ltda-me",
     "country": "BR"
@@ -523312,6 +523567,11 @@
   {
     "asn": 267390,
     "name": "AS267390 - POWERTEC TELECOMUNICACOES LTDA-ME",
+    "country": "BR"
+  },
+  {
+    "asn": 267391,
+    "name": "AS267391 - ALL KEYS COMERCIO DE EQUIPAMENTOS DE INFORMATICA L",
     "country": "BR"
   },
   {
@@ -538570,11 +538830,6 @@
     "country": "BR"
   },
   {
-    "asn": 270836,
-    "name": "AS270836 - NGS NET COMUNICACOES MULTIMIDIA LTDA",
-    "country": "BR"
-  },
-  {
     "asn": 270837,
     "name": "AS270837 - Imartech Fibra",
     "country": "BR"
@@ -542377,11 +542632,6 @@
   {
     "asn": 271704,
     "name": "AS271704 - MSFIBRA COMERCIO EM SERVICOS DE INFORMATICA EIRELI",
-    "country": "BR"
-  },
-  {
-    "asn": 271705,
-    "name": "AS271705 - MEGA VIRTUA SERVICOS DE INTERNET LTDA",
     "country": "BR"
   },
   {
@@ -546405,11 +546655,6 @@
     "country": "BR"
   },
   {
-    "asn": 272654,
-    "name": "AS272654 - VSIX COMUNICACAO E TECNOLOGIA LTDA",
-    "country": "BR"
-  },
-  {
     "asn": 272655,
     "name": "AS272655 - TopNet Telecom",
     "country": "BR"
@@ -546627,11 +546872,6 @@
   {
     "asn": 272710,
     "name": "AS272710 - FIBRASIL INFRAESTRUTURA E FIBRA OTICA S.A.",
-    "country": "BR"
-  },
-  {
-    "asn": 272711,
-    "name": "AS272711 - Provedor Netlink de Campo Alegre de Lourdes LTDA",
     "country": "BR"
   },
   {
@@ -550370,11 +550610,6 @@
     "country": "BR"
   },
   {
-    "asn": 273509,
-    "name": "AS273509 - A TELECOM LTDA",
-    "country": "BR"
-  },
-  {
     "asn": 273510,
     "name": "AS273510 - aos telecom ltda",
     "country": "BR"
@@ -550512,11 +550747,6 @@
   {
     "asn": 273541,
     "name": "AS273541 - PEN6 Ltda",
-    "country": "BR"
-  },
-  {
-    "asn": 273542,
-    "name": "AS273542 - M2NET TELECOMUNICACOES DO NORDESTE LTDA",
     "country": "BR"
   },
   {
@@ -555445,11 +555675,6 @@
     "country": "BR"
   },
   {
-    "asn": 274590,
-    "name": "AS274590 - Caseto & Benetti EIRELI",
-    "country": "BR"
-  },
-  {
     "asn": 274591,
     "name": "AS274591 - IUNGO COMUNICACAO E CONECTIVIDADE LTDA",
     "country": "BR"
@@ -556342,11 +556567,6 @@
   {
     "asn": 274788,
     "name": "AS274788 - J R NET LTDA",
-    "country": "BR"
-  },
-  {
-    "asn": 274789,
-    "name": "AS274789 - LUSOTEC NET EIRELI",
     "country": "BR"
   },
   {
@@ -558055,6 +558275,81 @@
     "country": "AR"
   },
   {
+    "asn": 275134,
+    "name": "AS275134 - JGR24",
+    "country": "DO"
+  },
+  {
+    "asn": 275135,
+    "name": "AS275135 - RMR26",
+    "country": "AR"
+  },
+  {
+    "asn": 275136,
+    "name": "AS275136 - JEE20",
+    "country": "CO"
+  },
+  {
+    "asn": 275137,
+    "name": "AS275137 - LUS109",
+    "country": "VE"
+  },
+  {
+    "asn": 275138,
+    "name": "AS275138 - JES98",
+    "country": "SV"
+  },
+  {
+    "asn": 275139,
+    "name": "AS275139 - EAP35",
+    "country": "CO"
+  },
+  {
+    "asn": 275140,
+    "name": "AS275140 - IER4",
+    "country": "AR"
+  },
+  {
+    "asn": 275141,
+    "name": "AS275141 - LUV41",
+    "country": "VE"
+  },
+  {
+    "asn": 275142,
+    "name": "AS275142 - LFM80",
+    "country": "CR"
+  },
+  {
+    "asn": 275143,
+    "name": "AS275143 - MUM16",
+    "country": "AR"
+  },
+  {
+    "asn": 275144,
+    "name": "AS275144 - ANS203",
+    "country": "AR"
+  },
+  {
+    "asn": 275145,
+    "name": "AS275145 - NFR4",
+    "country": "CO"
+  },
+  {
+    "asn": 275146,
+    "name": "AS275146 - GAG69",
+    "country": "CL"
+  },
+  {
+    "asn": 275147,
+    "name": "AS275147 - JHM39",
+    "country": "CO"
+  },
+  {
+    "asn": 275148,
+    "name": "AS275148 - OIT5",
+    "country": "CO"
+  },
+  {
     "asn": 275293,
     "name": "AS275293 - FRPSO156",
     "country": "BR"
@@ -558345,6 +558640,46 @@
     "country": "BR"
   },
   {
+    "asn": 275351,
+    "name": "AS275351 - DOSSI288",
+    "country": "BR"
+  },
+  {
+    "asn": 275352,
+    "name": "AS275352 - SABSI7",
+    "country": "BR"
+  },
+  {
+    "asn": 275353,
+    "name": "AS275353 - JORMO379",
+    "country": "BR"
+  },
+  {
+    "asn": 275354,
+    "name": "AS275354 - ERMLI55",
+    "country": "BR"
+  },
+  {
+    "asn": 275355,
+    "name": "AS275355 - ODCSA29",
+    "country": "BR"
+  },
+  {
+    "asn": 275356,
+    "name": "AS275356 - LERCO156",
+    "country": "BR"
+  },
+  {
+    "asn": 275357,
+    "name": "AS275357 - JADMA81",
+    "country": "BR"
+  },
+  {
+    "asn": 275358,
+    "name": "AS275358 - RANET115",
+    "country": "BR"
+  },
+  {
     "asn": 275549,
     "name": "AS275549 - JCC162",
     "country": "MX"
@@ -558437,6 +558772,26 @@
   {
     "asn": 275570,
     "name": "AS275570 - EAR40",
+    "country": "MX"
+  },
+  {
+    "asn": 275571,
+    "name": "AS275571 - JFF26",
+    "country": "MX"
+  },
+  {
+    "asn": 275575,
+    "name": "AS275575 - IPC14",
+    "country": "MX"
+  },
+  {
+    "asn": 275576,
+    "name": "AS275576 - EVA27",
+    "country": "MX"
+  },
+  {
+    "asn": 275577,
+    "name": "AS275577 - PRO21",
     "country": "MX"
   },
   {
@@ -569235,6 +569590,36 @@
     "country": "KE"
   },
   {
+    "asn": 329862,
+    "name": "Guiné-Bissau Internet Exchange Point - Guiné-Bissau Internet Exchange Point",
+    "country": "GW"
+  },
+  {
+    "asn": 329863,
+    "name": "Kwote Ventures Limited - Kwote Ventures Limited",
+    "country": "KE"
+  },
+  {
+    "asn": 329864,
+    "name": "Linka Technology cc - Linka Technology cc",
+    "country": "ZA"
+  },
+  {
+    "asn": 329865,
+    "name": "MPS Technologies Limited - MPS Technologies Limited",
+    "country": "NG"
+  },
+  {
+    "asn": 329866,
+    "name": "PARATUS TELECOMMUNICATIONS (PTY) LTD - PARATUS TELECOMMUNICATIONS (PTY) LTD",
+    "country": "ZA"
+  },
+  {
+    "asn": 329867,
+    "name": "Jacaranda Networks Limited - Jacaranda Networks Limited",
+    "country": "KE"
+  },
+  {
     "asn": 393216,
     "name": "UCC-EDU-AS - UCNJ Union College of Union County, NJ",
     "country": "US"
@@ -571496,7 +571881,7 @@
   },
   {
     "asn": 393684,
-    "name": "INFINITYLINK - Infinity Network Services, Inc.",
+    "name": "INFINITYLINK - InfinityLink Communications, Inc.",
     "country": "US"
   },
   {
@@ -571647,6 +572032,11 @@
   {
     "asn": 393714,
     "name": "ASN-SDMCU - San Diego Metropolitan Credit Union",
+    "country": "US"
+  },
+  {
+    "asn": 393715,
+    "name": "TELCOM-TELECOM - Telcom LLC",
     "country": "US"
   },
   {
@@ -574620,6 +575010,11 @@
     "country": "US"
   },
   {
+    "asn": 394332,
+    "name": "INTERCONNECTION - Interconnection.net",
+    "country": "US"
+  },
+  {
     "asn": 394333,
     "name": "TRANSATEL-US - TRANSATEL",
     "country": "US"
@@ -575550,6 +575945,11 @@
     "country": "US"
   },
   {
+    "asn": 394529,
+    "name": "REY2-ARIN - The Reynolds and Reynolds Company",
+    "country": "US"
+  },
+  {
     "asn": 394530,
     "name": "HAMMERFIBER - Hammer Fiber",
     "country": "US"
@@ -575607,6 +576007,11 @@
   {
     "asn": 394542,
     "name": "MS-FIBER - MS Fiber, LLC",
+    "country": "US"
+  },
+  {
+    "asn": 394543,
+    "name": "K2-SPACE-US-01 - K2 Space Corporation",
     "country": "US"
   },
   {
@@ -580440,6 +580845,11 @@
     "country": "US"
   },
   {
+    "asn": 395554,
+    "name": "BOLD-PROJECT-OPEN - Boldyn Networks Higher Ed LLC",
+    "country": "US"
+  },
+  {
     "asn": 395555,
     "name": "ELEVATE - ELEVATE",
     "country": "US"
@@ -580728,6 +581138,11 @@
     "asn": 395615,
     "name": "COF-EQX-SEA-PP - Capital One Financial Corporation",
     "country": "US"
+  },
+  {
+    "asn": 395616,
+    "name": "ADEXCLOUD - ADEXCLOUD",
+    "country": "CA"
   },
   {
     "asn": 395617,
@@ -585005,6 +585420,11 @@
     "country": "US"
   },
   {
+    "asn": 396529,
+    "name": "UPSCALE - UPSCALE, INC.",
+    "country": "US"
+  },
+  {
     "asn": 396530,
     "name": "DCX-GOODYEAR1 - DCX Goodyear 1, LLC",
     "country": "US"
@@ -587225,6 +587645,11 @@
     "country": "US"
   },
   {
+    "asn": 396983,
+    "name": "GCEC - Grayson-Collin Electric Cooperative, Inc.",
+    "country": "US"
+  },
+  {
     "asn": 396984,
     "name": "STAGE2DATA - Stage2Data Inc.",
     "country": "CA"
@@ -588557,6 +588982,11 @@
   {
     "asn": 397254,
     "name": "INNSBROOKCORP - Innsbrook Resort and Conference Center",
+    "country": "US"
+  },
+  {
+    "asn": 397255,
+    "name": "RANDYS - Randys Handy Company LLC",
     "country": "US"
   },
   {
@@ -592090,6 +592520,11 @@
     "country": "US"
   },
   {
+    "asn": 397974,
+    "name": "NINJA-BGP - NinjaOne,LLC",
+    "country": "US"
+  },
+  {
     "asn": 397975,
     "name": "BRITEFISH-01 - Realnets",
     "country": "US"
@@ -592620,6 +593055,11 @@
     "country": "US"
   },
   {
+    "asn": 398082,
+    "name": "SUNSETD - Sunset Dynamics",
+    "country": "US"
+  },
+  {
     "asn": 398083,
     "name": "YALE-AS - Yale University",
     "country": "US"
@@ -592907,6 +593347,16 @@
   {
     "asn": 398140,
     "name": "WBGAMES-SLC - WB Games Inc.",
+    "country": "US"
+  },
+  {
+    "asn": 398141,
+    "name": "BEST-TRAVEL-ESIM - ZhouyiSat Communications",
+    "country": "US"
+  },
+  {
+    "asn": 398142,
+    "name": "HAMS-COM-AMATEUR-RADIO-NET-1 - Hams.com",
     "country": "US"
   },
   {
@@ -595980,6 +596430,11 @@
     "country": "US"
   },
   {
+    "asn": 398782,
+    "name": "FLAGMAN-TELECOM - FLAGMAN TELECOM",
+    "country": "US"
+  },
+  {
     "asn": 398783,
     "name": "SLICE - Slice Wireless Solutions, Inc.",
     "country": "US"
@@ -598326,7 +598781,7 @@
   },
   {
     "asn": 399265,
-    "name": "AMSTERDAM-DC - Red Hat LLC",
+    "name": "REDHAT-5 - Red Hat LLC",
     "country": "US"
   },
   {
@@ -600296,7 +600751,7 @@
   },
   {
     "asn": 399677,
-    "name": "TSYS-EQUINIX-LD8 - Global Payments Inc.",
+    "name": "TSYS-SPLUNK - Global Payments Inc.",
     "country": "US"
   },
   {
@@ -600606,7 +601061,7 @@
   },
   {
     "asn": 399739,
-    "name": "PHOENIX-THS - Global Payments Inc.",
+    "name": "TSYS-PDC-THS - Global Payments Inc.",
     "country": "US"
   },
   {
@@ -601351,7 +601806,7 @@
   },
   {
     "asn": 399897,
-    "name": "FULLSPANSOLUTIONS-AS01 - Core Transit LLC",
+    "name": "CORETRANSIT-LAB-TESTING2 - Core Transit LLC",
     "country": "US"
   },
   {
@@ -602115,6 +602570,11 @@
     "country": "US"
   },
   {
+    "asn": 400056,
+    "name": "WATTSNEWZLLC - WattsNewz LLC",
+    "country": "US"
+  },
+  {
     "asn": 400057,
     "name": "UPSTATE-NIAGARA-COOP-2021 - Upstate Niagara Cooperatives",
     "country": "US"
@@ -602122,6 +602582,11 @@
   {
     "asn": 400058,
     "name": "HUDSON - Right Networks, LLC",
+    "country": "US"
+  },
+  {
+    "asn": 400059,
+    "name": "TAMELIO - Tamelio Hosting LLC",
     "country": "US"
   },
   {
@@ -602522,6 +602987,11 @@
   {
     "asn": 400142,
     "name": "FREE-RANGE-INTERNET - Free Range Internet LLC",
+    "country": "US"
+  },
+  {
+    "asn": 400143,
+    "name": "UMCE - Ute mountain Communication Enterprise",
     "country": "US"
   },
   {
@@ -605666,7 +606136,7 @@
   },
   {
     "asn": 400792,
-    "name": "RESEAUXFERTILES - Blink Connect Solutions",
+    "name": "RESEAUXFERTILES - Reseaux Fertiles",
     "country": "CA"
   },
   {
@@ -606132,6 +606602,11 @@
   {
     "asn": 400886,
     "name": "LOGAN-HEALTH - Logan Health Medical Center",
+    "country": "US"
+  },
+  {
+    "asn": 400887,
+    "name": "SPRINGS-WINDOW-FASHIONS-13 - Springs Window Fashions, LLC",
     "country": "US"
   },
   {
@@ -606605,6 +607080,11 @@
     "country": "US"
   },
   {
+    "asn": 400987,
+    "name": "TETON GROUP ENTERPRISES LLC - Teton Group Enterprises LLC",
+    "country": "US"
+  },
+  {
     "asn": 400988,
     "name": "SLCO-ASN-01 - Salt Lake County",
     "country": "US"
@@ -606642,6 +607122,11 @@
   {
     "asn": 400995,
     "name": "RICHMOND-CACHING - Richmond-IX Corporation",
+    "country": "US"
+  },
+  {
+    "asn": 400996,
+    "name": "UNIVERSAL-BROADBAND - AeroSurf",
     "country": "US"
   },
   {
@@ -608300,6 +608785,11 @@
     "country": "US"
   },
   {
+    "asn": 401359,
+    "name": "WITHPARTS - with.parts Inc.",
+    "country": "CA"
+  },
+  {
     "asn": 401360,
     "name": "STEARNSBANK-AS-02 - Stearns Financial Services, Inc",
     "country": "US"
@@ -608570,6 +609060,11 @@
     "country": "US"
   },
   {
+    "asn": 401419,
+    "name": "ANDREWS - Andrews Pros L.L.C.",
+    "country": "US"
+  },
+  {
     "asn": 401420,
     "name": "WANN - Wann Networks",
     "country": "US"
@@ -608690,6 +609185,11 @@
     "country": "US"
   },
   {
+    "asn": 401444,
+    "name": "ANDROMEDA INSIGHTS - Andromeda Insights, Inc.",
+    "country": "US"
+  },
+  {
     "asn": 401445,
     "name": "USAHS-NETWORKING - USA HealthCare Management, LLC",
     "country": "US"
@@ -608727,6 +609227,11 @@
   {
     "asn": 401452,
     "name": "TERACAST-AS - Teracast Networks LLC",
+    "country": "US"
+  },
+  {
+    "asn": 401453,
+    "name": "USBS-NET-ENG - NEP Group, Inc.",
     "country": "US"
   },
   {
@@ -608907,6 +609412,11 @@
   {
     "asn": 401490,
     "name": "AS-TRMC - Tift Regional Health System, Inc.",
+    "country": "US"
+  },
+  {
+    "asn": 401491,
+    "name": "ALONZOLLC - ALONZO & ALONZO, LLC",
     "country": "US"
   },
   {
@@ -609131,7 +609641,7 @@
   },
   {
     "asn": 401537,
-    "name": "POPPY-CORP - Poppy Inc",
+    "name": "DENALI-NETWORKS - Poppy Inc",
     "country": "US"
   },
   {
@@ -609342,7 +609852,7 @@
   {
     "asn": 401580,
     "name": "SHERPAS - Technology Sherpas, LLC",
-    "country": "VN"
+    "country": "US"
   },
   {
     "asn": 401581,
@@ -610616,7 +611126,7 @@
   },
   {
     "asn": 401859,
-    "name": "D3VUR - D3VUR LLC",
+    "name": "SDNBROS - D3VUR LLC",
     "country": "US"
   },
   {
@@ -610757,6 +611267,11 @@
   {
     "asn": 401890,
     "name": "HYPFLX-AS01 - Hyperflex Broadband LLC",
+    "country": "US"
+  },
+  {
+    "asn": 401891,
+    "name": "UNIVERSAL-BROADBAND-AS - AeroSurf",
     "country": "US"
   },
   {
@@ -611832,6 +612347,11 @@
   {
     "asn": 402108,
     "name": "TKO-ASN - TKO Worldwide, LLC",
+    "country": "US"
+  },
+  {
+    "asn": 402109,
+    "name": "EMBASSYROW - Man House Productions LLC",
     "country": "US"
   },
   {
@@ -614631,7 +615151,7 @@
   },
   {
     "asn": 402670,
-    "name": "SCITIX-USA-01 - ScitiX Star (US) Tech LLC",
+    "name": "STATSTAR-USA-01 - ScitiX Star (US) Tech LLC",
     "country": "US"
   },
   {
@@ -616302,7 +616822,7 @@
   {
     "asn": 403005,
     "name": "BLATANTHOST - Blatant Technologies, LLC",
-    "country": "SC"
+    "country": "US"
   },
   {
     "asn": 403006,
@@ -617517,7 +618037,7 @@
   {
     "asn": 403248,
     "name": "ENZAY - Enzay LLC",
-    "country": "US"
+    "country": "HK"
   },
   {
     "asn": 403249,
@@ -617962,6 +618482,101 @@
   {
     "asn": 403338,
     "name": "UNDEFINED - WhiteHat Inc.",
+    "country": "US"
+  },
+  {
+    "asn": 403339,
+    "name": "NOCTEL-EAST - NocTel Communications, Inc.",
+    "country": "US"
+  },
+  {
+    "asn": 403340,
+    "name": "NEUTOPIA - McDaniel Consulting, LLC",
+    "country": "US"
+  },
+  {
+    "asn": 403341,
+    "name": "DFW-IX-MONITORING - DFW-IX",
+    "country": "US"
+  },
+  {
+    "asn": 403342,
+    "name": "SYNTHIENT - Synthient Inc.",
+    "country": "US"
+  },
+  {
+    "asn": 403343,
+    "name": "MADTECH-01 - Mad Technology LLC",
+    "country": "US"
+  },
+  {
+    "asn": 403344,
+    "name": "CITY-OF-VAN-ALSTYNE - City of Van Alstyne",
+    "country": "US"
+  },
+  {
+    "asn": 403345,
+    "name": "CORVANE - Corvane Inc.",
+    "country": "US"
+  },
+  {
+    "asn": 403346,
+    "name": "MOBILE X COMMUNICATIONS - Mobile X communications",
+    "country": "US"
+  },
+  {
+    "asn": 403347,
+    "name": "DALIBALL - DragonDoor LLC",
+    "country": "US"
+  },
+  {
+    "asn": 403348,
+    "name": "SUMRACK-NETWORK - SumRack LLC",
+    "country": "US"
+  },
+  {
+    "asn": 403349,
+    "name": "COTIDAL - Cotidal",
+    "country": "US"
+  },
+  {
+    "asn": 403350,
+    "name": "LATTICE - Lattice, L.L.C.",
+    "country": "US"
+  },
+  {
+    "asn": 403351,
+    "name": "LAKEAVE - Lake Ave Labs",
+    "country": "US"
+  },
+  {
+    "asn": 403352,
+    "name": "HALVERNET - Halvernet LLC",
+    "country": "US"
+  },
+  {
+    "asn": 403353,
+    "name": "BLAXEL-ASN - Baseten Labs, Inc.",
+    "country": "US"
+  },
+  {
+    "asn": 403354,
+    "name": "AVRMC-AS - Arkansas Valley Regional Medical Center",
+    "country": "US"
+  },
+  {
+    "asn": 403355,
+    "name": "STUDENTNEST - studentnest foundation",
+    "country": "US"
+  },
+  {
+    "asn": 403356,
+    "name": "ORTHO-ASN-01 - ORTHOINDY",
+    "country": "US"
+  },
+  {
+    "asn": 403357,
+    "name": "CITY-OF-LA-PORTE - City of La Porte",
     "country": "US"
   }
 ]
