@@ -58705,6 +58705,11 @@
     "address": "7-5, No.66, Sec.2, Nan-Kan Rd., Lu-Chu Hsiang,Taoyuan,Taiwan Taoyuan Taiwan TW 338 "
   },
   {
+    "prefix": "0093A2",
+    "vendor": "Maritime Infrastructure Partners",
+    "address": "59 Maple Street Sugar Grove IL US 60554 "
+  },
+  {
     "prefix": "0094A1",
     "vendor": "F5 Inc.",
     "address": "401 Elliott Ave. W. Seattle WA US 98119 "
@@ -62118,6 +62123,11 @@
     "prefix": "00CD90",
     "vendor": "MAS Elektronik AG",
     "address": "Carl-Zeiss-Straße 31 Buxtehude  DE 21614 "
+  },
+  {
+    "prefix": "00CDE5",
+    "vendor": "Juniper Networks",
+    "address": "1133 Innovation Way Sunnyvale CA US 94089 "
   },
   {
     "prefix": "00CDFE",
@@ -74095,6 +74105,11 @@
     "address": "No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 "
   },
   {
+    "prefix": "10ACA5",
+    "vendor": "Jiangxi Risound Electronics Co.,LTD",
+    "address": "No 271,innovation Avenue, Jinggangshan economic and Technological Development Zone Ji'an Jiangxi CN 343100 "
+  },
+  {
     "prefix": "10AE60",
     "vendor": "Amazon Technologies Inc.",
     "address": "P.O Box 8102 Reno NV US 89507 "
@@ -75133,6 +75148,11 @@
     "prefix": "141BF0",
     "vendor": "Intellimedia Systems Ltd",
     "address": "Sandhill Barn Washington West Sussex GB RH204TD "
+  },
+  {
+    "prefix": "141D51",
+    "vendor": "OLANIX Inc.",
+    "address": "7F, No. 25, Sec. 1, Dunhua S. Rd., Songshan Dist. Taipei  TW 105408 "
   },
   {
     "prefix": "141F78",
@@ -77788,6 +77808,11 @@
     "prefix": "1862E4",
     "vendor": "Texas Instruments",
     "address": "12500 TI Blvd Dallas TX US 75243 "
+  },
+  {
+    "prefix": "186352",
+    "vendor": "Arista Networks",
+    "address": "5453 Great America Parkway Santa Clara CA US 95054 "
   },
   {
     "prefix": "186472",
@@ -81770,6 +81795,11 @@
     "address": "26, Hanamsandan 5beon-ro Gwangju Gwangsan-gu KR 506-731 "
   },
   {
+    "prefix": "203F11",
+    "vendor": "eero inc.",
+    "address": "660 3rd Street  San Francisco CA US 94107 "
+  },
+  {
     "prefix": "204005",
     "vendor": "feno GmbH",
     "address": "Kolpingring 22 Oberhaching Bavaria DE 82041 "
@@ -85035,6 +85065,11 @@
     "address": "80 West Tasman Drive San Jose CA US 94568 "
   },
   {
+    "prefix": "24D61B",
+    "vendor": "SKG Health Technologies Co., Ltd. ",
+    "address": "23A Floor,Building 3,Zhongke R&D Park,No.009,Gaoxin South 1st Road, High-tech Zone Community,Yuehai street, Nanshan District,Shenzhen City,Guangdong Province,P.R.China Shenzhen  CN 518000 "
+  },
+  {
     "prefix": "24D660",
     "vendor": "Silicon Laboratories",
     "address": " 400 West Cesar Chavez Austin TX US 78701 "
@@ -85710,6 +85745,11 @@
     "address": "No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 "
   },
   {
+    "prefix": "281E6F",
+    "vendor": "EM Microelectronic",
+    "address": "Rue des Sors 3 Marin-Epagnier Neuchatel CH 2074 "
+  },
+  {
     "prefix": "281F81",
     "vendor": "SOXAI Inc.",
     "address": "1102, Chuo Dai-6 Kannai Building 1-2-1 Furocho, Naka-ku Yokohama Kanagawa JP 231-0032 "
@@ -85728,6 +85768,11 @@
     "prefix": "282373",
     "vendor": "Digita",
     "address": "Jämsänkatu 2 Helsinki Uusimaa FI 00520 "
+  },
+  {
+    "prefix": "282399",
+    "vendor": "Zyxel Communications Corporation",
+    "address": "No. 6 Innovation Road II, Science Park Hsichu Taiwan TW 300 "
   },
   {
     "prefix": "2823E2",
@@ -85908,6 +85953,11 @@
     "prefix": "283545",
     "vendor": "SHENZHEN CHUANGWEI-RGB ELECTRONICS CO.,LTD",
     "address": "Unit East Block22-24/F,Skyworth semiconductor design  Bldg., Gaoxin Ave.4.S.,Nanshan District,Shenzhen,China SHENZHEN GUANGDONG CN 518057 "
+  },
+  {
+    "prefix": "283602",
+    "vendor": "Terasys Co., Ltd.",
+    "address": "Room 520, 521, G-Tower, 755 Taejang-ro Gimpo-si Gyeonggi-do KR 10090 "
   },
   {
     "prefix": "283613",
@@ -89021,7 +89071,7 @@
   },
   {
     "prefix": "2CA02F",
-    "vendor": "Veroguard Systems Pty Ltd",
+    "vendor": "Keyek, Incorporated",
     "address": "PO Box 5003 Clayton VIC AU 3168 "
   },
   {
@@ -101285,6 +101335,11 @@
     "address": "No. 8 Yangliu North Road, Yubei District, Chongqing, China Chong Qing Chong Qing CN 401120 "
   },
   {
+    "prefix": "4422AA",
+    "vendor": "Nokia",
+    "address": "600 March Road Kanata Ontario CA K2K 2E6 "
+  },
+  {
     "prefix": "4422BE",
     "vendor": "rescuetrack GmbH",
     "address": "Gerhard-Kindler-Str. 17 Reutlingen Baden-Wuerttemberg DE 72770 "
@@ -106870,6 +106925,11 @@
     "address": "Maxphotonics Industrial Park,Third Furong Road,Furong Industrial Area,Shajing,BaoAn ShenZhen GuangDong CN 518125 "
   },
   {
+    "prefix": "4CB42F",
+    "vendor": "Espressif Systems (Singapore) Pte. Ltd",
+    "address": "1 FUSIONOPOLIS VIEW#07-02ECLIPSE Singapore  SG 138577 "
+  },
+  {
     "prefix": "4CB44A",
     "vendor": "NANOWAVE Technologies Inc.",
     "address": "425 Horner Avenue Etobicoke Ontario CA M8W 4W3 "
@@ -109650,6 +109710,11 @@
     "address": "1320 Ridder Park Dr San Jose CA US 95131 "
   },
   {
+    "prefix": "50EB40",
+    "vendor": "AMD",
+    "address": "2485 Augustine Dr. Santa Clara CA US 95054 "
+  },
+  {
     "prefix": "50EB71",
     "vendor": "Intel Corporate",
     "address": "Lot 8, Jalan Hi-Tech 2/3  Kulim Kedah MY 09000 "
@@ -111138,6 +111203,11 @@
     "prefix": "5496CB",
     "vendor": "AMPAK Technology Inc.",
     "address": "6F., No23, Huanke 1st Rd. Zhubei City Hsinchu County TW 302047 "
+  },
+  {
+    "prefix": "549729",
+    "vendor": "MOZ-SOURCE,SA",
+    "address": "Mao Tse Tung  Av. Nr 253 Maputo, 1100, Mozambique Maputo  MZ 1100 "
   },
   {
     "prefix": "549963",
@@ -126280,6 +126350,11 @@
     "address": "7707 south main street Midvale Utah US 84047 "
   },
   {
+    "prefix": "7095A7",
+    "vendor": "Zhanwang",
+    "address": "Citywlin Industrial Park, Lane 56, Boyu Road, Pudong New Area Shanghai Shanghai CN 201204 "
+  },
+  {
     "prefix": "709620",
     "vendor": "Hewlett Packard Enterprise",
     "address": "6280 America Center Dr San Jose CA US 95002 "
@@ -126983,6 +127058,11 @@
     "prefix": "70EE50",
     "vendor": "Netatmo",
     "address": "17 route de la reine Boulogne-Billancourt  FR 92100 "
+  },
+  {
+    "prefix": "70EE86",
+    "vendor": "eero inc.",
+    "address": "660 3rd Street  San Francisco CA US 94107 "
   },
   {
     "prefix": "70EEA3",
@@ -127883,6 +127963,11 @@
     "prefix": "745427",
     "vendor": "SHENZHEN FAST TECHNOLOGIES CO.,LTD",
     "address": "Room 202,Building No.5,Section 30,No.2 of Kefa Road,Nanshan District,Shenzhen,P.R.China Shenzhen Guangdong CN 518057 "
+  },
+  {
+    "prefix": "74546A",
+    "vendor": "IEEE Registration Authority",
+    "address": "445 Hoes Lane Piscataway NJ US 08554 "
   },
   {
     "prefix": "74546B",
@@ -139625,6 +139710,11 @@
     "address": "2 Soi Krungthepkreetar 21 Sapansoong Bangkok TH 10250 "
   },
   {
+    "prefix": "887170",
+    "vendor": "Arista Networks",
+    "address": "5453 Great America Parkway Santa Clara CA US 95054 "
+  },
+  {
     "prefix": "8871B1",
     "vendor": "Commscope",
     "address": "6450 Sequence Drive San Diego CA US 92121 "
@@ -144666,7 +144756,7 @@
   },
   {
     "prefix": "90AF59",
-    "vendor": "Choice IT Global LLC",
+    "vendor": "DataLight Optics",
     "address": "14900 James Rd #200 Rogers MN US 55374 "
   },
   {
@@ -155833,6 +155923,11 @@
     "prefix": "A4C7F6",
     "vendor": "Extreme Networks, Inc.",
     "address": "2121 RDU Center Drive  Morrisville NC US 27560 "
+  },
+  {
+    "prefix": "A4C892",
+    "vendor": "GD Midea Air-Conditioning Equipment Co.,Ltd.",
+    "address": "Midea Global Innovation Center,Beijiao Town,Shunde Foshan Guangdong CN 528311 "
   },
   {
     "prefix": "A4C939",
@@ -167460,6 +167555,11 @@
     "address": "30/2, 2nd Floor, R.K. Plaza, Bangalore Karnataka IN 560038 "
   },
   {
+    "prefix": "BC289B",
+    "vendor": "Vehere Technologies",
+    "address": "1603, PS Srijan Corporate Park, Block GP, Sector V, Salt Lake, Kolkata, West Bengal 700091  Kolkata West Bengal IN 700091 "
+  },
+  {
     "prefix": "BC28D6",
     "vendor": "Rowley Associates Limited",
     "address": "Suite 4B/4C Drake House Dursley Gloucestershire GB GL11 4HH "
@@ -171775,6 +171875,11 @@
     "address": "301 Coromar Dr Goleta CA US 93117 "
   },
   {
+    "prefix": "C43884",
+    "vendor": "Nokia",
+    "address": "600 March Road Kanata Ontario CA K2K 2E6 "
+  },
+  {
     "prefix": "C438D3",
     "vendor": "TAGATEC CO.,LTD",
     "address": "#604, Dongmoon Goodmorning Tower 2,  Goyang-si Kyunggi-do KR 410-704 "
@@ -172133,6 +172238,11 @@
     "prefix": "C45D83",
     "vendor": "Samsung Electronics Co.,Ltd",
     "address": "#94-1, Imsoo-Dong Gumi Gyeongbuk KR 730-350 "
+  },
+  {
+    "prefix": "C45D8A",
+    "vendor": "Espressif Systems (Singapore) Pte. Ltd",
+    "address": "1 FUSIONOPOLIS VIEW#07-02ECLIPSE Singapore  SG 138577 "
   },
   {
     "prefix": "C45DD8",
@@ -179720,6 +179830,11 @@
     "address": "80 West Tasman Drive San Jose CA US 94568 "
   },
   {
+    "prefix": "D0DC38",
+    "vendor": "Nintendo Co.,Ltd",
+    "address": "11-1 HOKOTATE-CHO KAMITOBA,MINAMI-KU KYOTO KYOTO JP 601-8501 "
+  },
+  {
     "prefix": "D0DD49",
     "vendor": "Juniper Networks",
     "address": "1133 Innovation Way Sunnyvale CA US 94089 "
@@ -186390,6 +186505,11 @@
     "address": "9, Academician Semenov prospect Chernogolovka Moscow region RU 142432 "
   },
   {
+    "prefix": "DCE580",
+    "vendor": "Juniper Networks",
+    "address": "1133 Innovation Way Sunnyvale CA US 94089 "
+  },
+  {
     "prefix": "DCE5D8",
     "vendor": "zte corporation",
     "address": "12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen  guangdong CN 518057 "
@@ -187333,6 +187453,11 @@
     "prefix": "E051D8",
     "vendor": "China Dragon Technology Limited",
     "address": "B4 Bldg.Haoshan 1st Industry Park, Shenzhen Guangdong CN 518104 "
+  },
+  {
+    "prefix": "E0522E",
+    "vendor": "EM Microelectronic",
+    "address": "Rue des Sors 3 Marin-Epagnier Neuchatel CH 2074 "
   },
   {
     "prefix": "E0553D",
