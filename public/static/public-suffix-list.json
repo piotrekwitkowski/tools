@@ -47568,6 +47568,12 @@
     "exception": false
   },
   {
+    "suffix": "amp.pr",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
     "suffix": "opentunnel.xyz",
     "type": "private",
     "wildcard": false,
@@ -48960,6 +48966,12 @@
     "exception": false
   },
   {
+    "suffix": "clusterz.app",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
     "suffix": "cnpy.gdn",
     "type": "private",
     "wildcard": false,
@@ -49260,6 +49272,12 @@
     "exception": false
   },
   {
+    "suffix": "merka.space",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
     "suffix": "craft.me",
     "type": "private",
     "wildcard": false,
@@ -49267,6 +49285,12 @@
   },
   {
     "suffix": "realm.cz",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "hosting.agentlab.page",
     "type": "private",
     "wildcard": false,
     "exception": false
@@ -51876,6 +51900,12 @@
     "exception": false
   },
   {
+    "suffix": "apps.arraylake.app",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
     "suffix": "easypanel.app",
     "type": "private",
     "wildcard": false,
@@ -53322,7 +53352,19 @@
     "exception": false
   },
   {
+    "suffix": "nl0.net",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
     "suffix": "freemyip.com",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "tz.kg",
     "type": "private",
     "wildcard": false,
     "exception": false
@@ -53647,6 +53689,12 @@
   },
   {
     "suffix": "gitlab.io",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "gitmoap.page",
     "type": "private",
     "wildcard": false,
     "exception": false
@@ -54870,6 +54918,12 @@
     "exception": false
   },
   {
+    "suffix": "hostilo.page",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
     "suffix": "hstgr.cloud",
     "type": "private",
     "wildcard": false,
@@ -55351,6 +55405,42 @@
   },
   {
     "suffix": "ipifony.net",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "preview.xmit.co",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "xmit.dev",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "madethis.site",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "srv.us",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "gh.srv.us",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "gl.srv.us",
     "type": "private",
     "wildcard": false,
     "exception": false
@@ -56028,6 +56118,12 @@
     "exception": false
   },
   {
+    "suffix": "runkeg.dev",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
     "suffix": "ae.kg",
     "type": "private",
     "wildcard": false,
@@ -56059,6 +56155,12 @@
   },
   {
     "suffix": "uni5.net",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "kleap.io",
     "type": "private",
     "wildcard": false,
     "exception": false
@@ -56466,6 +56568,18 @@
     "exception": false
   },
   {
+    "suffix": "louped.dev",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "louped.page",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
     "suffix": "lovable.app",
     "type": "private",
     "wildcard": false,
@@ -56796,6 +56910,12 @@
     "exception": false
   },
   {
+    "suffix": "onmajoriso.com",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
     "suffix": "matlab.cloud",
     "type": "private",
     "wildcard": false,
@@ -56869,6 +56989,12 @@
   },
   {
     "suffix": "hra.health",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "appmedo.com",
     "type": "private",
     "wildcard": false,
     "exception": false
@@ -56971,6 +57097,12 @@
   },
   {
     "suffix": "eu.meteorapp.com",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "meticulous-preview.app",
     "type": "private",
     "wildcard": false,
     "exception": false
@@ -57654,6 +57786,12 @@
     "exception": false
   },
   {
+    "suffix": "miovisionusercontent.com",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
     "suffix": "miren.app",
     "type": "private",
     "wildcard": false,
@@ -57883,6 +58021,12 @@
   },
   {
     "suffix": "ui.nabu.casa",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "ndjp.net",
     "type": "private",
     "wildcard": false,
     "exception": false
@@ -59364,6 +59508,12 @@
     "exception": false
   },
   {
+    "suffix": "co.cv",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
     "suffix": "16-b.it",
     "type": "private",
     "wildcard": false,
@@ -59377,6 +59527,12 @@
   },
   {
     "suffix": "64-b.it",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "pride.moe",
     "type": "private",
     "wildcard": false,
     "exception": false
@@ -59556,42 +59712,6 @@
     "exception": false
   },
   {
-    "suffix": "*.xmit.co",
-    "type": "private",
-    "wildcard": true,
-    "exception": false
-  },
-  {
-    "suffix": "xmit.dev",
-    "type": "private",
-    "wildcard": false,
-    "exception": false
-  },
-  {
-    "suffix": "madethis.site",
-    "type": "private",
-    "wildcard": false,
-    "exception": false
-  },
-  {
-    "suffix": "srv.us",
-    "type": "private",
-    "wildcard": false,
-    "exception": false
-  },
-  {
-    "suffix": "gh.srv.us",
-    "type": "private",
-    "wildcard": false,
-    "exception": false
-  },
-  {
-    "suffix": "gl.srv.us",
-    "type": "private",
-    "wildcard": false,
-    "exception": false
-  },
-  {
     "suffix": "pdaspace.cz",
     "type": "private",
     "wildcard": false,
@@ -59605,6 +59725,12 @@
   },
   {
     "suffix": "pplx.app",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "phronsandbox.com",
     "type": "private",
     "wildcard": false,
     "exception": false
@@ -59700,6 +59826,12 @@
     "exception": false
   },
   {
+    "suffix": "poehali.ws",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
     "suffix": "cans.page",
     "type": "private",
     "wildcard": false,
@@ -59749,6 +59881,12 @@
   },
   {
     "suffix": "prequalifyme.today",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "previewship.net",
     "type": "private",
     "wildcard": false,
     "exception": false
@@ -60151,6 +60289,12 @@
   },
   {
     "suffix": "instances.spawn.cc",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "apps.redo.cloud",
     "type": "private",
     "wildcard": false,
     "exception": false
@@ -61254,12 +61398,6 @@
     "exception": false
   },
   {
-    "suffix": "scrysec.com",
-    "type": "private",
-    "wildcard": false,
-    "exception": false
-  },
-  {
     "suffix": "client.scrypted.io",
     "type": "private",
     "wildcard": false,
@@ -61471,6 +61609,12 @@
   },
   {
     "suffix": "mo-siemens.io",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "simularbox.app",
     "type": "private",
     "wildcard": false,
     "exception": false
@@ -61909,6 +62053,12 @@
   },
   {
     "suffix": "indevs.in",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "onstacks.site",
     "type": "private",
     "wildcard": false,
     "exception": false
@@ -62647,6 +62797,12 @@
   },
   {
     "suffix": "lima.zone",
+    "type": "private",
+    "wildcard": false,
+    "exception": false
+  },
+  {
+    "suffix": "furry.biz",
     "type": "private",
     "wildcard": false,
     "exception": false
